@@ -1,0 +1,1 @@
+This page explains entity templates and provides an overview of their structure and function
