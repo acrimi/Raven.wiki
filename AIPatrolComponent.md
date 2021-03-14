@@ -41,7 +41,7 @@ The following parameters can be used to configure the action's behavior:
 ```
 ```json
 {
-  "minIdleTime": 500,
+  "minIdleTime": 0,
   "perimeter": {
     "width": 160,
     "height": 160,

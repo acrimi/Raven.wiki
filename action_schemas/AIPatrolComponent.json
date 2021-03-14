@@ -16,7 +16,7 @@
       }
     },
     {
-      "minIdleTime": 500,
+      "minIdleTime": 0,
       "perimeter": {
         "width": 160,
         "height": 160,
