@@ -1,17 +1,17 @@
 [[Entity Templates]]  
-  * [[Components]]  
-  * [[Events]]  
-  * [[Update Scope]]  
-  * [[Filtering]]  
-  * [[Persistence]]  
-  * [[Variables]]  
-  * <details><summary>Component Reference</summary>
+  * <details><summary>[[Components]]</summary>
 
     * [[SpatialComponent]]
 
     </details>
-  * <details><summary>Action Reference</summary>
+  * <details><summary>[[Events]]</summary>
 
     * [[AttachComponentAction]]
 
     </details>
+  * [[Update Scope]]  
+  * [[Filtering]]  
+  * [[Persistence]]  
+  * [[Variables]]  
+  * [[Value Resolution]]
+    * [[Tokens]]
