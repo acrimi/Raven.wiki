@@ -1,0 +1,1 @@
+A more in depth explanation of how value resolution is applied for tokens, which are used by default by persistence, variable, and i18n features
