@@ -8,16 +8,21 @@ The following parameters can be used to configure the action's behavior:
 |:----|:-----|:------------|
 | components | string[] | Array of all components to be attached. Must be the full name of the component class. |
 | component | string | Name of single component to be attached. Ignored if `components` is defined. |
-| reset     | boolean | Optional flag to indicate if the components should be reset to their initial configuration after being attached. Defaults to `false` |
+| reset | boolean | Optional flag to indicate if the components should be reset to their initial configuration after being attached. Defaults to `false`. |
 
-**Example:**
+**Examples:**
 
 ```json
 {
   "action": "AttachComponentAction",
-  "components": ["PhysicsComponent", "CollisionComponent"],
+  "components": [
+    "PhysicsComponent",
+    "CollisionComponent"
+  ],
   "reset": true
 }
+```
+```json
 {
   "action": "AttachComponentAction",
   "component": "PhysicsComponent",
