@@ -18,7 +18,7 @@ function generateMarkdownForSchema(schema) {
 When used inside the \`components\` block, the initial state of the component can be configured with the following parameters:
 
 | Key | Type | Description |
-|-----|------|-------------|
+|:----|:-----|:------------|
 `;
 
   for (const param of schema.parameters) {
@@ -43,7 +43,7 @@ When used inside the \`components\` block, the initial state of the component ca
 The following properties are readable by property accessors (eg render state and persistence definitions):
 
 | Key | Type | Description |
-|-----|------|-------------|
+|:----|:-----|:------------|
 `;
 
   for (const prop of schema.properties) {

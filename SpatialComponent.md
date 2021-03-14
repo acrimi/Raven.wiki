@@ -5,7 +5,7 @@
 When used inside the `components` block, the initial state of the component can be configured with the following parameters:
 
 | Key | Type | Description |
-|-----|------|-------------|
+|:----|:-----|:------------|
 | x | float | The entity's initial left position |
 | y | float | The entity's initial bottom position |
 | width | float | The width of the entity's bounding box |
@@ -31,7 +31,7 @@ When used inside the `components` block, the initial state of the component can 
 The following properties are readable by property accessors (eg render state and persistence definitions):
 
 | Key | Type | Description |
-|-----|------|-------------|
+|:----|:-----|:------------|
 | x | float | The current value of the entity's left position |
 | y | float | The current value of the entity's bottom position |
 | orientation | string | The entity's current orientation (eg "UP", "DOWN", etc). See [EntityOrientation](todo) for all values. |
