@@ -1,0 +1,1 @@
+Explanation of the persistence block and how persisted values can be referenced elsewhere in the template
