@@ -62,27 +62,27 @@
       "description": "Optional bounding box to limit area of patrol movement"
     },
     {
-      "name": "perimeter.width",
+      "name": "&nbsp;&nbsp;&nbsp;&nbsp; width",
       "type": "float",
       "description": "The width of the patrol perimeter"
     },
     {
-      "name": "perimeter.height",
+      "name": "&nbsp;&nbsp;&nbsp;&nbsp; height",
       "type": "float",
       "description": "The height of the patrol perimeter"
     },
     {
-      "name": "perimeter.centered",
+      "name": "&nbsp;&nbsp;&nbsp;&nbsp; centered",
       "type": "boolean",
       "description": "If true, the perimeter will be centered on the entity's spawn position. Defaults to `false`."
     },
     {
-      "name": "perimeter.x",
+      "name": "&nbsp;&nbsp;&nbsp;&nbsp; x",
       "type": "float",
       "description": "The left position of the patrol perimeter. Ignored if `centered` is true."
     },
     {
-      "name": "perimeter.y",
+      "name": "&nbsp;&nbsp;&nbsp;&nbsp; y",
       "type": "float",
       "description": "The bottom position of the patrol perimeter. Ignored if `centered` is true."
     }
