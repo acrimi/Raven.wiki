@@ -1,14 +1,14 @@
 {
   "name": "SpatialComponent",
   "description": "`SpatialComponent` defines the position and size of an entity in 2d space, as well as its orientation and the index of the entity layer in which it currently resides. Most entities will usually have at least a `SpatialComponent`, but it can be omitted to create entities that function as more global processes.",
-  "example": {
+  "examples": [{
     "x": 100.5,
     "y": 50,
     "width": 16,
     "height": 16,
     "orientation": "left",
     "layerIndex": 0
-  },
+  }],
   "parameters": [
     {
       "name": "x",

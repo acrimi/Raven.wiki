@@ -27,17 +27,17 @@ When used inside the \`components\` block, the initial state of the component ca
 
   md +=
 `
-**Example:**
+**Examples:**
 
-\`\`\`json
-`;
-
-  md += `"${schema.name}": ${JSON.stringify(schema.example, null, 2)}`;
+`
+  for (const example of schema.examples) {
+    md += '```json\n';
+    md += `"${schema.name}": ${JSON.stringify(example, null, 2)}`;
+    md += '\n```\n';
+  }
 
   md +=
 `
-\`\`\`
-
 ## Properties
 
 The following properties are readable by property accessors (eg render state and persistence definitions):
