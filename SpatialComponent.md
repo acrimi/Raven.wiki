@@ -1,1 +1,1 @@
-Description of the SpatialComponent, including the keys that it accepts when configured in the components block as well as properties that are accessible in render state definitions/persistence configurations
+The **SpatialComponent** defines the initial position and size of an entity, as well as its orientation and the index of the entity layer in which it will spawn. Most entities will at least have a **SpatialComponent**, but it can be omitted to create entities that function as more global processes.
