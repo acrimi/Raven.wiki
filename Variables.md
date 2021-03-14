@@ -1,0 +1,1 @@
+Explanation of the top level scope properties and how variables can be referenced elsewhere in the template 
