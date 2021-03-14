@@ -1,0 +1,1 @@
+Brief explanation of the updateScope entity block property
