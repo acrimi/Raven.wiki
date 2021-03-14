@@ -1,6 +1,8 @@
 [[Entity Templates]]  
   * <details><summary>[[Components]]</summary>
 
+    * [[AIChargeComponent]]
+    * [[AIPatrolComponent]]
     * [[SpatialComponent]]
 
     </details>

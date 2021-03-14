@@ -1,0 +1,93 @@
+{
+  "name": "AIPatrolComponent",
+  "description": "Holds the state for simple patrol behavior where the entity will move, stop, and change direction at random, bounded intervals. The patrol route can be optionally bounded to a specific perimeter so that the entity will not leave the area, and will continuously move toward it if they somehow end up outside of bounds. The movement logic will do its best to avoid collision objects if the entity has collision enabled via its `CollisionComponent`, and can be optionally expanded to avoid certain terrain types as well.",
+  "examples": [
+    {
+      "minIdleTime": 1000,
+      "minDirectionTime": 500,
+      "maxBlockedTime": 500,
+      "currentDirectionLookahead": 16,
+      "changeDirectionLookahead": 32,
+      "avoidTerrains": ["water", "lava"],
+      "perimeter": {
+        "width": 160,
+        "height": 160,
+        "centered": true
+      }
+    },
+    {
+      "minIdleTime": 500,
+      "perimeter": {
+        "width": 160,
+        "height": 160,
+        "x": 128,
+        "y": 64
+      }
+    }
+  ],
+  "parameters": [
+    {
+      "name": "minIdleTime",
+      "type": "int",
+      "description": "The minimum amount of time, in milliseconds, that the entity needs to be idle before an attempt to move can be made. Defaults to 1000ms."
+    },
+    {
+      "name": "minDirectionTime",
+      "type": "int",
+      "description": "The minimum amount of time, in milliseconds, that the entity needs to be moving in a given direction before an attempt to either change directions or stop moving can be made. Defaults to 1000ms."
+    },
+    {
+      "name": "maxBlockedTime",
+      "type": "int",
+      "description": "The maximum amount of time, in milliseconds, that the entity's path of movement can be blocked, before forcing an attempt to change direction or stop moving. Overrides `minDirectionTime`. Defaults to 1000ms."
+    },
+    {
+      "name": "currentDirectionLookahead",
+      "type": "float",
+      "description": "Forward distance to check for obstacles while moving. If a collision object or terrain is detected, or if the current movement would lead out of the patrol perimeter, an attempt to change direction or stop will be forced. Defaults to 1/2 the entity's size along the axis of movement."
+    },
+    {
+      "name": "changeDirectionLookahead",
+      "type": "float",
+      "description": "Distance to check for obstacles when attempting to change movement direction. If a direction would lead to a collision or terrain, or if it would lead out of the patrol perimeter, that direction be prevented from being chosen. Defaults to the entity's size along the axis of the direction being tested."
+    },
+    {
+      "name": "avoidTerrains",
+      "type": "string[]",
+      "description": "Optional list of terrain types that should be avoided during patrol"
+    },
+    {
+      "name": "perimeter",
+      "type": "object",
+      "description": "Optional bounding box to limit area of patrol movement"
+    },
+    {
+      "name": "perimeter.width",
+      "type": "float",
+      "description": "The width of the patrol perimeter"
+    },
+    {
+      "name": "perimeter.height",
+      "type": "float",
+      "description": "The height of the patrol perimeter"
+    },
+    {
+      "name": "perimeter.centered",
+      "type": "boolean",
+      "description": "If true, the perimeter will be centered on the entity's spawn position. Defaults to `false`."
+    },
+    {
+      "name": "perimeter.x",
+      "type": "float",
+      "description": "The left position of the patrol perimeter. Ignored if `centered` is true."
+    },
+    {
+      "name": "perimeter.y",
+      "type": "float",
+      "description": "The bottom position of the patrol perimeter. Ignored if `centered` is true."
+    }
+  ],
+  "properties": [
+    
+  ]
+}
