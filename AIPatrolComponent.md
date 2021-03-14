@@ -53,7 +53,4 @@ The following parameters can be used to configure the action's behavior:
 
 ## Properties
 
-The following properties are readable by property accessors (eg render state and persistence definitions):
-
-| Key | Type | Description |
-|:----|:-----|:------------|
+This component has no exposed properties

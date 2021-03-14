@@ -44,18 +44,22 @@ ${component ? componentConfigurationPreface : actionConfigurationPreface}
   }
 
   if (schema.properties) {
-    md +=
-`
-## Properties
+    md += '\n## Properties\n';
 
+    if (schema.properties.length == 0) {
+      md += '\nThis component has no exposed properties';
+    } else {
+      md +=
+`
 The following properties are readable by property accessors (eg render state and persistence definitions):
 
 | Key | Type | Description |
 |:----|:-----|:------------|
 `;
   
-    for (const prop of schema.properties) {
-      md += `| ${prop.name} | ${prop.type} | ${prop.description} |\n`;
+      for (const prop of schema.properties) {
+        md += `| ${prop.name} | ${prop.type} | ${prop.description} |\n`;
+      }
     }
   }
 
