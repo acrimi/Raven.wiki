@@ -1,4 +1,4 @@
-* [[Entity Templates]]  
+[[Entity Templates]]  
   * [[Components]]  
   * [[Events]]  
   * [[Update Scope]]  
@@ -6,8 +6,12 @@
   * [[Persistence]]  
   * [[Variables]]  
   * <details><summary>Component Reference</summary>
+
     * [[SpatialComponent]]
+
     </details>
   * <details><summary>Action Reference</summary>
+
     * [[AttachComponentAction]]
+
     </details>
