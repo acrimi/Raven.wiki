@@ -1,0 +1,1 @@
+Description of the SpatialComponent, including the keys that it accepts when configured in the components block as well as properties that are accessible in render state definitions/persistence configurations
