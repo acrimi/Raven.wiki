@@ -1,0 +1,1 @@
+Explanation of the excludeIf and excludeUnless properties that are supported in the entity block and individual component blocks
