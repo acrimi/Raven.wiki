@@ -1,0 +1,61 @@
+{
+  "name": "SpatialComponent",
+  "description": "`SpatialComponent` defines the position and size of an entity in 2d space, as well as its orientation and the index of the entity layer in which it currently resides. Most entities will usually have at least a `SpatialComponent`, but it can be omitted to create entities that function as more global processes.",
+  "example": {
+    "x": 100.5,
+    "y": 50,
+    "width": 16,
+    "height": 16,
+    "orientation": "left",
+    "layerIndex": 0
+  },
+  "parameters": [
+    {
+      "name": "x",
+      "type": "float",
+      "description": "The entity's initial left position"
+    },
+    {
+      "name": "y",
+      "type": "float",
+      "description": "The entity's initial bottom position"
+    },
+    {
+      "name": "width",
+      "type": "float",
+      "description": "The width of the entity's bounding box"
+    },
+    {
+      "name": "height",
+      "type": "float",
+      "description": "The height of the entity's bounding box"
+    },
+    {
+      "name": "orientation",
+      "type": "string",
+      "description": "The entity's initial orientation, case insensitive (eg \"up\", \"UP\", \"Left\"). See [EntityOrientation](todo) for all values."
+    },
+    {
+      "name": "layerIndex",
+      "type": "int",
+      "description": "The index of the entity layer this entity is initially in. This is usually set automatically by the map file or spawn point."
+    }
+  ],
+  "properties": [
+    {
+      "name": "x",
+      "type": "float",
+      "description": "The current value of the entity's left position"
+    },
+    {
+      "name": "y",
+      "type": "float",
+      "description": "The current value of the entity's bottom position"
+    },
+    {
+      "name": "orientation",
+      "type": "string",
+      "description": "The entity's current orientation (eg \"UP\", \"DOWN\", etc). See [EntityOrientation](todo) for all values."
+    }
+  ]
+}
