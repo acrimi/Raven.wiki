@@ -3,6 +3,7 @@
 
     * [[AIChargeComponent]]
     * [[AIPatrolComponent]]
+    * [[CarryComponent]]
     * [[SpatialComponent]]
 
     </details>
