@@ -33,7 +33,7 @@ function generateMarkdownForSchema(schema, component) {
     }
 
     if (schema.parents.length > 0) {
-      md += `<sub>Extends ${schema.parents.map(s => `[[${s.name}]]`).join(', ')}</sub>\n\n`;
+      md += `<sup>Extends ${schema.parents.map(s => `[[${s.name}]]`).join(', ')}</sup>\n\n`;
     }
   }
 

@@ -1,4 +1,4 @@
-<sub>Extends [[ChildLinkedComponent]]</sub>
+<sup>Extends [[ChildLinkedComponent]]</sup>
 
 `CarryComponent` holds a reference to another entity that is being carried by the current entity. The carried entity will be attached via `TransformComponent`s and will have its position and orientation continually kept in sync with the holding entity. This can optionally be applied to the z axis as well, which will cause any forces along that axis, including gravity, to be continually negated while the entity is held.
 
