@@ -1,0 +1,20 @@
+{
+  "name": "ContainerComponent",
+  "description": "`ContainerComponent` functions alongside `ContainableComponent` to represent a specific parent-child relationship wherein one entity is considered to be contained inside another.",
+  "parents": [
+    {
+      "name": "ChildLinkedComponent",
+      "propertyOverrides": {
+        "childId": {
+          "description": "The id of the entity contained by this component, or `-1` if the component has no contents."
+        },
+        "hasChild": {
+          "description": "True if this component is not empty."
+        }
+      }
+    }
+  ],
+  "examples": [],
+  "parameters": [],
+  "properties": []
+}
