@@ -13,7 +13,7 @@ When used inside the `components` block, the initial state of the component can 
 | orientation | string | The entity's initial orientation, case insensitive (eg "up", "UP", "Left"). See [EntityOrientation](todo) for all values. |
 | layerIndex | int | The index of the entity layer this entity is initially in. This is usually set automatically by the map file or spawn point. |
 
-**Examples:**
+**Example:**
 
 ```json
 "SpatialComponent": {

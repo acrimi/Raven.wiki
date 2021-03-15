@@ -34,7 +34,7 @@ ${component ? componentConfigurationPreface : actionConfigurationPreface}
     md += `| ${param.name} | ${param.type} | ${param.description} |\n`;
   }
 
-  md +='\n**Examples:**\n\n';
+  md +=`\n**Example${schema.examples.length > 1 ? 's' : ''}:**\n\n`;
 
   for (const example of schema.examples) {
     const exampleString = JSON.stringify(example, null, 2);
