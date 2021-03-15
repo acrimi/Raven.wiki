@@ -18,10 +18,29 @@ function generateDocs(directory, component) {
 }
 
 function generateMarkdownForSchema(schema, component) {
-  let md = schema.description;
+  let md = '';
+
+  const parentSchemas = {};
+  let hasParentParams = false;
+  let hasParentProps = false;
+  if (schema.parents) {
+    for (const parent of schema.parents) {
+      const path = (component ? componentDirectory : actionDirectory) + '/' + (parent.schemaFile || parent.name + '.json');
+      const parentSchema = JSON.parse(fs.readFileSync(path));
+      parentSchemas[parent.name] = parentSchema;
+      hasParentParams = hasParentParams || parentSchema.parameters.length > 0;;
+      hasParentProps = hasParentProps || parentSchema.properties && parentSchema.properties.length > 0;
+    }
+
+    if (schema.parents.length > 0) {
+      md += `<sub>Extends ${schema.parents.map(s => `[[${s.name}]]`).join(', ')}</sub>\n\n`;
+    }
+  }
+
+  md += schema.description;
   md += '\n\n## Configuration\n\n'
 
-  if (schema.parameters.length == 0) {
+  if (schema.parameters.length == 0 && !hasParentParams) {
     md += 'This component doesn\'t accept any configuration parameters\n';
   } else {
     md +=
@@ -35,6 +54,10 @@ function generateMarkdownForSchema(schema, component) {
       md += `| ${param.name} | ${param.type} | ${param.description} |\n`;
     }
 
+    if (hasParentParams) {
+      md += generatedInheritedTableItems(schema.parents, parentSchemas, 'parameters', 'parameterOverrides');
+    }
+
     md +=`\n**Example${schema.examples.length > 1 ? 's' : ''}:**\n\n`;
 
     for (const example of schema.examples) {
@@ -45,10 +68,10 @@ function generateMarkdownForSchema(schema, component) {
     }
   }
 
-  if (schema.properties) {
+  if (schema.properties || hasParentProps) {
     md += '\n## Properties\n';
 
-    if (schema.properties.length == 0) {
+    if (schema.properties.length == 0 && !hasParentProps) {
       md += '\nThis component has no exposed properties';
     } else {
       md +=
@@ -62,7 +85,42 @@ The following properties are readable by property accessors (eg render state and
       for (const prop of schema.properties) {
         md += `| ${prop.name} | ${prop.type} | ${prop.description} |\n`;
       }
+
+      if (hasParentProps) {
+        md += generatedInheritedTableItems(schema.parents, parentSchemas, 'properties', 'propertyOverrides');
+      }
     }
+  }
+
+  return md;
+}
+
+function generatedInheritedTableItems(parents, parentSchemas, entriesKey, overridesKey) {
+  let md = '';
+  let indicator = '\\*';
+  let footnotes = '';
+  for (const parent of parents) {
+    const parentSchema = parentSchemas[parent.name];
+    const overrides = parent[overridesKey] || {};
+    let hasEntry = false;
+    for (const entry of parentSchema[entriesKey]) {
+      const override = overrides[entry.name] || {};
+      if (override.removed) {
+        continue;
+      }
+      md += `| ${entry.name}${indicator} | ${entry.type} | ${override.description || entry.description} |\n`;
+      hasEntry = true;
+    }
+
+    if (hasEntry) {
+      footnotes += `${indicator} from [[${parent.name}]]\n`;
+    }
+    
+    indicator += '\\*';
+  }
+
+  if (footnotes.length) {
+    md += '\n' + footnotes;
   }
 
   return md;

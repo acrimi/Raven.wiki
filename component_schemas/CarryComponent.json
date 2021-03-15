@@ -1,6 +1,19 @@
 {
   "name": "CarryComponent",
   "description": "`CarryComponent` holds a reference to another entity that is being carried by the current entity. The carried entity will be attached via `TransformComponent`s and will have its position and orientation continually kept in sync with the holding entity. This can optionally be applied to the z axis as well, which will cause any forces along that axis, including gravity, to be continually negated while the entity is held.",
+  "parents": [
+    {
+      "name": "ChildLinkedComponent",
+      "propertyOverrides": {
+        "childId": {
+          "description": "The id of the entity that is being carried, or -1 if no entity is currently being carried"
+        },
+        "hasChild": {
+          "description": "True if an entity is currently being carried, false otherwise"
+        }
+      }
+    }
+  ],
   "examples": [
     {
       "anchor": {
@@ -32,16 +45,5 @@
       "description": "The position on the z axis the carried entity should be kept at. A `ZComponent` will be added to the carried entity if not already present if this value is specified."
     }
   ],
-  "properties": [
-    {
-      "name": "childId",
-      "type": "int",
-      "description": "The id of the entity that is being carried, or -1 if no entity is currently being carried"
-    },
-    {
-      "name": "hasChild",
-      "type": "boolean",
-      "description": "True if an entity is currently being carried, false otherwise"
-    }
-  ]
+  "properties": []
 }

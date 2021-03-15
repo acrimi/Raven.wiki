@@ -1,3 +1,5 @@
+<sub>Extends [[ChildLinkedComponent]]</sub>
+
 `CarryComponent` holds a reference to another entity that is being carried by the current entity. The carried entity will be attached via `TransformComponent`s and will have its position and orientation continually kept in sync with the holding entity. This can optionally be applied to the z axis as well, which will cause any forces along that axis, including gravity, to be continually negated while the entity is held.
 
 ## Configuration
@@ -29,5 +31,7 @@ The following properties are readable by property accessors (eg render state and
 
 | Key | Type | Description |
 |:----|:-----|:------------|
-| childId | int | The id of the entity that is being carried, or -1 if no entity is currently being carried |
-| hasChild | boolean | True if an entity is currently being carried, false otherwise |
+| childId\* | int | The id of the entity that is being carried, or -1 if no entity is currently being carried |
+| hasChild\* | boolean | True if an entity is currently being carried, false otherwise |
+
+\* from [[ChildLinkedComponent]]
