@@ -6,6 +6,7 @@
     * [[CarryComponent]]
     * [[ChildLinkedComponent]]
     * [[SpatialComponent]]
+    * [[StatefulComponent]]
 
     </details>
   * <details><summary>[[Events]]</summary>
