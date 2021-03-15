@@ -2,7 +2,7 @@
 
 ## Configuration
 
-The following parameters can be used to configure the action's behavior:
+When used inside the `components` block, the initial state of the component can be configured with the following parameters:
 
 | Key | Type | Description |
 |:----|:-----|:------------|
@@ -13,7 +13,7 @@ The following parameters can be used to configure the action's behavior:
 **Examples:**
 
 ```json
-{
+"AIChargeComponent": {
   "targetEntityTypes": [
     "player",
     "npc"
@@ -26,7 +26,7 @@ The following parameters can be used to configure the action's behavior:
 }
 ```
 ```json
-{
+"AIChargeComponent": {
   "targetEntityTypes": "player",
   "avoidTerrains": [
     "water",

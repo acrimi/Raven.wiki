@@ -2,7 +2,7 @@ Holds the state for simple patrol behavior where the entity will move, stop, and
 
 ## Configuration
 
-The following parameters can be used to configure the action's behavior:
+When used inside the `components` block, the initial state of the component can be configured with the following parameters:
 
 | Key | Type | Description |
 |:----|:-----|:------------|
@@ -22,7 +22,7 @@ The following parameters can be used to configure the action's behavior:
 **Examples:**
 
 ```json
-{
+"AIPatrolComponent": {
   "minIdleTime": 1000,
   "minDirectionTime": 500,
   "maxBlockedTime": 500,
@@ -40,7 +40,7 @@ The following parameters can be used to configure the action's behavior:
 }
 ```
 ```json
-{
+"AIPatrolComponent": {
   "minIdleTime": 0,
   "perimeter": {
     "width": 160,
