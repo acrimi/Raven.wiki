@@ -1,0 +1,47 @@
+{
+  "name": "CarryComponent",
+  "description": "`CarryComponent` holds a reference to another entity that is being carried by the current entity. The carried entity will be attached via `TransformComponent`s and will have its position and orientation continually kept in sync with the holding entity. This can optionally be applied to the z axis as well, which will cause any forces along that axis, including gravity, to be continually negated while the entity is held.",
+  "examples": [
+    {
+      "anchor": {
+        "x": 2,
+        "y": 0
+      },
+      "zPosition": 16
+    }
+  ],
+  "parameters": [
+    {
+      "name": "anchor",
+      "type": "object",
+      "description": "Defines how the carried entity should be attached relative to this entity's position"
+    },
+    {
+      "name": "nbsp;nbsp;nbsp;nbsp;x",
+      "type": "float",
+      "description": "The left position of the carried entity relative to the holding entity's left position. Defaults to `0`."
+    },
+    {
+      "name": "nbsp;nbsp;nbsp;nbsp;y",
+      "type": "float",
+      "description": "The bottom position of the carried entity relative to the holding entity's bottom position. Defaults to `0`."
+    },
+    {
+      "name": "zPosition",
+      "type": "float",
+      "description": "The position on the z axis the carried entity should be kept at. A `ZComponent` will be added to the carried entity if not already present if this value is specified."
+    }
+  ],
+  "properties": [
+    {
+      "name": "childId",
+      "type": "int",
+      "description": "The id of the entity that is being carried, or -1 if no entity is currently being carried"
+    },
+    {
+      "name": "hasChild",
+      "type": "boolean",
+      "description": "True if an entity is currently being carried, false otherwise"
+    }
+  ]
+}
