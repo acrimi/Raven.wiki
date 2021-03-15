@@ -36,7 +36,7 @@
     },
     {
       "name": "exitStates",
-      "type": "(string|object)[]",
+      "type": "(string\\|object)[]",
       "description": "An array of states that will be passed through when going from the `\"active\"` state to the `\"inactive\"` state. Each state can be defined as either an object with a single key value pair corresponding the state's name and duration, or as a string representing the state name. States defined as a string will have an infinite duration. The array values can be heterogenous."
     },
     {
