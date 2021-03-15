@@ -9,6 +9,7 @@
     * [[CorneringComponent]]
     * [[DeathComponent]]
     * [[GrabComponent]]
+    * [[HealthComponent]]
     * [[SpatialComponent]]
     * [[StatefulComponent]]
 

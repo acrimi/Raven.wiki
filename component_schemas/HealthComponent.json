@@ -1,0 +1,23 @@
+{
+  "name": "HealthComponent",
+  "description": "`HealthComponent` stores the entity's health points. When current `hp` value reaches zero, the entity's [[DeathComponent]] will be activated, if present, otherwise the entity will be destroyed.",
+  "examples": [
+    {
+      "maxHp": 150,
+      "initialHp": 100
+    }
+  ],
+  "parameters": [
+    {
+      "name": "maxHp",
+      "type": "int",
+      "description": "The maximum amount of hp this entity can have. Defaults to `1`."
+    },
+    {
+      "name": "initialHp",
+      "type": "int",
+      "description": "The entity's initial hp value, bounded by `maxHp`. Defaults to the value of `maxHp`."
+    }
+  ],
+  "properties": []
+}
