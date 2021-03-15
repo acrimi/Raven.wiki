@@ -4,6 +4,7 @@
     * [[AIChargeComponent]]
     * [[AIPatrolComponent]]
     * [[CarryComponent]]
+    * [[ChildLinkedComponent]]
     * [[SpatialComponent]]
 
     </details>

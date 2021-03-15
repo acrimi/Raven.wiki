@@ -19,28 +19,30 @@ function generateDocs(directory, component) {
 
 function generateMarkdownForSchema(schema, component) {
   let md = schema.description;
-  md +=
-`
+  md += '\n\n## Configuration\n\n'
 
-## Configuration
-
-${component ? componentConfigurationPreface : actionConfigurationPreface}
+  if (schema.parameters.length == 0) {
+    md += 'This component doesn\'t accept any configuration parameters\n';
+  } else {
+    md +=
+`${component ? componentConfigurationPreface : actionConfigurationPreface}
 
 | Key | Type | Description |
 |:----|:-----|:------------|
 `;
 
-  for (const param of schema.parameters) {
-    md += `| ${param.name} | ${param.type} | ${param.description} |\n`;
-  }
+    for (const param of schema.parameters) {
+      md += `| ${param.name} | ${param.type} | ${param.description} |\n`;
+    }
 
-  md +=`\n**Example${schema.examples.length > 1 ? 's' : ''}:**\n\n`;
+    md +=`\n**Example${schema.examples.length > 1 ? 's' : ''}:**\n\n`;
 
-  for (const example of schema.examples) {
-    const exampleString = JSON.stringify(example, null, 2);
-    md += '```json\n';
-    md += component ? `"${schema.name}": ${exampleString}` : exampleString;
-    md += '\n```\n';
+    for (const example of schema.examples) {
+      const exampleString = JSON.stringify(example, null, 2);
+      md += '```json\n';
+      md += component ? `"${schema.name}": ${exampleString}` : exampleString;
+      md += '\n```\n';
+    }
   }
 
   if (schema.properties) {
