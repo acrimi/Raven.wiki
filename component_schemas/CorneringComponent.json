@@ -1,0 +1,17 @@
+{
+  "name": "CorneringComponent",
+  "description": "`CorneringComponent` adds the ability for an entity to automatically move around the corners of collision objects within a certain threshold. This gives movements some leniency and removes the need for an entity to be perfectly aligned in order the move around collision objects.",
+  "examples": [
+    {
+      "corneringSpeed": 200
+    }
+  ],
+  "parameters": [
+    {
+      "name": "corneringSpeed",
+      "type": "float",
+      "description": "The speed at which the entity will move around corners, in gl units per second"
+    }
+  ],
+  "properties": []
+}

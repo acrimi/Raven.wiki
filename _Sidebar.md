@@ -6,6 +6,9 @@
     * [[CarryComponent]]
     * [[ChildLinkedComponent]]
     * [[CollisionComponent]]
+    * [[CorneringComponent]]
+    * [[DeathComponent]]
+    * [[GrabComponent]]
     * [[SpatialComponent]]
     * [[StatefulComponent]]
 

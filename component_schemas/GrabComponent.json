@@ -1,0 +1,21 @@
+{
+  "name": "GrabComponent",
+  "description": "`GrabComponent` is a simple extension of `StatefulComponent` to represent a grabbing action by the entity. The component will be activated automatically when its `targetId` property is set to a valid entity id.",
+  "parents": [
+    {
+      "name": "StatefulComponent"
+    }
+  ],
+  "examples": [
+    {
+      "enterStates": [
+        { "acquire": 100 }
+      ],
+      "exitStates": [
+        { "release": 100 }
+      ]
+    }
+  ],
+  "parameters": [],
+  "properties": []
+}
