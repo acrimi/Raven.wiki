@@ -17,12 +17,12 @@
       "description": "Defines how the carried entity should be attached relative to this entity's position"
     },
     {
-      "name": "nbsp;nbsp;nbsp;nbsp;x",
+      "name": "&nbsp;&nbsp;&nbsp;&nbsp;x",
       "type": "float",
       "description": "The left position of the carried entity relative to the holding entity's left position. Defaults to `0`."
     },
     {
-      "name": "nbsp;nbsp;nbsp;nbsp;y",
+      "name": "&nbsp;&nbsp;&nbsp;&nbsp;y",
       "type": "float",
       "description": "The bottom position of the carried entity relative to the holding entity's bottom position. Defaults to `0`."
     },
