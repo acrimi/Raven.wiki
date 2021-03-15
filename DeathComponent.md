@@ -1,6 +1,6 @@
 <sup>Extends [[StatefulComponent]]</sup>
 
-`DeathComponent` is a simple extension of `StatefulComponent` to represent a death animation for an entity. The component can be activated manually or will be activated automatically if `HealthComponent` is present on the entity and its `hp` property reaches `0`. The entity will be fully destroyed when the `"active"` state completes.
+`DeathComponent` is a simple extension of [[StatefulComponent]] to represent a death animation for an entity. The component can be activated manually or will be activated automatically if [[HealthComponent]] is present on the entity and its `hp` property reaches `0`. The entity will be fully destroyed when the `"active"` state completes.
 
 ## Configuration
 

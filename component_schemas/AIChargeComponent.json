@@ -1,6 +1,6 @@
 {
   "name": "AIChargeComponent",
-  "description": "`AIChargeComponent` works alongside `ChargeComponent` and `SightComponent` to trigger a charge behavior when another entity enters this entity's line of sight. The charge will not trigger if the entity has collision enabled via its `CollisionComponent` and there are any collision objects blocking the path to the targeted entity. This can optionally be expanded to include certain terrain types as well. Once activated, the projected charge path will be reevaluated up to a certain distance each frame to see if a collision tile or terrain will block the next movement and cancel the charge if necessary.",
+  "description": "`AIChargeComponent` works alongside [[ChargeComponent]] and [[SightComponent]] to trigger a charge behavior when another entity enters this entity's line of sight. The charge will not trigger if the entity has collision enabled via its [[CollisionComponent]] and there are any collision objects blocking the path to the targeted entity. This can optionally be expanded to include certain terrain types as well. Once activated, the projected charge path will be reevaluated up to a certain distance each frame to see if a collision tile or terrain will block the next movement and cancel the charge if necessary.",
   "examples": [
     {
       "targetEntityTypes": ["player", "npc"],

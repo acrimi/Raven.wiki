@@ -1,6 +1,6 @@
 <sup>Extends [[StatefulComponent]]</sup>
 
-`GrabComponent` is a simple extension of `StatefulComponent` to represent a grabbing action by the entity. The component will be activated automatically when its `targetId` property is set to a valid entity id.
+`GrabComponent` is a simple extension of [[StatefulComponent]] to represent a grabbing action by the entity. The component will be activated automatically when its `targetId` property is set to a valid entity id.
 
 ## Configuration
 

@@ -1,4 +1,4 @@
-Holds the state for simple patrol behavior where the entity will move, stop, and change direction at random, bounded intervals. The patrol route can be optionally bounded to a specific perimeter so that the entity will not leave the area, and will continuously move toward it if they somehow end up outside of bounds. The movement logic will do its best to avoid collision objects if the entity has collision enabled via its `CollisionComponent`, and can be optionally expanded to avoid certain terrain types as well.
+Holds the state for simple patrol behavior where the entity will move, stop, and change direction at random, bounded intervals. The patrol route can be optionally bounded to a specific perimeter so that the entity will not leave the area, and will continuously move toward it if they somehow end up outside of bounds. The movement logic will do its best to avoid collision objects if the entity has collision enabled via its [[CollisionComponent]], and can be optionally expanded to avoid certain terrain types as well.
 
 ## Configuration
 
