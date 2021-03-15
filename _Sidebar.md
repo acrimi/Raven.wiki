@@ -5,6 +5,7 @@
     * [[AIPatrolComponent]]
     * [[CarryComponent]]
     * [[ChildLinkedComponent]]
+    * [[CollisionComponent]]
     * [[SpatialComponent]]
     * [[StatefulComponent]]
 

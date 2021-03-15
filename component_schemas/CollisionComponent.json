@@ -1,0 +1,25 @@
+{
+  "name": "CollisionComponent",
+  "description": "The `CollisionComponent` controls whether or not an entity should be treated as a collision object. Collision checks against other entities and against the map environment can be configured independently.",
+  "examples": [
+    {
+      "environmentSolidity": true,
+      "entitySolidity": true
+    }
+  ],
+  "parameters": [
+    {
+      "name": "environmentSolidity",
+      "type": "boolean",
+      "description": "True if the entity should check for collisions against tile colliders from the tile map. Defaults to `false`."
+    },
+    {
+      "name": "entitySolidity",
+      "type": "boolean",
+      "description": "True if the entity should check for collisions against other entities. Defaults to `false`."
+    }
+  ],
+  "properties": [
+    
+  ]
+}
