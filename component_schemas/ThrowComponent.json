@@ -1,0 +1,60 @@
+{
+  "name": "ThrowComponent",
+  "description": "`ThrowComponent` is an extension of `StatefulComponent` that represents a throwing action. While the component is `\"active\"`, a continuous force will be applied to its target entity along the 2d plane and optionally along the z axis. The target will have its [[TransformComponent]] detached, if necessary, and can also have a hit code added to its [[HitBoxComponent]] to become a projectile.\n\nThe component does not support custom enter/exit states, and cannot be initialized in a non-inactive state. Instead, the component always has a single exit state named `\"followThrough\"` that has a configurable duration parameter.",
+  "parents": [
+    {
+      "name": "StatefulComponent",
+      "parameterOverrides": {
+        "isActive": {
+          "removed": true
+        },
+        "initialState": {
+          "removed": true
+        },
+        "enterStates": {
+          "removed": true
+        },
+        "exitStates": {
+          "removed": true
+        },
+        "&nbsp;&nbsp;&nbsp;&nbsp;[stateName]": {
+          "removed": true
+        }
+      }
+    },
+    {
+      "name": "ChildLinkedComponent"
+    }
+  ],
+  "examples": [
+    {
+      "duration": 300,
+      "followThrough": 100,
+      "force": 13000,
+      "verticalForce": 4000,
+      "hitCode": 2
+    }
+  ],
+  "parameters": [
+    {
+      "name": "force",
+      "type": "float",
+      "description": "The horizontal force that will be applied to thrown entity in the direction of the thrower's orientation while the component is active. Measured relative to gl units (mass * glUnits/second^2). Defaults to `0`."
+    },
+    {
+      "name": "verticalForce",
+      "type": "float",
+      "description": "The force along the z axis that will be applied to thrown entity while the component is active. Measured relative to gl units (mass * glUnits/second^2). Defaults to `0`."
+    },
+    {
+      "name": "hitCode",
+      "type": "int",
+      "description": "An optional hit code that will be set on the thrown entity's [[HitBoxComponent]], if present."
+    },
+    {
+      "name": "followThrough",
+      "type": "The duration, in milliseconds, of the the follow through exit state. Defaults to `0`."
+    }
+  ],
+  "properties": []
+}
