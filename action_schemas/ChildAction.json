@@ -23,7 +23,7 @@
     {
       "name": "linkedBy",
       "type": "string",
-      "description": "The name of a component that implements [[ChildLinkedComponent]]. The target child will be determined by the value of the component's `childId` property, optionally filtered against `type` and `tag` if preset."
+      "description": "The name of a component that implements [[ChildLinkedComponent]]. The target child will be determined by the value of the component's `childId` property, optionally filtered against `type` and `tag` if present."
     }
   ]
 }
