@@ -1,0 +1,31 @@
+{
+  "name": "SurfaceComponent",
+  "description": "`SurfaceComponent` represents an entity's ability to act as a surface for other entities to be placed upon. As entities move into this entity's bounds, they will automatically be attached as children via [[TransformComponents]]. This component will then serve as the source for friction and terrain properties for those entities instead of the underlying tile map.",
+  "examples": [
+    {
+      "attachThreshold": 0.2,
+      "terrain": "ice",
+      "frictionCoefficient": 0.7
+    }
+  ],
+  "parameters": [
+    {
+      "name": "attachThreshold",
+      "type": "float",
+      "description": "How much an entity needs to overlap the surface entity before it is attached as a child, as a percentage of the child entity's total surface area, from `0` to `1`. Defaults to `0.5`."
+    },
+    {
+      "name": "terrain",
+      "type": "string",
+      "description": "An optional terrain that will be presented to entities that are attached to this surface."
+    },
+    {
+      "name": "frictionCoefficient",
+      "type": "float",
+      "description": "The friction coefficient that will be presented to entities that are attached to this surface. Defaults to `1`."
+    }
+  ],
+  "properties": [
+    
+  ]
+}
