@@ -1,0 +1,54 @@
+{
+  "name": "OpenableComponent",
+  "description": "`OpenableComponent` is an extension of [[StatefulComponent]] that represents and open/closed state of an entity. The `\"active\"` state corresponds to being open, and `\"inactive\"` to being closed. Alias events `\"isOpen\"` and `\"isClosed\"` will be fired in addition to the standard `\"openableComponentActive\"` and `\"openableComponentInactive\"` events.",
+  "parents": [
+    {
+      "name": "StatefulComponent"
+    }
+  ],
+  "examples": [
+    {
+      "opened": true,
+      "oneWay": false,
+      "enterStates": [
+        { "opening": 200 }
+      ],
+      "exitStates": [
+        { "closing": 200 }
+      ]
+    },
+    {
+      "isActive": true,
+      "duration": 2000
+    },
+    {
+      "exitStates": ["jammed"],
+      "initialState": "jammed",
+      "oneWay": true
+    }
+  ],
+  "parameters": [
+    {
+      "name": "opened",
+      "type": "boolean",
+      "description": "Alias for `isActive`. If present, `initialState` and `isActive` will be ignored"
+    },
+    {
+      "name": "oneWay",
+      "type": "boolean",
+      "description": "If true, the component will only change states once, meaning, for instance, if it starts closed and moves to opened, it will not return to closed and deactivation requests will be ignored."
+    }
+  ],
+  "properties": [
+    {
+      "name": "isOpened",
+      "type": "boolean",
+      "description": "Alias for `isActive`"
+    },
+    {
+      "name": "isClosed",
+      "type": "boolean",
+      "description": "Alias for `isInactive`"
+    }
+  ]
+}
