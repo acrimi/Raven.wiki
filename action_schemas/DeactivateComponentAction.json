@@ -1,0 +1,20 @@
+{
+  "name": "DeactivateComponentAction",
+  "description": "`DeactivateComponentAction` is an implementation of [[ComponentAction]] that deactivates one or more [[StatefulComponent]]s. If any of the components specified either do not extend from [[StatefulComponent]] or are not currently attached to the entity, the action will have no effect for that component.",
+  "parents": [
+    {
+      "name": "ComponentAction"
+    }
+  ],
+  "examples": [
+    {
+      "action": "DeactivateComponentAction",
+      "components": ["InvulnerabilityCompontn", "StunComponent"]
+    },
+    {
+      "action": "DeactivateComponentAction",
+      "component": "DeathComponent"
+    }
+  ],
+  "parameters": []
+}

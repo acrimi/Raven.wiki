@@ -10,7 +10,7 @@ The following parameters can be used to configure the action's behavior:
 |:----|:-----|:------------|
 | type | string | The type of the child entity that should be targeted by the action |
 | tag | string | The tag of the child entity that should be targeted by the action |
-| linkedBy | string | The name of a component that implements [[ChildLinkedComponent]]. The target child will be determined by the value of the component's `childId` property, optionally filtered against `type` and `tag` if preset. |
+| linkedBy | string | The name of a component that implements [[ChildLinkedComponent]]. The target child will be determined by the value of the component's `childId` property, optionally filtered against `type` and `tag` if present. |
 
 **Example:**
 
