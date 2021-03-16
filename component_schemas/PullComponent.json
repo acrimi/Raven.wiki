@@ -1,0 +1,28 @@
+{
+  "name": "PullComponent",
+  "description": "`PullComponent` represents a pulling action by an entity. When a target entity with a [[PullableComponent]] is set and the component is activated, the corresponding system will pull the target entity to a certain position at the speed specified.",
+  "parents": [
+    {
+      "name": "StatefulComponent"
+    }
+  ],
+  "examples": [
+    {
+      "pullSpeed": 30,
+      "enterStates": [
+        { "strain": 100 }
+      ],
+      "exitStates": [
+        { "release": 200 }
+      ]
+    }
+  ],
+  "parameters": [
+    {
+      "name": "pullSpeed",
+      "type": "float",
+      "description": "The constant speed, in gl units per second, that the target entity will be pulled at while active. Defaults to `0`."
+    }
+  ],
+  "properties": []
+}

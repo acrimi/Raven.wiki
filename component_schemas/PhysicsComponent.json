@@ -1,0 +1,29 @@
+{
+  "name": "PhysicsComponent",
+  "description": "`PhysicsComponent` encapsulates the state of an entity as a dynamic physics object, including its mass, speed, acceleration, and any forces currently being exerted up on it.",
+  "examples": [
+    {
+      "mass": 30,
+      "coefficientOfFriction": 0.75
+    }
+  ],
+  "parameters": [
+    {
+      "name": "mass",
+      "type": "float",
+      "description": "The mass, in kilograms, of the entity. Defaults to `60`."
+    },
+    {
+      "name": "coefficientOfFriction",
+      "type": "float",
+      "description": "The coefficient used to calculate both traction for thrust and kinetic friction for movement. Defaults to `1`."
+    }
+  ],
+  "properties": [
+    {
+      "name": "speed",
+      "type": "float",
+      "description": "The current scalar speed of the entity, in gl units per second."
+    }
+  ]
+}

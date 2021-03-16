@@ -1,0 +1,33 @@
+{
+  "name": "PushComponent",
+  "description": "`PushComponent` represents a pushing action by an entity. When the entity is moving into a solid object for a sufficient amount of time, the component will activate and attempt to find an entity with a [[PushableComponent]] to target.",
+  "parents": [
+    {
+      "name": "StatefulComponent"
+    }
+  ],
+  "examples": [
+    {
+      "pushSpeed": 30,
+      "enterStates": [
+        { "strain": 100 }
+      ],
+      "exitStates": [
+        { "release": 200 }
+      ]
+    }
+  ],
+  "parameters": [
+    {
+      "name": "pushSpeed",
+      "type": "float",
+      "description": "The constant speed, in gl units per second, that the target entity will be pushed at while active. Defaults to `0`."
+    },
+    {
+      "name": "pushDelay",
+      "type": "float",
+      "description": "An optional delay, in milliseconds, before activating the component after moving into an object. Defaults to `0`."
+    }
+  ],
+  "properties": []
+}
