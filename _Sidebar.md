@@ -38,7 +38,24 @@
     </details>
   * <details><summary>[[Events]]</summary>
 
+    * [[ActivateComponentAction]]
+    * [[AddComponentAction]]
     * [[AttachComponentAction]]
+    * [[ChildAction]]
+    * [[ComponentAction]]
+    * [[DeactivateComponentAction]]
+    * [[DestroyChildAction]]
+    * [[DestroyEntityAction]]
+    * [[DetachChildAction]]
+    * [[DetachComponentAction]]
+    * [[EventAction]]
+    * [[RemoveComponentAction]]
+    * [[ResetComponentAction]]
+    * [[SpawnAction]]
+    * [[SpawnChildAction]]
+    * [[StopSoundAction]]
+    * [[ToggleStateAction]]
+    * [[TriggerSoundAction]]
 
     </details>
   * [[Update Scope]]  
