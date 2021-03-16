@@ -6,7 +6,7 @@ When used inside the `components` block, the initial state of the component can 
 
 | Key | Type | Description |
 |:----|:-----|:------------|
-| targetEntityTypes | string|string[] | One or more entity types that will trigger a charge if visible |
+| targetEntityTypes | string\|string[] | One or more entity types that will trigger a charge if visible |
 | avoidTerrains | string[] | An optional list of terrains that should be treated as blocking the entity's charge path |
 | lookahead | float | The forward distance that will be checked during charge to determine if the charge should be canceled. Defaults to 1/2 of the entity's size along the axis of the charge. |
 

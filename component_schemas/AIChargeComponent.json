@@ -16,7 +16,7 @@
   "parameters": [
     {
       "name": "targetEntityTypes",
-      "type": "string|string[]",
+      "type": "string\\|string[]",
       "description": "One or more entity types that will trigger a charge if visible"
     },
     {
