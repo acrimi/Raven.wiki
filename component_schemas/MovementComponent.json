@@ -1,0 +1,29 @@
+{
+  "name": "MovementComponent",
+  "description": "`MovementComponent` defines an entity's ability to move on its own without external force. In practice, it provides a layer of abstraction to easily move an entity in a given direction in conjuction with the [[PhysicsComponent]].",
+  "examples": [
+    {
+      "maxSpeed": 100,
+      "baseMovementForce": 30000
+    }
+  ],
+  "parameters": [
+    {
+      "name": "baseMovementForce",
+      "type": "float",
+      "description": "The default force, that will be applied to move the entity. The force is expressed relative to gl units (mass * glUnits/seconds^2). Defaults to `500`."
+    },
+    {
+      "name": "maxSpeed",
+      "type": "float",
+      "description": "The absolute maximum speed the entity should move itself. Once reached, no more force will be applied by the movement sytem."
+    }
+  ],
+  "properties": [
+    {
+      "name": "isMoving",
+      "type": "boolean",
+      "description": ""
+    }
+  ]
+}

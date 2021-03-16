@@ -1,0 +1,17 @@
+{
+  "name": "InteractionComponent",
+  "description": "`InteractionComponent` describes an entity's ability to interact with entity's that have an [[InteractableComponent]]. A spatial scan will check for interactable entities within a given range and store their id in the component's `targetId` property, where it can be used by other systems such as the `InputSystem`.",
+  "examples": [
+    {
+      "range": 2
+    }
+  ],
+  "parameters": [
+    {
+      "name": "range",
+      "type": "float",
+      "description": "The distance, in gl units, according to the entity's orientation that will be checked for interactable entities"
+    }
+  ],
+  "properties": []
+}
