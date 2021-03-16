@@ -1,0 +1,35 @@
+{
+  "name": "ZComponent",
+  "description": "`ZComponent` defines the position and size of an entity along the z axis. Without this component, entities will function in purely 2D space. It also stores the physics properties for the entity along the z axis such as velocity, acceleration, and external forces being applied.",
+  "examples": [
+    {
+      "position": 16,
+      "depth": 16,
+      "dragCoefficient": 0.7
+    }
+  ],
+  "parameters": [
+    {
+      "name": "position",
+      "type": "float",
+      "description": "The entity's initial position on the z axis. Defaults to `0`."
+    },
+    {
+      "name": "depth",
+      "type": "float",
+      "description": "The entity's size in the z axis. Defaults to `0`."
+    },
+    {
+      "name": "dragCoefficient",
+      "type": "float",
+      "description": "The coefficient that will be used to calculate the entity's drag due to air resistance when moving on the z axis. Defaults to `0`."
+    }
+  ],
+  "properties": [
+    {
+      "name": "position",
+      "type": "float",
+      "description": "The entity's current position on the z axis"
+    }
+  ]
+}
