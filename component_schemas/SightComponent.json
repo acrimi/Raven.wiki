@@ -1,0 +1,19 @@
+{
+  "name": "SightComponent",
+  "description": "`SightComponent` represents an entity's ability to see other entities. All entities that fall within its range of sight will be tracked in the component for reference by other systems. The entity's sight is limited to a box projected forward according to the entity's orientation with a relative width to match that of the entity.",
+  "examples": [
+    {
+      "range": 160
+    }
+  ],
+  "parameters": [
+    {
+      "name": "range",
+      "type": "float",
+      "description": "The distance, in gl units, the entity can see in front of itself. Defaults to `0`."
+    }
+  ],
+  "properties": [
+    
+  ]
+}

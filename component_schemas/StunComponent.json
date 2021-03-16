@@ -1,0 +1,16 @@
+{
+  "name": "StunComponent",
+  "description": "`StunComponent` is a simple extension of [[StatefulComponent]] to represent an stunned state for an entity. It will automatically be activated if a [[HurtBoxComponent]] is present and has detected a hit.",
+  "parents": [
+    {
+      "name": "StatefulComponent"
+    }
+  ],
+  "examples": [
+    {
+      "duration": 600
+    }
+  ],
+  "parameters": [],
+  "properties": []
+}

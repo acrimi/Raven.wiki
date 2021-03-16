@@ -1,0 +1,27 @@
+{
+  "name": "SelfDestructComponent",
+  "description": "`SelfDestructComponent` is a simple extension of [[StatefulComponent]] to represent a timed lifecycle for an entity. Once the `\"active\"` state completes, the entity's [[HealthComponent]] will have its `hp` set to `0`, if present, otherwise the entity will be destroyed. This is useful when chained with [[HealthComponent]] and [[DeathComponent]] to give an entity a finite lifespan while maintaining a separate death state.",
+  "parents": [
+    {
+      "name": "StatefulComponent"
+    }
+  ],
+  "examples": [
+    {
+      "duration": 1000,
+      "initialState": "countdown",
+      "enterStates": [
+        { "countdown": 500 }
+      ],
+      "exitStates": [
+        { "fade": 1000 }
+      ]
+    },
+    {
+      "duration": 700,
+      "isActive": true
+    }
+  ],
+  "parameters": [],
+  "properties": []
+}
