@@ -1,0 +1,20 @@
+{
+  "name": "ToggleStateAction",
+  "description": "`ToggleStateAction` is an implementation of [[ComponentAction]] that toggles the current state of one or more [[StatefulComponent]]s. The states will be toggled such that if a component is in its `\"active\"` state or one of its enter states, the component will be deactivated, otherwise it will be activated. If any of the components specified either do not extend from [[StatefulComponent]] or are not currently attached to the entity, the action will have no effect for that component.",
+  "parents": [
+    {
+      "name": "ComponentAction"
+    }
+  ],
+  "examples": [
+    {
+      "action": "ToggleStateAction",
+      "components": ["InvulnerabilityCompontn", "StunComponent"]
+    },
+    {
+      "action": "ToggleStateAction",
+      "component": "DeathComponent"
+    }
+  ],
+  "parameters": []
+}
