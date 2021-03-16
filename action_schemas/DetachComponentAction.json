@@ -1,0 +1,28 @@
+{
+  "name": "DetachComponentAction",
+  "description": "`DetachComponentAction` is an implementation of [[ComponentAction]] that detaches one or more components from an entity and optionally resets them to their default configuration for that entity type. If any of the components are not currently attached to the entity, the action has no effect for that component.",
+  "parents": [
+    {
+      "name": "ComponentAction"
+    }
+  ],
+  "examples": [
+    {
+      "action": "DetachComponentAction",
+      "components": ["PhysicsComponent", "CollisionComponent"],
+      "reset": true
+    },
+    {
+      "action": "DetachComponentAction",
+      "component": "PhysicsComponent",
+      "reset": false
+    }
+  ],
+  "parameters": [
+    {
+      "name": "reset",
+      "type": "boolean",
+      "description": "Optional flag to indicate if the components should be reset to their initial configuration before being detached. Defaults to `false`."
+    }
+  ]
+}

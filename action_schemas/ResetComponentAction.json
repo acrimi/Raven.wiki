@@ -1,0 +1,20 @@
+{
+  "name": "ResetComponentAction",
+  "description": "`ResetComponentAction` is an implementation of [[ComponentAction]] that resets one or more components attached to an entity to their default configuration for that entity type. If any of the components are not currently attached to the entity, the action will have no effect for that component.",
+  "parents": [
+    {
+      "name": "ComponentAction"
+    }
+  ],
+  "examples": [
+    {
+      "action": "ResetComponentAction",
+      "components": ["HitBoxComponent", "CollisionComponent"]
+    },
+    {
+      "action": "ResetComponentAction",
+      "component": "PhysicsComponent"
+    }
+  ],
+  "parameters": []
+}
