@@ -1,0 +1,46 @@
+{
+  "name": "TriggerSoundAction",
+  "description": "`TriggerSoundAction` will trigger playback of a sound file when executed. The sound can either be a single predefined sound, or a list of possible sounds that will be chosen from at random.",
+  "examples": [
+    {
+      "action": "TriggerSoundAction",
+      "sound": "rumble.wav",
+      "volume": 0.6,
+      "loop": true,
+      "alias": "rockRumble"
+    },
+    {
+      "action": "TriggerSoundAction",
+      "soundSet": ["attack1.wav", "attack2.wav", "attack3.wav"],
+      "volume": 0.5,
+      "loop": false
+    }
+  ],
+  "parameters": [
+    {
+      "name": "sound",
+      "type": "string",
+      "description": "The name of the sound file to play. Ignored if `soundSet` is defined."
+    },
+    {
+      "name": "soundSet",
+      "type": "string[]",
+      "description": "An array of sound file names. Upon execution, one of these files will be chosen at random and played."
+    },
+    {
+      "name": "volume",
+      "type": "float",
+      "description": "The volume that the triggered sound will play at. Defaults to `1`."
+    },
+    {
+      "name": "loop",
+      "type": "boolean",
+      "description": "Whether or not the sound should play a single time or loop indefinitely. Defaults to `false`."
+    },
+    {
+      "name": "alias",
+      "type": "string",
+      "description": "An alias to assign to the sound being triggered. Can be used to later stop the specific sound triggered by this action."
+    }
+  ]
+}

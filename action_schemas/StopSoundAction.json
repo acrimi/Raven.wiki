@@ -1,0 +1,23 @@
+{
+  "name": "StopSoundAction",
+  "description": "`StopSoundAction` stops playback of a previously triggered sound. The sound will be retrieved based on its source audio file and the alias that was assigned when playback was started.",
+  "examples": [
+    {
+      "action": "StopSoundAction",
+      "sound": "rumble.wav",
+      "alias": "rockRumble"
+    }
+  ],
+  "parameters": [
+    {
+      "name": "sound",
+      "type": "string",
+      "description": "The name of the sound file that is the source of the sound that should be stopped."
+    },
+    {
+      "name": "streamAlias",
+      "type": "string",
+      "description": "The alias for the specific instance of the sound that needs to be stopped."
+    }
+  ]
+}
