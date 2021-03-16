@@ -1,4 +1,4 @@
-`ChildAction` is an abstract action meant to be extended by actions that execute some logic against a child of triggering entity. It cannot be invoked or passed to an event handler directly, but instead provides a shared implementation of child filtering logic to reduce redundant logic in other actions.
+`ChildAction` is an abstract action meant to be extended by actions that execute some logic against a child of triggering entity. It cannot be invoked or passed to an event handler directly, but instead provides a shared implementation of child filtering logic and ensure consistency in other actions.
 
 The child will be searched for either through the entity's [[TransformComponent]] or a specified [[ChildLinkedComponent]] implementation, with optional filtering by the child's `type` and `tag`. If a child is found that satisfies the given criteria, the implementing action's execution logic will be invoked against it.
 
@@ -16,7 +16,7 @@ The following parameters can be used to configure the action's behavior:
 
 ```json
 "eventName": {
-  "action": "ChildAction",
+  "action": "[ExtendingAction]",
   "type": "fireball",
   "tag": "magicSpawn",
   "linkedBy": "CarryComponent"

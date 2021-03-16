@@ -1,21 +1,9 @@
 {
   "name": "AttachComponentAction",
-  "description": "This action attaches one or more components to the entity and optionally resets it to its default configuration for that entity type. If any of the components are not currently detached from the entity, the action has no effect for that component.",
-  "parameters": [
+  "description": "`AttachComponentAction` is an implementation of [[ComponentAction]] that attaches one or more components to the entity and optionally resets them to their default configuration for that entity type. If any of the components are not currently detached from the entity, the action has no effect for that component.",
+  "parents": [
     {
-      "name": "components",
-      "type": "string[]",
-      "description": "Array of all components to be attached. Must be the full name of the component class."
-    },
-    {
-      "name": "component",
-      "type": "string",
-      "description": "Name of single component to be attached. Ignored if `components` is defined."
-    },
-    {
-      "name": "reset",
-      "type": "boolean",
-      "description": "Optional flag to indicate if the components should be reset to their initial configuration after being attached. Defaults to `false`."
+      "name": "ComponentAction"
     }
   ],
   "examples": [
@@ -28,6 +16,13 @@
       "action": "AttachComponentAction",
       "component": "PhysicsComponent",
       "reset": false
+    }
+  ],
+  "parameters": [
+    {
+      "name": "reset",
+      "type": "boolean",
+      "description": "Optional flag to indicate if the components should be reset to their initial configuration after being attached. Defaults to `false`."
     }
   ]
 }
