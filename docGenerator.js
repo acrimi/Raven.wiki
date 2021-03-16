@@ -113,7 +113,7 @@ function generatedInheritedTableItems(parents, parentSchemas, entriesKey, overri
     }
 
     if (hasEntry) {
-      footnotes += `<sup>${indicator} from [[${parent.name}]]</sup>\n`;
+      footnotes += `<sup>${indicator} from [[${parent.name}]]</sup>  \n`;
     }
     
     indicator += '\\*';

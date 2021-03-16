@@ -34,4 +34,4 @@ The following properties are readable by property accessors (eg render state and
 | childId\* | int | The id of the entity that is being carried, or -1 if no entity is currently being carried |
 | hasChild\* | boolean | True if an entity is currently being carried, false otherwise |
 
-<sup>\* from [[ChildLinkedComponent]]</sup>
+<sup>\* from [[ChildLinkedComponent]]</sup>  

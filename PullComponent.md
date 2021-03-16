@@ -17,7 +17,7 @@ When used inside the `components` block, the initial state of the component can 
 | initialState\* | string | The state the component will start in. Must be one of `"inactive"`, `"active"`, or any of the custom states provided via `enterStates` or `exitStates`. By default, the component will start in the `"inactive"` state. Setting a different initial state will not cause events to fire for entering that state. |
 | isActive\* | boolean | Equivalent to passing `"active"` to `initialState`. Defaults to `false`. |
 
-<sup>\* from [[StatefulComponent]]</sup>
+<sup>\* from [[StatefulComponent]]</sup>  
 
 **Example:**
 
@@ -48,4 +48,4 @@ The following properties are readable by property accessors (eg render state and
 | state\* | string | The name of the current state |
 | progress\* | float | The percentage, from `0` to `1`, of how much time has elapsed for the current state relative to its duration (elapsedTime / duration). If the current state has an infinite duration, this value is always `0`. |
 
-<sup>\* from [[StatefulComponent]]</sup>
+<sup>\* from [[StatefulComponent]]</sup>  

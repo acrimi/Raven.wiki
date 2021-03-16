@@ -15,4 +15,4 @@ The following properties are readable by property accessors (eg render state and
 | childId\* | int | The id of the entity contained by this component, or `-1` if the component has no contents. |
 | hasChild\* | boolean | True if this component is not empty. |
 
-<sup>\* from [[ChildLinkedComponent]]</sup>
+<sup>\* from [[ChildLinkedComponent]]</sup>  
