@@ -1,0 +1,18 @@
+{
+  "name": "DetachChildAction",
+  "description": "`DetachChildAction` is an implementation of [[ChildAction]] that detaches a child from the triggering entity. The child entity's id will be removed from the parent's [[TransformComponent]]'s `chilIds` list, and the child's [[TransformComponent]] will have its `parent` property cleared.",
+  "parents": [
+    {
+      "name": "ChildAction"
+    }
+  ],
+  "examples": [
+    {
+      "action": "DetachChildAction",
+      "type": "fireball",
+      "tag": "magicSpawn",
+      "linkedBy": "CarryComponent"
+    }
+  ],
+  "parameters": []
+}
