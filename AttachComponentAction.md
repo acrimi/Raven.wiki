@@ -13,7 +13,7 @@ The following parameters can be used to configure the action's behavior:
 **Examples:**
 
 ```json
-{
+"eventName": {
   "action": "AttachComponentAction",
   "components": [
     "PhysicsComponent",
@@ -23,7 +23,7 @@ The following parameters can be used to configure the action's behavior:
 }
 ```
 ```json
-{
+"eventName": {
   "action": "AttachComponentAction",
   "component": "PhysicsComponent",
   "reset": false

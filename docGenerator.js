@@ -64,7 +64,7 @@ function generateMarkdownForSchema(schema, component) {
     for (const example of schema.examples) {
       const exampleString = JSON.stringify(example, null, 2);
       md += '```json\n';
-      md += component ? `"${schema.name}": ${exampleString}` : exampleString;
+      md += `"${component ? schema.name : 'eventName'}": ${exampleString}`;
       md += '\n```\n';
     }
   }
