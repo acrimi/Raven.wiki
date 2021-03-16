@@ -1,0 +1,40 @@
+{
+  "name": "TriggerComponent [WIP]",
+  "description": "",
+  "parents": [
+    {
+      "name": "StatefulComponent"
+    }
+  ],
+  "examples": [
+    
+  ],
+  "parameters": [
+    {
+      "name": "triggers",
+      "type": "",
+      "description": ""
+    },
+    {
+      "name": "inverseTriggers",
+      "type": "",
+      "description": ""
+    },
+    {
+      "name": "destructionTriggers",
+      "type": "",
+      "description": ""
+    },
+    {
+      "name": "join",
+      "type": "",
+      "description": ""
+    },
+    {
+      "name": "invert",
+      "type": "",
+      "description": ""
+    }
+  ],
+  "properties": []
+}

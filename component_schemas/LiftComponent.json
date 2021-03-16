@@ -1,0 +1,37 @@
+{
+  "name": "LiftComponent [WIP]",
+  "description": "",
+  "parents": [
+    {
+      "name": "StatefulComponent",
+      "parameterOverrides": {
+        "enterStates": {
+          "removed": true
+        },
+        "exitStates": {
+          "removed": true
+        },
+        "isActive": {
+          "removed": true
+        },
+        "initialState": {
+          "removed": true
+        }
+      }
+    },
+    {
+      "name": "ChildLinkedComponent"
+    }
+  ],
+  "examples": [
+    
+  ],
+  "parameters": [
+    {
+      "name": "mirrored",
+      "type": "boolean",
+      "description": "Whether or not the left/right paths should be mirrored around the entity's horizontal axis. This can help avoid creating redundant configurations for each direction."
+    }
+  ],
+  "properties": []
+}
