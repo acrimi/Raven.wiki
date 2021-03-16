@@ -13,7 +13,7 @@ When used inside the `components` block, the initial state of the component can 
 | force | float | The horizontal force that will be applied to thrown entity in the direction of the thrower's orientation while the component is active. Measured relative to gl units (mass * glUnits/second^2). Defaults to `0`. |
 | verticalForce | float | The force along the z axis that will be applied to thrown entity while the component is active. Measured relative to gl units (mass * glUnits/second^2). Defaults to `0`. |
 | hitCode | int | An optional hit code that will be set on the thrown entity's [[HitBoxComponent]], if present. |
-| followThrough | The duration, in milliseconds, of the the follow through exit state. Defaults to `0`. | undefined |
+| followThrough | int | The duration, in milliseconds, of the the follow through exit state. Defaults to `0`. |
 | duration\* | int | The duration, in milliseconds, of the `"active"` state for this component. Defaults to `-1`, which is treated as infinite duration. |
 
 <sup>\* from [[StatefulComponent]]</sup>  

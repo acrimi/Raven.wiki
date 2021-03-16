@@ -53,7 +53,8 @@
     },
     {
       "name": "followThrough",
-      "type": "The duration, in milliseconds, of the the follow through exit state. Defaults to `0`."
+      "type": "int",
+      "description": "The duration, in milliseconds, of the the follow through exit state. Defaults to `0`."
     }
   ],
   "properties": []
