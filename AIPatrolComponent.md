@@ -13,11 +13,11 @@ When used inside the `components` block, the initial state of the component can 
 | changeDirectionLookahead | float | Distance to check for obstacles when attempting to change movement direction. If a direction would lead to a collision or terrain, or if it would lead out of the patrol perimeter, that direction be prevented from being chosen. Defaults to the entity's size along the axis of the direction being tested. |
 | avoidTerrains | string[] | Optional list of terrain types that should be avoided during patrol |
 | perimeter | object | Optional bounding box to limit area of patrol movement |
-| &nbsp;&nbsp;&nbsp;&nbsp; width | float | The width of the patrol perimeter |
-| &nbsp;&nbsp;&nbsp;&nbsp; height | float | The height of the patrol perimeter |
-| &nbsp;&nbsp;&nbsp;&nbsp; centered | boolean | If true, the perimeter will be centered on the entity's spawn position. Defaults to `false`. |
-| &nbsp;&nbsp;&nbsp;&nbsp; x | float | The left position of the patrol perimeter. Ignored if `centered` is true. |
-| &nbsp;&nbsp;&nbsp;&nbsp; y | float | The bottom position of the patrol perimeter. Ignored if `centered` is true. |
+| &nbsp;&nbsp;&nbsp;&nbsp;width | float | The width of the patrol perimeter |
+| &nbsp;&nbsp;&nbsp;&nbsp;height | float | The height of the patrol perimeter |
+| &nbsp;&nbsp;&nbsp;&nbsp;centered | boolean | If true, the perimeter will be centered on the entity's spawn position. Defaults to `false`. |
+| &nbsp;&nbsp;&nbsp;&nbsp;x | float | The left position of the patrol perimeter. Ignored if `centered` is true. |
+| &nbsp;&nbsp;&nbsp;&nbsp;y | float | The bottom position of the patrol perimeter. Ignored if `centered` is true. |
 
 **Examples:**
 

@@ -16,9 +16,6 @@
         },
         "exitStates": {
           "removed": true
-        },
-        "&nbsp;&nbsp;&nbsp;&nbsp;[stateName]": {
-          "removed": true
         }
       }
     },

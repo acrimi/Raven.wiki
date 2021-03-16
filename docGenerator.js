@@ -4,6 +4,7 @@ const actionDirectory = __dirname + '/action_schemas';
 const componentDirectory = __dirname + '/component_schemas';
 const actionConfigurationPreface = 'The following parameters can be used to configure the action\'s behavior:';
 const componentConfigurationPreface = 'When used inside the `components` block, the initial state of the component can be configured with the following parameters:';
+const indentationPrefix = '&nbsp;&nbsp;&nbsp;&nbsp;';
 
 generateDocs(componentDirectory, true);
 generateDocs(actionDirectory, false);
@@ -51,7 +52,7 @@ function generateMarkdownForSchema(schema, component) {
 `;
 
     for (const param of schema.parameters) {
-      md += `| ${param.name} | ${param.type} | ${param.description} |\n`;
+      md += generateTableEntry(param);
     }
 
     if (hasParentParams) {
@@ -83,7 +84,7 @@ The following properties are readable by property accessors (eg render state and
 `;
   
       for (const prop of schema.properties) {
-        md += `| ${prop.name} | ${prop.type} | ${prop.description} |\n`;
+        md += generateTableEntry(prop);
       }
 
       if (hasParentProps) {
@@ -95,28 +96,41 @@ The following properties are readable by property accessors (eg render state and
   return md;
 }
 
+function generateTableEntry(item, indentation, marker, overrides) {
+  indentation = indentation || '';
+  marker = marker || '';
+  const override = overrides && overrides[item.name] || {};
+  if (override.removed) {
+    return '';
+  }
+  let md = `| ${indentation}${item.name}${marker} | ${item.type} | ${override.description || item.description} |\n`;
+  if (item.type.includes('object') && item.fields) {
+    for (const field of item.fields) {
+      md += generateTableEntry(field, indentation + indentationPrefix, marker, override.fields);
+    }
+  }
+  return md;
+}
+
 function generatedInheritedTableItems(parents, parentSchemas, entriesKey, overridesKey) {
   let md = '';
-  let indicator = '\\*';
+  let marker = '\\*';
   let footnotes = '';
   for (const parent of parents) {
     const parentSchema = parentSchemas[parent.name];
     const overrides = parent[overridesKey] || {};
     let hasEntry = false;
     for (const entry of parentSchema[entriesKey]) {
-      const override = overrides[entry.name] || {};
-      if (override.removed) {
-        continue;
-      }
-      md += `| ${entry.name}${indicator} | ${entry.type} | ${override.description || entry.description} |\n`;
-      hasEntry = true;
+      const rows = generateTableEntry(entry, '', marker, overrides)
+      md += rows
+      hasEntry = hasEntry || rows.length > 0;
     }
 
     if (hasEntry) {
-      footnotes += `<sup>${indicator} from [[${parent.name}]]</sup>  \n`;
+      footnotes += `<sup>${marker} from [[${parent.name}]]</sup>  \n`;
     }
     
-    indicator += '\\*';
+    marker += '\\*';
   }
 
   if (footnotes.length) {
