@@ -1,0 +1,20 @@
+{
+  "name": "AddComponentAction",
+  "description": "`AddComponentAction` is an implementation of [[ComponentAction]] that adds one or more components to an entity. Each component will be re-attached in its current state if it is currently detached, otherwise a new component instance will be created and configured according to the entity type. If any of the components are already added to the entity, the action will have no effect for that component.",
+  "parents": [
+    {
+      "name": "ComponentAction"
+    }
+  ],
+  "examples": [
+    {
+      "action": "AddComponentAction",
+      "components": ["HitBoxComponent", "CollisionComponent"]
+    },
+    {
+      "action": "AddComponentAction",
+      "component": "PhysicsComponent"
+    }
+  ],
+  "parameters": []
+}

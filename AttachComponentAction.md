@@ -1,6 +1,6 @@
 <sup>Extends [[ComponentAction]]</sup>
 
-`AttachComponentAction` is an implementation of [[ComponentAction]] that attaches one or more components to the entity and optionally resets them to their default configuration for that entity type. If any of the components are not currently detached from the entity, the action has no effect for that component.
+`AttachComponentAction` is an implementation of [[ComponentAction]] that attaches one or more components to an entity and optionally resets them to their default configuration for that entity type. If any of the components are not currently detached from the entity, the action has no effect for that component.
 
 ## Configuration
 

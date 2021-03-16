@@ -1,0 +1,20 @@
+{
+  "name": "RemoveComponentAction",
+  "description": "`RemoveComponentAction` is an implementation of [[ComponentAction]] that removes one or more components from an entity. Each component will be completely removed from the entity and recycled, regardless of whether it is in an attached or detached state. If any of the components are not present on the entity, the action will have no effect for that component.",
+  "parents": [
+    {
+      "name": "ComponentAction"
+    }
+  ],
+  "examples": [
+    {
+      "action": "RemoveComponentAction",
+      "components": ["HitBoxComponent", "CollisionComponent"]
+    },
+    {
+      "action": "RemoveComponentAction",
+      "component": "PhysicsComponent"
+    }
+  ],
+  "parameters": []
+}
