@@ -24,4 +24,4 @@ The following properties are readable by property accessors (eg render state and
 
 | Key | Type | Description |
 |:----|:-----|:------------|
-| isMoving | boolean |  |
+| isMoving | boolean | Whether or not a movement force was applied as a result of the component on the last physics update. |
