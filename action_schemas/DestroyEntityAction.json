@@ -1,0 +1,17 @@
+{
+  "name": "DestroyEntityAction",
+  "description": "`DestroyEntityAction` destroys an entity upon execution. By default, the entity will be destroyed immediately, but the action can be configured to instead attempt to destroy the entity indirectly by setting the `hp` property of its [[HealthComponent]] to `0`. If the entity has no [[HealthComponent]], they will be destroyed immediately regardless.",
+  "examples": [
+    {
+      "action": "DestroyEntityAction",
+      "immediate": false
+    }
+  ],
+  "parameters": [
+    {
+      "name": "immediate",
+      "type": "boolean",
+      "description": "If `true`, the child entity will be immediately destroyed upon execution, otherwise the action will simply attempt to set its `hp` to `0`. Defaults to `true`."
+    }
+  ]
+}

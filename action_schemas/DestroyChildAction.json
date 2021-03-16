@@ -1,0 +1,25 @@
+{
+  "name": "DestroyChildAction",
+  "description": "`DestroyChildAction` is an implementation of [[ChildAction]] that destroys a child of the triggering entity. By default, the child entity will be destroyed immediately, but the action can be configured to instead attempt to destroy the child indirectly by setting the `hp` property of its [[HealthComponent]] to `0`. If the child has no [[HealthComponent]], they will be destroyed immediately regardless.",
+  "parents": [
+    {
+      "name": "ChildAction"
+    }
+  ],
+  "examples": [
+    {
+      "action": "DestroyChildAction",
+      "type": "fireball",
+      "tag": "magicSpawn",
+      "linkedBy": "CarryComponent",
+      "immediate": false
+    }
+  ],
+  "parameters": [
+    {
+      "name": "immediate",
+      "type": "boolean",
+      "description": "If `true`, the child entity will be immediately destroyed upon execution, otherwise the action will simply attempt to set its `hp` to `0`. Defaults to `true`."
+    }
+  ]
+}
