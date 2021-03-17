@@ -13,7 +13,7 @@ The following parameters can be used to configure the action's behavior:
 | &nbsp;&nbsp;&nbsp;&nbsp;x | float | The offset of the spawned entity along the x axis of absolute coordinate space |
 | &nbsp;&nbsp;&nbsp;&nbsp;y | float | The offset of the spawned entity along the y axis of absolute coordinate space |
 | &nbsp;&nbsp;&nbsp;&nbsp;lateral | float | The lateral offset of the spawned entity relative to the spawning entity's orientation. Positive values move to the spawning entity's right, negative values to the left. Ignored if either `x` or `y` are defined. |
-| &nbsp;&nbsp;&nbsp;&nbsp;forward | float | The forward offset of the spawned entity relative to the spawning entity's orientation. Positive values towards the front of the spawning entity, negative values towards the back. Ignored if either `x` or `y` are defined. |
+| &nbsp;&nbsp;&nbsp;&nbsp;forward | float | The forward offset of the spawned entity relative to the spawning entity's orientation. Positive values move towards the front of the spawning entity, negative values towards the back. Ignored if either `x` or `y` are defined. |
 
 **Examples:**
 

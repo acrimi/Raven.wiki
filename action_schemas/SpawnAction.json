@@ -62,7 +62,7 @@
         {
           "name": "forward",
           "type": "float",
-          "description": "The forward offset of the spawned entity relative to the spawning entity's orientation. Positive values towards the front of the spawning entity, negative values towards the back. Ignored if either `x` or `y` are defined."
+          "description": "The forward offset of the spawned entity relative to the spawning entity's orientation. Positive values move towards the front of the spawning entity, negative values towards the back. Ignored if either `x` or `y` are defined."
         }
       ]
     }
