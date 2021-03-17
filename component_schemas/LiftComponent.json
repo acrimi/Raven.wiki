@@ -1,10 +1,13 @@
 {
-  "name": "LiftComponent [WIP]",
-  "description": "",
+  "name": "LiftComponent",
+  "description": "`LiftComponent` defines an entity's ability to lift another entity that has a [[LiftableComponent]]. When a target entity is set and the component is activated, it will move the liftable entity along the path configured in this component according to the lifting entity's orientation. The liftable entity will attached as a child of the lifter via [[TransformComponent]]s once lifting begins. Upon completion, the liftable will be disassociated from the component and set as the target for the lifter's [[CarryComponent]], if present.\n\nThe component doesn't support custom enter/exit states or a non-default initial state. It also doesn't support a custom duration for the `\"active\"` state. Instead the maximum total duration for any one of the path orientations will be used automatically as the `\"active\"` state duration.",
   "parents": [
     {
       "name": "StatefulComponent",
       "parameterOverrides": {
+        "duration": {
+          "removed": true
+        },
         "enterStates": {
           "removed": true
         },
@@ -24,13 +27,104 @@
     }
   ],
   "examples": [
-    
+    {
+      "mirrored": true,
+      "path": {
+        "up": [
+          { "duration": 210 },
+          {
+            "start": {"x": -2, "y": 10, "z": 0},
+            "end": {"x": -2, "y": 8, "z": 28},
+            "duration": 100
+          }
+        ],
+        "down": [
+          { "duration": 210 },
+          {
+            "start": {"x": -2, "y": -16, "z": 0},
+            "end": {"x": -2, "y": -14, "z": 27},
+            "duration": 100
+          }
+        ],
+        "right": [
+          { "duration": 210 },
+          {
+            "start": {"x": 13, "y": 0, "z": 0},
+            "end": {"x": 11, "y": 0, "z": 27},
+            "duration": 100
+          }
+        ]
+      }
+    }
   ],
   "parameters": [
     {
       "name": "mirrored",
       "type": "boolean",
       "description": "Whether or not the left/right paths should be mirrored around the entity's horizontal axis. This can help avoid creating redundant configurations for each direction."
+    },
+    {
+      "name": "path",
+      "type": "object",
+      "description": "An object containing the path configurations the liftable entity should follow for each orientation. Each key should correspond to the lowercased name of an EntityOrientation (eg `\"right\"`, `\"up\"`, etc).",
+      "fields": [
+        {
+          "name": "[orientation]",
+          "type": "object[]",
+          "description": "An array containing the path sequence the liftable entity should follow for the orientation named by this key. Each object contains a start and end point for that portion of the path and the time that step takes to complete. Stationary steps can be defined by only specifying a `duration` and omitting the `start` and `end` positions.",
+          "fields": [
+            {
+              "name": "duration",
+              "type": "int",
+              "description": "The duration, in milliseconds, that this portion of the path takes to complete. Defaults to `0`."
+            },
+            {
+              "name": "start",
+              "type": "object",
+              "description": "An object containing the starting coordinates of the liftable entity for this portion of the path. If omitted, the liftable entity will start from its current position for this step of the path.",
+              "fields": [
+                {
+                  "name": "x",
+                  "type": "float",
+                  "description": "The left position of the liftable entity"
+                },
+                {
+                  "name": "y",
+                  "type": "float",
+                  "description": "The bottom position of the liftable entity"
+                },
+                {
+                  "name": "z",
+                  "type": "float",
+                  "description": "The z axis position of the liftable entity"
+                }
+              ]
+            },
+            {
+              "name": "end",
+              "type": "object",
+              "description": "An object containing the end coordinates of the liftable entity for this portion of the path. If omitted, the liftable entity will not move from its starting position for this step of the path.",
+              "fields": [
+                {
+                  "name": "x",
+                  "type": "float",
+                  "description": "The left position of the liftable entity"
+                },
+                {
+                  "name": "y",
+                  "type": "float",
+                  "description": "The bottom position of the liftable entity"
+                },
+                {
+                  "name": "z",
+                  "type": "float",
+                  "description": "The z axis position of the liftable entity"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ],
   "properties": []
