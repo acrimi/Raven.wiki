@@ -1,0 +1,70 @@
+{
+  "name": "SpawnAction",
+  "description": "`SpawnAction` spawns a new entity relative to the position of the spawning entity. The spawned entity will inherit the orientation of the spawning entity at the time of execution.",
+  "examples": [
+    {
+      "action": "SpawnAction",
+      "type": "bomb",
+      "tag": "playerDrop",
+      "centered": true,
+      "offset": {
+        "x": 2,
+        "y": -1
+      }
+    },
+    {
+      "action": "SpawnAction",
+      "type": "bomb",
+      "tag": "playerDrop",
+      "centered": false,
+      "offset": {
+        "lateral": -1,
+        "forward": 6
+      }
+    }
+  ],
+  "parameters": [
+    {
+      "name": "type",
+      "type": "string",
+      "description": "The type of the spawned entity"
+    },
+    {
+      "name": "tag",
+      "type": "string",
+      "description": "An optional tag for the spawned entity"
+    },
+    {
+      "name": "centered",
+      "type": "boolean",
+      "description": "Causes the spawned entity to have its center aligned with the center of the spawning entity. By default, the entity will be aligned by its lower left corner. Any specified `offset` will be applied from this initial position. Defaults to `false`."
+    },
+    {
+      "name": "offset",
+      "type": "object",
+      "description": "An optional offset to be applied to the spawned entity's position in addition to its starting alignment. The offset can be specified either in terms of absolute coordinate space, or relative to the spawning entity's orientation, but the two cannot be mixed.",
+      "fields": [
+        {
+          "name": "x",
+          "type": "float",
+          "description": "The offset of the spawned entity along the x axis of absolute coordinate space"
+        },
+        {
+          "name": "y",
+          "type": "float",
+          "description": "The offset of the spawned entity along the y axis of absolute coordinate space"
+        },
+        {
+          "name": "lateral",
+          "type": "float",
+          "description": "The lateral offset of the spawned entity relative to the spawning entity's orientation. Positive values move to the spawning entity's right, negative values to the left. Ignored if either `x` or `y` are defined."
+        },
+        {
+          "name": "forward",
+          "type": "float",
+          "description": "The forward offset of the spawned entity relative to the spawning entity's orientation. Positive values towards the front of the spawning entity, negative values towards the back. Ignored if either `x` or `y` are defined."
+        }
+      ]
+    }
+  ]
+}
