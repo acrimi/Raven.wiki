@@ -1,39 +1,98 @@
 {
-  "name": "TriggerComponent [WIP]",
-  "description": "",
+  "name": "TriggerComponent",
+  "description": "`TriggerComponent` is an extension of [[StatefulComponent]] that can be used to coordinate states across components and across entities. Triggers can be defined, which are entities whose own `TriggerComponent`s and/or lifecycle will be used to determine the state of this component. Other [[StatefulComponent]]s within the same entity can also be synchronized with the state of this component, using either direct or inverse relationships.\n\nNote that the three available categories of triggers are evaluated via conjunction, and so they must all be satisfied for this component to be activated. For instance, take a case where both `triggers` and `inverseTriggers` are defined. If all entities matching the `triggers` filters have active `TriggerComponent`s, but only some of the entities matching the `inverseTriggers` filters have inactive `TriggerComponent`s, this component will be deactivated.",
   "parents": [
     {
       "name": "StatefulComponent"
     }
   ],
   "examples": [
-    
+    {
+      "triggers": [
+        {
+          "type": "switch",
+          "tag": "doorSwitch"
+        }
+      ],
+      "inverseTriggers": [
+        {
+          "tag": "lockLever"
+        }
+      ],
+      "destructionTriggers": [
+        {
+          "type": "boss"
+        },
+        {
+          "type": "enemy",
+          "tag": "keyEnemy"
+        }
+      ],
+      "join": ["OpenableComponent", "InvulnerabilityComponent"],
+      "invert": "SelfDestructComponent"
+    }
   ],
   "parameters": [
     {
       "name": "triggers",
-      "type": "",
-      "description": ""
+      "type": "object[]",
+      "description": "An array of objects representing entity filters that will be used to control the state of this component. If all entities that match at least one of these filters have a `TriggerComponent` that has been activated, this component will be activated, otherwise this component will be deactivated. Any entity that matches one of the filters but does not have a `TriggerComponent` is considered to be inactive.",
+      "fields": [
+        {
+          "name": "type",
+          "type": "string",
+          "description": "The type of the entity to filter for"
+        },
+        {
+          "name": "tag",
+          "type": "string",
+          "description": "The tag of the entity to filter for"
+        }
+      ]
     },
     {
       "name": "inverseTriggers",
-      "type": "",
-      "description": ""
+      "type": "object[]",
+      "description": "An array of objects representing entity filters that will be used to inversely control the state of this component. If all entities that match at least one of these filters have a `TriggerComponent` that is inactive, this component will be activated, otherwise this component will be deactivated. Any entity that matches one of the filters but does not have a `TriggerComponent` is considered to be activated.",
+      "fields": [
+        {
+          "name": "type",
+          "type": "string",
+          "description": "The type of the entity to filter for"
+        },
+        {
+          "name": "tag",
+          "type": "string",
+          "description": "The tag of the entity to filter for"
+        }
+      ]
     },
     {
       "name": "destructionTriggers",
-      "type": "",
-      "description": ""
+      "type": "object[]",
+      "description": "An array of objects representing entity filters that will be used to control the state of this component according to matching entities' lifecycles. If there are no existing entities that match any of these filters, this component will be activated, otherwise it will be deactivated. This applies even if there never were any entities that matched, so it doesn't necessarily correlate to destruction events.",
+      "fields": [
+        {
+          "name": "type",
+          "type": "string",
+          "description": "The type of the entity to filter for"
+        },
+        {
+          "name": "tag",
+          "type": "string",
+          "description": "The tag of the entity to filter for"
+        }
+      ]
     },
     {
       "name": "join",
-      "type": "",
-      "description": ""
+      "type": "string\\|string[]",
+      "description": "One or more [[StatefulComponent]]s that will have their states synced with this component's state. When this component is activated, the joined components will be activated, and likewise when this component is deactivated."
     },
     {
       "name": "invert",
-      "type": "",
-      "description": ""
+      "type": "string\\|string[]",
+      "description": "One or more [[StatefulComponent]]s that will have their states synced with this component's state in an inverse relationship. When this component is activated, the inverted components will be deactivated, and vice versa when this component is deactivated."
     }
   ],
   "properties": []
