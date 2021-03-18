@@ -1,6 +1,6 @@
 <sup>Extends [[StatefulComponent]]</sup>
 
-`ItemActionComponent` is an extension of `StatefulComponent` that represents the active state of a usable item. It also defines what entities should be spawned when any given item becomes active.
+`ItemActionComponent` is an extension of [[StatefulComponent]] that represents the active state of a usable item. It also defines what entities should be spawned when any given item becomes active.
 
 Each key in the component's configuration corresponds to an item name, and defines what entities should be spawned for that item. Any item that does not have a configuration specified will, by default, spawn a single entity with a type equal to the item name itself.
 
