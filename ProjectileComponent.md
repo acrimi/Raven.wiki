@@ -17,7 +17,7 @@ When used inside the `components` block, the initial state of the component can 
 | &nbsp;&nbsp;&nbsp;&nbsp;[orientation] | object | An object containing the offsets that should be applied to spawned entities for the orientation named by this key. The key should correspond to the lowercased name of an EntityOrientation (eg `"right"`, `"up"`, etc). |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;x | float | The x offset that will be applied for this orientation |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;y | float | The y offset that will be applied for this orientation |
-| spawnInitializationData | object | An optional configuration object that will be applied to each entity that is spawned. Supports all properties allowed in entity templates. Will be merged with any existing templates configured for the entity's type. |
+| initializationData | object | An optional configuration object that will be applied to each entity that is spawned. Supports all properties allowed in entity templates. Will be merged with any existing templates configured for the entity's type. |
 
 **Example:**
 

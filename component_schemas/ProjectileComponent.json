@@ -96,7 +96,7 @@
       ]
     },
     {
-      "name": "spawnInitializationData",
+      "name": "initializationData",
       "type": "object",
       "description": "An optional configuration object that will be applied to each entity that is spawned. Supports all properties allowed in entity templates. Will be merged with any existing templates configured for the entity's type."
     }
