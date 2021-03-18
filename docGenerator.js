@@ -4,7 +4,7 @@ const actionDirectory = __dirname + '/action_schemas';
 const componentDirectory = __dirname + '/component_schemas';
 const actionConfigurationPreface = 'The following parameters can be used to configure the action\'s behavior:';
 const componentConfigurationPreface = 'When used inside the `components` block, the initial state of the component can be configured with the following parameters:';
-const indentationPrefix = '•&nbsp;&nbsp;&nbsp;&nbsp;';
+const indentationPrefix = '&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;';
 
 generateDocs(componentDirectory, true);
 generateDocs(actionDirectory, false);
