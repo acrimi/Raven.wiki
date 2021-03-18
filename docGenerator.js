@@ -12,7 +12,7 @@ generateDocs(actionDirectory, false);
 function generateDocs(directory, component) {
   const schemas = fs.readdirSync(directory);
   for (const schemaFile of schemas) {
-    const schema = JSON.parse(fs.readFileSync(`${directory}/${schemaFile}`));
+    const schema = require(`${directory}/${schemaFile}`);
     const markdown = generateMarkdownForSchema(schema, component);
     fs.writeFileSync(`${__dirname}/${schema.name}.md`, markdown);
   }
@@ -27,7 +27,7 @@ function generateMarkdownForSchema(schema, component) {
   if (schema.parents) {
     for (const parent of schema.parents) {
       const path = (component ? componentDirectory : actionDirectory) + '/' + (parent.schemaFile || parent.name + '.json');
-      const parentSchema = JSON.parse(fs.readFileSync(path));
+      const parentSchema = require(path);
       parentSchemas[parent.name] = parentSchema;
       hasParentParams = hasParentParams || parentSchema.parameters.length > 0;;
       hasParentProps = hasParentProps || parentSchema.properties && parentSchema.properties.length > 0;
