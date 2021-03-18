@@ -12,16 +12,16 @@ When used inside the `components` block, the initial state of the component can 
 |:----|:-----|:------------|
 | mirrored | boolean | Whether or not the left/right paths should be mirrored around the entity's horizontal axis. This can help avoid creating redundant configurations for each direction. |
 | path | object | An object containing the path configurations the liftable entity should follow for each orientation. Each key should correspond to the lowercased name of an EntityOrientation (eg `"right"`, `"up"`, etc). |
-| &nbsp;&nbsp;&nbsp;&nbsp;[orientation] | object[] | An array containing the path sequence the liftable entity should follow for the orientation named by this key. Each object contains a start and end point for that portion of the path and the time that step takes to complete. Stationary steps can be defined by only specifying a `duration` and omitting the `start` and `end` positions. |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;duration | int | The duration, in milliseconds, that this portion of the path takes to complete. Defaults to `0`. |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;start | object | An object containing the starting coordinates of the liftable entity for this portion of the path. If omitted, the liftable entity will start from its current position for this step of the path. |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;x | float | The left position of the liftable entity |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;y | float | The bottom position of the liftable entity |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;z | float | The z axis position of the liftable entity |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;end | object | An object containing the end coordinates of the liftable entity for this portion of the path. If omitted, the liftable entity will not move from its starting position for this step of the path. |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;x | float | The left position of the liftable entity |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;y | float | The bottom position of the liftable entity |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;z | float | The z axis position of the liftable entity |
+| •&nbsp;&nbsp;&nbsp;&nbsp;[orientation] | object[] | An array containing the path sequence the liftable entity should follow for the orientation named by this key. Each object contains a start and end point for that portion of the path and the time that step takes to complete. Stationary steps can be defined by only specifying a `duration` and omitting the `start` and `end` positions. |
+| •&nbsp;&nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp;&nbsp;duration | int | The duration, in milliseconds, that this portion of the path takes to complete. Defaults to `0`. |
+| •&nbsp;&nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp;&nbsp;start | object | An object containing the starting coordinates of the liftable entity for this portion of the path. If omitted, the liftable entity will start from its current position for this step of the path. |
+| •&nbsp;&nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp;&nbsp;x | float | The left position of the liftable entity |
+| •&nbsp;&nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp;&nbsp;y | float | The bottom position of the liftable entity |
+| •&nbsp;&nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp;&nbsp;z | float | The z axis position of the liftable entity |
+| •&nbsp;&nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp;&nbsp;end | object | An object containing the end coordinates of the liftable entity for this portion of the path. If omitted, the liftable entity will not move from its starting position for this step of the path. |
+| •&nbsp;&nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp;&nbsp;x | float | The left position of the liftable entity |
+| •&nbsp;&nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp;&nbsp;y | float | The bottom position of the liftable entity |
+| •&nbsp;&nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp;&nbsp;z | float | The z axis position of the liftable entity |
 
 **Example:**
 
