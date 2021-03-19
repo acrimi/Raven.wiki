@@ -42,7 +42,10 @@ When used inside the `components` block, the initial state of the component can 
   "knockback": 100000,
   "knockbackTimeFactor": 20,
   "damage": 2,
-  "hitCode": 1,
+  "hitCode": [
+    1,
+    2
+  ],
   "sequence": [
     {
       "x": 0,
@@ -109,17 +112,18 @@ When used inside the `components` block, the initial state of the component can 
       "x": 0,
       "y": 0,
       "width": 16,
-      "height": 16,
-      "duration": 200
+      "height": 16
     },
     {
       "damage": 1,
-      "hitCode": 1,
+      "hitCode": [
+        1,
+        2
+      ],
       "x": -8,
       "y": -8,
       "width": 32,
-      "height": 32,
-      "duration": 200
+      "height": 32
     }
   ]
 }
@@ -135,13 +139,15 @@ When used inside the `components` block, the initial state of the component can 
       "x": 0,
       "y": 0,
       "width": 16,
-      "height": 16,
-      "duration": 200
+      "height": 16
     },
     {
       "mirrored": true,
       "damage": 2,
-      "hitCode": 1,
+      "hitCode": [
+        1,
+        2
+      ],
       "sequence": [
         {
           "x": 0,
