@@ -113,6 +113,32 @@ When used inside the `components` block, the initial state of the component can 
       "duration": 200
     },
     {
+      "damage": 1,
+      "hitCode": 1,
+      "x": -8,
+      "y": -8,
+      "width": 32,
+      "height": 32,
+      "duration": 200
+    }
+  ]
+}
+```
+```json
+"HitBoxComponent": {
+  "knockback": 100000,
+  "knockbackTimeFactor": 20,
+  "boxes": [
+    {
+      "damage": 2,
+      "hitCode": 1,
+      "x": 0,
+      "y": 0,
+      "width": 16,
+      "height": 16,
+      "duration": 200
+    },
+    {
       "mirrored": true,
       "damage": 2,
       "hitCode": 1,
@@ -154,32 +180,6 @@ When used inside the `components` block, the initial state of the component can 
         "width": 16,
         "height": 16
       }
-    }
-  ]
-}
-```
-```json
-"HitBoxComponent": {
-  "knockback": 100000,
-  "knockbackTimeFactor": 20,
-  "boxes": [
-    {
-      "damage": 2,
-      "hitCode": 1,
-      "x": 0,
-      "y": 0,
-      "width": 16,
-      "height": 16,
-      "duration": 200
-    },
-    {
-      "damage": 1,
-      "hitCode": 1,
-      "x": -8,
-      "y": -8,
-      "width": 32,
-      "height": 32,
-      "duration": 200
     }
   ]
 }
