@@ -195,7 +195,7 @@
                 {
                   "name": "mirrored",
                   "type": "boolean",
-                  "description": "Whether or not the left/right offsets should be mirrored around the entity's horizontal axis. This can help avoid creating redundant configurations for each direction."
+                  "description": "Whether or not the left/right offsets should be mirrored around the entity's horizontal axis when the opposite direction is missing. This can help avoid creating redundant configurations for each direction."
                 },
                 {
                   "name": "[orientation]",
