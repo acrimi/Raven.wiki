@@ -1,4 +1,4 @@
-`HitBoxComponent` defines one more hitboxes that will be attached to an entity. Hitboxes deal damage to any entity that has a [[HurtBoxComponent]] with intersecting hurt boxes. The configuration can range from single static hitboxes to complex, orientation-aware, time-based sequences of multiple hitboxes.
+`HitBoxComponent` defines one more hitboxes that will be attached to an entity. Hitboxes deal damage to any entity that has a [[HurtBoxComponent]] with intersecting hurtboxes. The configuration can range from single static hitboxes to complex, orientation-aware, time-based sequences of multiple hitboxes.
 
 ## Configuration
 
@@ -66,10 +66,7 @@ When used inside the `components` block, the initial state of the component can 
 ```
 ```json
 "HitBoxComponent": {
-  "knockback": 100000,
-  "knockbackTimeFactor": 20,
   "damage": 2,
-  "hitCode": 1,
   "mirrored": true,
   "left": [
     {
@@ -130,12 +127,9 @@ When used inside the `components` block, the initial state of the component can 
 ```
 ```json
 "HitBoxComponent": {
-  "knockback": 100000,
-  "knockbackTimeFactor": 20,
   "boxes": [
     {
       "damage": 2,
-      "hitCode": 1,
       "x": 0,
       "y": 0,
       "width": 16,
