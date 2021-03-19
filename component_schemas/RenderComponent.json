@@ -180,43 +180,43 @@
             },
             {
               "name": "is",
-              "type": "string|number|boolean",
-              "description": "Resolves this conditional to `true` if the component property value is equal to the specified value. For boolean property values, `\"is\": true` can be omitted as it is the default operation."
+              "type": "string\\|number\\|boolean",
+              "description": "Resolves this conditional to `true` if the component property value is equal to this value. For boolean properties, `\"is\": true` can be omitted as it is the default operation."
             },
             {
               "name": "isNot",
-              "type": "string|number|boolean",
-              "description": "Resolves this conditional to `true` if the component property value is not equal to the specified value"
+              "type": "string\\|number\\|boolean",
+              "description": "Resolves this conditional to `true` if the component property value is not equal to this value"
             },
             {
               "name": "lessThan",
               "type": "number",
-              "description": "Resolves this conditional to `true` if the component property value is a number and is less than the specified value"
+              "description": "Resolves this conditional to `true` if the component property value is a number and is less than this value"
             },
             {
               "name": "greaterThan",
               "type": "number",
-              "description": "Resolves this conditional to `true` if the component property value is a number and is greater than the specified value"
+              "description": "Resolves this conditional to `true` if the component property value is a number and is greater than this value"
             },
             {
               "name": "notLessThan",
               "type": "number",
-              "description": "Resolves this conditional to `true` if the component property value is a number and is greater than or equal to the specified value"
+              "description": "Resolves this conditional to `true` if the component property value is a number and is greater than or equal to this value"
             },
             {
               "name": "notGreaterThan",
               "type": "number",
-              "description": "Resolves this conditional to `true` if the component property value is a number and is less than or equal to the specified value"
+              "description": "Resolves this conditional to `true` if the component property value is a number and is less than or equal to this value"
             },
             {
               "name": "includes",
-              "type": "string|number|boolean",
-              "description": "Resolves this conditional to `true` if the component property value is a collection and includes the specified value as a member"
+              "type": "string\\|number\\|boolean",
+              "description": "Resolves this conditional to `true` if the component property value is a collection and includes this value as a member"
             },
             {
               "name": "excludes",
-              "type": "string|number|boolean",
-              "description": "Resolves this conditional to `true` if the component property value is a collection and does not include the specified value as a member"
+              "type": "string\\|number\\|boolean",
+              "description": "Resolves this conditional to `true` if the component property value is a collection and does not include this value as a member"
             }
           ]
         }
