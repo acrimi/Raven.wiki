@@ -43,6 +43,17 @@
   * [[ThrowComponent]]
   * [[TriggerComponent]]
   * [[ZComponent]]
+  * [[AutoTetherComponent]]*
+  * [[DialogComponent]]*
+  * [[EquipmentComponent]]*
+  * [[FallComponent]]*
+  * [[ItemContainerComponent]]*
+  * [[LedgeHopComponent]]*
+  * [[SinkComponent]]*
+  * [[SwimComponent]]*
+  * [[TetherComponent]]*
+  * [[TetherPullComponent]]*
+  * [[WeightTriggerComponent]]*
 
 </details>
 <details><summary>Action Reference</summary>
