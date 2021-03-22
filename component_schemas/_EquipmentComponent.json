@@ -1,0 +1,34 @@
+{
+  "name": "EquipmentComponent",
+  "description": "`EquipmentComponent` holds the state of an entity's currently equipped item and weapon. These names correspond to items intended to be used by the [[ItemActionComponent]].",
+  "examples": [
+    {
+      "weapon": "sword",
+      "item": "bomb"
+    }
+  ],
+  "parameters": [
+    {
+      "name": "weapon",
+      "type": "string",
+      "description": "Optional name of an item to initially equip as the entity's weapon"
+    },
+    {
+      "name": "item",
+      "type": "string",
+      "description": "Optional name of an item to initially equip as the entity's secondary item"
+    }
+  ],
+  "properties": [
+    {
+      "name": "weapon",
+      "type": "string",
+      "description": "The name of the entity's currently equipped weapon"
+    },
+    {
+      "name": "item",
+      "type": "string",
+      "description": "The name of the entity's currently equipped secondary item"
+    }
+  ]
+}
