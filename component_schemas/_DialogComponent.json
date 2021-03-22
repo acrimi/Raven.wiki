@@ -1,0 +1,25 @@
+{
+  "name": "DialogComponent",
+  "description": "`DialogComponent` associates text with an entity, such as for signs or npcs. The direction from which the text can be accessed can optionally be limited.",
+  "examples": [
+    {
+      "text": true,
+      "readOrientation": "up"
+    }
+  ],
+  "parameters": [
+    {
+      "name": "text",
+      "type": "string",
+      "description": "The text that can be read from this entity"
+    },
+    {
+      "name": "readOrientation",
+      "type": "string",
+      "description": "An optional, case-insensitive orientation that the entity can only be read from. This corresponds to the orientation of the reader, so `\"up\"` means an entity must be facing up to read this entity's dialog. See `EntityOrientation` for all values."
+    }
+  ],
+  "properties": [
+    
+  ]
+}
