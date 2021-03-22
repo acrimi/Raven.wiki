@@ -1,6 +1,11 @@
 {
   "name": "FallComponent",
   "description": "`FallComponent` is an extension of [[StatefulComponent]] that represents a falling state for an entity. It works in conjunction with [[TerrainAwareComponent]] by checking the percentage of the entity's surface area that overlaps with the `\"hole\"` terrain. If this percentage reaches a certain threshold, the component activates, destroying the entity once its active state completes.",
+  "parents": [
+    {
+      "name": "StatefulComponent"
+    }
+  ],
   "examples": [
     {
       "terrainThreshold": 0.75
