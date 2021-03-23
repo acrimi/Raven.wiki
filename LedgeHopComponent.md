@@ -1,6 +1,6 @@
 <sup>Extends [[StatefulComponent]]</sup>
 
-`LedgeHopComponent` is an extension of [[StatefulComponent]] that defines an entity's ability to jump over collision tiles up to a certain height. When the entity moves into a collision tile under the defined height, the component will activate, applying a velocity in the z axis and moving to the next non-collision tile in the current direction.
+`LedgeHopComponent` is an extension of [[StatefulComponent]] that defines an entity's ability to jump over collision tiles up to a certain height. When the entity moves into a collision tile under the defined height, the component will activate, applying a velocity in the z axis and moving to the next non-collision tile in the current direction. The component will be automatically deactivated once the entity touches back down on the ground.
 
 ## Configuration
 
