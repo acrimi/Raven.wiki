@@ -1,0 +1,23 @@
+{
+  "name": "ItemContainerComponent",
+  "description": "`ItemContainerComponent` defines the contents of an entity, such as a chest. The main contrast with [[ContainerComponent]] is `ItemContainerComponent` references an abstract item name as opposed to a separate child entity.",
+  "examples": [
+    {
+      "item": "gold",
+      "quantity": 10
+    }
+  ],
+  "parameters": [
+    {
+      "name": "item",
+      "type": "string",
+      "description": "The name of the item contained by the entity."
+    },
+    {
+      "name": "quantity",
+      "type": "int",
+      "description": "The quantity of `item` that the entity contains. Defaults to `1`."
+    }
+  ],
+  "properties": []
+}
