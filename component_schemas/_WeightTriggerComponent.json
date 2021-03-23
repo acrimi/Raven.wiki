@@ -1,0 +1,23 @@
+{
+  "name": "WeightTriggerComponent",
+  "description": "`WeightTriggerComponent` works in conjunction with [[TriggerComponent]]. When the weight of all overlapping entities passes a certain threshold, the entity's [[TriggerComponent]] will be automatically activated. If the total weight falls back beneath the threshold, the [[TriggerComponent]] will be deactivated.",
+  "examples": [
+    {
+      "threshold": 30
+    }
+  ],
+  "parameters": [
+    {
+      "name": "threshold",
+      "type": "float",
+      "description": "The total weight needed to activate the entity's [[TriggerComponent]]"
+    }
+  ],
+  "properties": [
+    {
+      "name": "currentLoad",
+      "type": "float",
+      "description": "The current measured weight of all overlapping entities"
+    }
+  ]
+}
