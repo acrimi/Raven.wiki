@@ -1,0 +1,12 @@
+{
+  "name": "TetherComponent",
+  "description": "`TetherComponent` defines a rope-like link to another entity. Primarily intended to be used alongside [[TetherPullComponent]].",
+  "parameters": [],
+  "properties": [
+    {
+      "name": "targetId",
+      "type": "int",
+      "description": "The id of the entity currently linked by the component, or `null` if no entity is linked."
+    }
+  ]
+}

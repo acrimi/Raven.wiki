@@ -1,0 +1,28 @@
+{
+  "name": "TetherPullComponent",
+  "description": "`TetherPullComponent` is an extension of [[StatefulComponent]] that defines an entity's ability to pull another entity indirectly through a tether. If the entity has a child that holds a [[TetherComponent]], and that component is linked to another entity via its `targetId`, this component's `tetherEntityId` will be set to the child's id, indicating a holding behavior. If tension is then applied to this component, an attempt will be made to activate the component to start a pulling action in one of two ways:\n* If the pulling entity is on an entity holding both a [[SurfaceComponent]] and [[PullableComponent]], that entity will be pulled towards the entity linked by the child's [[TetherComponent]]\n* If the child's [[TetherComponent]] target holds a [[PullableComponent]], that entity will be pulled towards the pulling entity\n\nThe appropriate entity will be pulled in increments of the map's tile size.\n\nIn addition to the standard state events, two special events, `\"tetherHeld\"` and `\"tetherReleased\"`, will be emitted when `tetherEntityId` is set or unset, respectively.",
+  "parents": [
+    {
+      "name": "StatefulComponent"
+    }
+  ],
+  "examples": [
+    {
+      "pullSpeed": 20
+    }
+  ],
+  "parameters": [
+    {
+      "name": "pullSpeed",
+      "type": "float",
+      "description": "The speed at which the targeted entity or surface will be moved when the component activates"
+    }
+  ],
+  "properties": [
+    {
+      "name": "hasTether",
+      "type": "boolean",
+      "description": "Whether or not the component's `tetherEntityId` is set, indicating the entity's holding state"
+    }
+  ]
+}
