@@ -1,0 +1,34 @@
+{
+  "name": "LedgeHopComponent",
+  "description": "`LedgeHopComponent` is an extension of [[StatefulComponent]] that defines an entity's ability to jump over collision tiles up to a certain height. When the entity moves into a collision tile under the defined height, the component will activate, applying a velocity in the z axis and moving to the next non-collision tile in the current direction.",
+  "parents": [
+    {
+      "name": "StatefulComponent"
+    }
+  ],
+  "examples": [
+    {
+      "heightThreshold": 2,
+      "jumpDelay": 100,
+      "verticalVelocity": 2
+    }
+  ],
+  "parameters": [
+    {
+      "name": "heightThreshold",
+      "type": "float",
+      "description": "The maximum height, in gl units, that the entity can jump over. Defaults to `0`."
+    },
+    {
+      "name": "jumpDelay",
+      "type": "int",
+      "description": "The time, in milliseconds, that the entity must be moving into the jumpable ledge before the jump activates. Defaults to `0`."
+    },
+    {
+      "name": "verticalVelocity",
+      "type": "float",
+      "description": "A velocity, in gl units per second, to apply to the entity in the z axis when the jump activates"
+    }
+  ],
+  "properties": []
+}
