@@ -35,7 +35,7 @@
   "parameters": [
     {
       "name": "latchDistance",
-      "type": "float|object",
+      "type": "float\\|object",
       "description": "An optional gap along the forward axis between the entities bounds and the detection area. Can be defined as a simple universal float value, or as an object containing separate values for the four main entity orientations. Defaults to `0`, positioning the detection area at the forward edge of the entity.",
       "fields": [
         {
@@ -62,7 +62,7 @@
     },
     {
       "name": "latchDepth",
-      "type": "float|object",
+      "type": "float\\|object",
       "description": "The size, along the forward axis, of the detection area. Can be defined as a simple universal float value, or as an object containing separate values for the four main entity orientations.",
       "fields": [
         {
@@ -89,7 +89,7 @@
     },
     {
       "name": "latchMargin",
-      "type": "float|object",
+      "type": "float\\|object",
       "description": "An optional distance that the detection area must be, on the lateral axis, from the edge of the target entity in order to consider it a hit. Can be defined as a simple universal float value, or as an object containing separate values for the four main entity orientations.",
       "fields": [
         {
@@ -116,7 +116,7 @@
     },
     {
       "name": "latchOffset",
-      "type": "float|object",
+      "type": "float\\|object",
       "description": "An optional offset, on the lateral axis, to move the detection area from the center of the entity. Can be defined as a simple universal float value, or as an object containing separate values for the four main entity orientations. Defaults to `0`, keeping the detection area centered laterally.",
       "fields": [
         {
