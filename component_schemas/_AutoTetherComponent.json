@@ -1,0 +1,146 @@
+{
+  "name": "AutoTetherComponent",
+  "description": "`AutoTetherComponent` works in conjunction with [[TetherComponent]] to automatically set its `targetId` based on configurable detection area. If any entities holding a [[TetherableComponent]] are detected in the given area, the first one will automatically linked to this entity's [[TetherComponent]]. The reach of the detection area is configurable, while the breadth of the area is always `1`.",
+  "examples": [
+    {
+      "latchDistance": 2,
+      "latchDepth": 22,
+      "latchMargin": 2,
+      "latchOffset": 1
+    },
+    {
+      "latchDistance": {
+        "right": 2,
+        "up": 2,
+        "down": 0
+      },
+      "latchDepth": {
+        "right": 22,
+        "up": 14,
+        "down": 16
+      },
+      "latchMargin": {
+        "left": 1,
+        "up": 2,
+        "down": 1
+      },
+      "latchOffset": {
+        "left": -1,
+        "right": 1,
+        "up": 1,
+        "down": -1
+      }
+    }
+  ],
+  "parameters": [
+    {
+      "name": "latchDistance",
+      "type": "float|object",
+      "description": "An optional gap along the forward axis between the entities bounds and the detection area. Can be defined as a simple universal float value, or as an object containing separate values for the four main entity orientations. Defaults to `0`, positioning the detection area at the forward edge of the entity.",
+      "fields": [
+        {
+          "name": "left",
+          "type": "float",
+          "description": "The `latchDistance` to use when the entity is facing left. If absent, the value of `right` wil be used. Defaults to `0` if `right` is also absent."
+        },
+        {
+          "name": "right",
+          "type": "float",
+          "description": "The `latchDistance` to use when the entity is facing right. If absent, the value of `left` wil be used. Defaults to `0` if `left` is also absent."
+        },
+        {
+          "name": "up",
+          "type": "float",
+          "description": "The `latchDistance` to use when the entity is facing up. Defaults to `0`."
+        },
+        {
+          "name": "down",
+          "type": "float",
+          "description": "The `latchDistance` to use when the entity is facing down. Defaults to `0`."
+        }
+      ]
+    },
+    {
+      "name": "latchDepth",
+      "type": "float|object",
+      "description": "The size, along the forward axis, of the detection area. Can be defined as a simple universal float value, or as an object containing separate values for the four main entity orientations.",
+      "fields": [
+        {
+          "name": "left",
+          "type": "float",
+          "description": "The `latchDepth` to use when the entity is facing left. If absent, the value of `right` wil be used. Defaults to `0` if `right` is also absent."
+        },
+        {
+          "name": "right",
+          "type": "float",
+          "description": "The `latchDepth` to use when the entity is facing right. If absent, the value of `left` wil be used. Defaults to `0` if `left` is also absent."
+        },
+        {
+          "name": "up",
+          "type": "float",
+          "description": "The `latchDepth` to use when the entity is facing up. Defaults to `0`."
+        },
+        {
+          "name": "down",
+          "type": "float",
+          "description": "The `latchDepth` to use when the entity is facing down. Defaults to `0`."
+        }
+      ]
+    },
+    {
+      "name": "latchMargin",
+      "type": "float|object",
+      "description": "An optional distance that the detection area must be, on the lateral axis, from the edge of the target entity in order to consider it a hit. Can be defined as a simple universal float value, or as an object containing separate values for the four main entity orientations.",
+      "fields": [
+        {
+          "name": "left",
+          "type": "float",
+          "description": "The `latchMargin` to use when the entity is facing left. If absent, the value of `right` wil be used. Defaults to `0` if `right` is also absent."
+        },
+        {
+          "name": "right",
+          "type": "float",
+          "description": "The `latchMargin` to use when the entity is facing right. If absent, the value of `left` wil be used. Defaults to `0` if `left` is also absent."
+        },
+        {
+          "name": "up",
+          "type": "float",
+          "description": "The `latchMargin` to use when the entity is facing up. Defaults to `0`."
+        },
+        {
+          "name": "down",
+          "type": "float",
+          "description": "The `latchMargin` to use when the entity is facing down. Defaults to `0`."
+        }
+      ]
+    },
+    {
+      "name": "latchOffset",
+      "type": "float|object",
+      "description": "An optional offset, on the lateral axis, to move the detection area from the center of the entity. Can be defined as a simple universal float value, or as an object containing separate values for the four main entity orientations. Defaults to `0`, keeping the detection area centered laterally.",
+      "fields": [
+        {
+          "name": "left",
+          "type": "float",
+          "description": "The `latchOffset` to use when the entity is facing left. If absent, the value of `right` wil be used. Defaults to `0` if `right` is also absent."
+        },
+        {
+          "name": "right",
+          "type": "float",
+          "description": "The `latchOffset` to use when the entity is facing right. If absent, the value of `left` wil be used. Defaults to `0` if `left` is also absent."
+        },
+        {
+          "name": "up",
+          "type": "float",
+          "description": "The `latchOffset` to use when the entity is facing up. Defaults to `0`."
+        },
+        {
+          "name": "down",
+          "type": "float",
+          "description": "The `latchOffset` to use when the entity is facing down. Defaults to `0`."
+        }
+      ]
+    }
+  ],
+  "properties": []
+}
