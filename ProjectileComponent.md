@@ -10,7 +10,8 @@ When used inside the `components` block, the initial state of the component can 
 | defaultVelocity | float | The velocity, in gl units per second, that will be applied to each spawned entity according to the orientation of the spawning entity |
 | firingRate | float | The time, in seconds, to wait before spawning an entity. This applies to the time before spawning the first entity. |
 | limit | int | The total number of entities that will be spawned, or `0` to allow infinite entities. If the limit is reached, no more entities will be spawned unless the component is manually reset. Defaults to `0`. |
-| offset | object | An object containing the offset that should be applied to the spawned entities. Individual offsets can be configured for each entity orientation. |
+| alignment | string | The case-insensitive name of the alignment that should be used to position the spawned entities relative to the parent entity. See [EntityAlignment](todo) for all values. Defaults to `"center"`. |
+| offset | object | An object containing the offset that should be applied to the spawned entities relative to their initial alignment. Individual offsets can be configured for each entity orientation. |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;x | float | The default x offset that will be used for any orientation that doesn't have a custom offset specified |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;y | float | The default y offset that will be used for any orientation that doesn't have a custom offset specified |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;mirrored | boolean | Whether or not the left/right offsets should be mirrored around the entity's horizontal axis when the opposite direction is missing. This can help avoid creating redundant configurations for each direction. |
@@ -27,6 +28,7 @@ When used inside the `components` block, the initial state of the component can 
   "defaultVelocity": "400",
   "limit": 10,
   "firingRate": 1.5,
+  "alignment": "edge",
   "offset": {
     "x": -1,
     "y": -2,

@@ -71,7 +71,12 @@
         "attached": false,
         "cooldown": 100,
         "delay": 200,
-        "velocity": 400
+        "velocity": 400,
+        "alignment": "origin",
+        "offset": {
+          "x": 2,
+          "y": 1
+        }
       }
     },
     {
@@ -178,9 +183,14 @@
               ]
             },
             {
+              "name": "alignment",
+              "type": "string",
+              "description": "The case-insensitive name of the alignment that should be used to position the spawned entity relative to the parent entity. See [EntityAlignment](todo) for all values. Defaults to `\"center\"`."
+            },
+            {
               "name": "offset",
               "type": "object",
-              "description": "An object containing the offset that should be applied to the spawned entity. Individual offsets can be configured for each entity orientation.",
+              "description": "An object containing the offset that should be applied to the spawned entity relative to its initial alignment. Individual offsets can be configured for each entity orientation.",
               "fields": [
                 {
                   "name": "x",
