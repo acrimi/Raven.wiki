@@ -1,4 +1,4 @@
-`ProjectileComponent` spawns one or more entities at a fixed rate. Unlike [[SpawnComponent]], `ProjectileComponent` centers each spawned entity with the spawning entity and applies an optional velocity in the direction of the spawning entity's orientation.
+`ProjectileComponent` spawns one or more entities at a fixed rate. Unlike [[SpawnComponent]], `ProjectileComponent` supports a configurable alignment for each spawned entity relative to the spawning entity and applies an optional velocity in the direction of the spawning entity's orientation.
 
 ## Configuration
 
