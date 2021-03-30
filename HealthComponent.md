@@ -1,4 +1,4 @@
-`HealthComponent` stores the entity's health points. When current `hp` value reaches zero, the entity's [[DeathComponent]] will be activated, if present, otherwise the entity will be destroyed.
+`HealthComponent` stores the entity's health points. When the current `hp` value reaches zero, the entity's [[DeathComponent]] will be activated if present.
 
 ## Configuration
 
