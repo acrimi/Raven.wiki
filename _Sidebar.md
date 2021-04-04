@@ -43,6 +43,7 @@
   * [[ThrowComponent]]
   * [[TriggerComponent]]
   * [[ZComponent]]
+***
   * [[AutoTetherComponent]]*
   * [[DialogComponent]]*
   * [[EquipmentComponent]]*
