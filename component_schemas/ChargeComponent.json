@@ -1,0 +1,35 @@
+{
+  "name": "ChargeComponent",
+  "description": "`ChargeComponent` is an extension of [[StatefulComponent]] that represents a charging action of an entity. While in the `\"active\"` state, a force will be indirectly applied via the [[MovementComponent]] in the direction of the entity's orientation. A separate max speed different from the entity's natural max speed can be defined, and a custom external coefficient of friction can be provided to, for example, negate slippery conditions only while charging.",
+  "parents": [
+    {
+      "name": "StatefulComponent"
+    }
+  ],
+  "examples": [
+    {
+      "duration": 1200,
+      "chargeForce": 9000,
+      "chargeSpeed": 100,
+      "tractionCoefficient": 1
+    }
+  ],
+  "parameters": [
+    {
+      "name": "chargeForce",
+      "type": "float",
+      "description": "The force that will be applied while the component is active"
+    },
+    {
+      "name": "chargeSpeed",
+      "type": "float",
+      "description": "An optional max speed, in gl units per second, that the entity will be limited to while the component is active, or `-1` for no max speed. Defaults to `-1`."
+    },
+    {
+      "name": "tractionCoefficient",
+      "type": "float",
+      "description": "An optional value that will overwrite the entity's detected external coefficient of friction while the component is active, or `-1` to use the existing coefficient of friction. Defaults to `-1`."
+    }
+  ],
+  "properties": []
+}
