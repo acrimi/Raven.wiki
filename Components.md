@@ -13,7 +13,7 @@ Components can be configured with entries into the `components` object, where th
 ```
 Full documentation of supported initialization parameters can be found on each component's reference page.
 
-In addition to component-specific parameters, the special `\"attached\"` parameter can be defined on any component to define its initial attachment state to the entity. By default, all components are initially attached, but you can initialize a component in a detached state by passing `false` for the `\"attached\"` parameter:
+In addition to component-specific parameters, the special `"attached"` parameter can be defined on any component to define its initial attachment state to the entity. By default, all components are initially attached, but you can initialize a component in a detached state by passing `false` for the `"attached"` parameter:
 
 ```json
 "SelfDestructComponent": {
