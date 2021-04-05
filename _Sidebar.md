@@ -13,23 +13,32 @@
   * [[AIChargeComponent]]
   * [[AIPatrolComponent]]
   * [[CarryComponent]]
+  * [[ChargeComponent]]
   * [[ChildLinkedComponent]]
   * [[CollisionComponent]]
+  * [[ContainableComponent]]
+  * [[ContainerComponent]]
   * [[CorneringComponent]]
   * [[DeathComponent]]
+  * [[DestroyOnImpactComponent]]
   * [[GrabComponent]]
   * [[HealthComponent]]
   * [[HitBoxComponent]]
   * [[HurtBoxComponent]]
+  * [[InputComponent]]
+  * [[InteractableComponent]]
   * [[InteractionComponent]]
   * [[InvulnerabilityComponent]]
   * [[ItemActionComponent]]
+  * [[LiftableComponent]]
   * [[LiftComponent]]
   * [[MovementComponent]]
   * [[OpenableComponent]]
   * [[PhysicsComponent]]
   * [[ProjectileComponent]]
+  * [[PullableComponent]]
   * [[PullComponent]]
+  * [[PushableComponent]]
   * [[PushComponent]]
   * [[RenderComponent]]
   * [[SelfDestructComponent]]
@@ -41,6 +50,7 @@
   * [[SurfaceComponent]]
   * [[TerrainAwareComponent]]
   * [[ThrowComponent]]
+  * [[TransformComponent]]
   * [[TriggerComponent]]
   * [[ZComponent]]
   * [[AutoTetherComponent]]*
@@ -50,9 +60,12 @@
   * [[ItemContainerComponent]]*
   * [[LavaSinkComponent]]*
   * [[LedgeHopComponent]]*
+  * [[SafeRespawnComponent]]*
   * [[SinkComponent]]*
+  * [[StickyHitComponent]]*
   * [[SwimComponent]]*
   * [[TerrainDamageComponent]]*
+  * [[TetherableComponent]]*
   * [[TetherComponent]]*
   * [[TetherPullComponent]]*
   * [[ThermalComponent]]*
@@ -79,5 +92,7 @@
   * [[StopSoundAction]]
   * [[ToggleStateAction]]
   * [[TriggerSoundAction]]
+  * [[RequestRespawnAction]]*
+  * [[StopMovementAction]]*
 
 </details>
