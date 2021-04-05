@@ -1,0 +1,18 @@
+{
+  "name": "LavaSinkComponent",
+  "description": "`LavaSinkComponent` is an extension of [[TerrainDamageComponent]] that represents a sinking in lava state for an entity. It is primarily intended to be used with a system configured with the `\"lava\"` terrain.",
+  "parents": [
+    {
+      "name": "TerrainDamageComponent",
+      "schemaFile": "_TerrainDamageComponent.json"
+    }
+  ],
+  "examples": [
+    {
+      "terrainThreshold": 0.75,
+      "damage": 3
+    }
+  ],
+  "parameters": [],
+  "properties": []
+}

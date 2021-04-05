@@ -26,7 +26,7 @@ function generateMarkdownForSchema(schema, component) {
   let hasParentProps = false;
   if (schema.parents) {
     for (const parent of schema.parents) {
-      const path = (component ? componentDirectory : actionDirectory) + '/' + (parent.schemaFile || parent.name + '.json');
+      const path = (component ? componentDirectory : actionDirectory) + '/' + (parent.schemaFile || (parent.name + '.json'));
       const parentSchema = require(path);
       parentSchemas[parent.name] = parentSchema;
       hasParentParams = hasParentParams || parentSchema.parameters.length > 0;;
