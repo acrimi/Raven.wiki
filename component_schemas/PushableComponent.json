@@ -1,0 +1,7 @@
+{
+  "name": "PushableComponent",
+  "description": "`PushableComponent` is a simple marker component that describes an entity's ability to be pushed by a [[PushComponent]].",
+  "examples": [],
+  "parameters": [],
+  "properties": []
+}

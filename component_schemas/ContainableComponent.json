@@ -1,0 +1,7 @@
+{
+  "name": "ContainableComponent",
+  "description": "`ContainableComponent` is a simple marker component that describes an entity's ability to be contained by a [[ContainerComponent]].",
+  "examples": [],
+  "parameters": [],
+  "properties": []
+}

@@ -1,0 +1,7 @@
+{
+  "name": "LiftableComponent",
+  "description": "`LiftableComponent` is a simple marker component that describes an entity's ability to be picked up by a [[LiftComponent]].",
+  "examples": [],
+  "parameters": [],
+  "properties": []
+}

@@ -1,0 +1,7 @@
+{
+  "name": "TetherableComponent",
+  "description": "`TetherableComponent` is a simple marker component that describes an entity's ability to be targeted by an [[AutoTetherComponent]].",
+  "examples": [],
+  "parameters": [],
+  "properties": []
+}

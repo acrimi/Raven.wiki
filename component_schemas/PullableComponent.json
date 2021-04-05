@@ -1,0 +1,7 @@
+{
+  "name": "PullableComponent",
+  "description": "`PullableComponent` is a simple marker component that describes an entity's ability to be pulled by a [[PullComponent]].",
+  "examples": [],
+  "parameters": [],
+  "properties": []
+}
