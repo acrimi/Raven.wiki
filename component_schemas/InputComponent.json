@@ -1,0 +1,7 @@
+{
+  "name": "InputComponent",
+  "description": "`InputComponent` is a simple marker component that defines an entity's ability to be controlled by user input.",
+  "examples": [],
+  "parameters": [],
+  "properties": []
+}
