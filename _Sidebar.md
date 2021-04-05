@@ -53,6 +53,7 @@
   * [[SwimComponent]]*
   * [[TetherComponent]]*
   * [[TetherPullComponent]]*
+  * [[ThermalComponent]]*
   * [[WeightTriggerComponent]]*
 
 </details>

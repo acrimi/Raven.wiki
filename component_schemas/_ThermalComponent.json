@@ -1,0 +1,17 @@
+{
+  "name": "ThermalComponent",
+  "description": "`ThermalComponent` defines a temperature for an entity. It's primary use is in conjunction with the [[LavaRockSystem]].",
+  "examples": [
+    {
+      "temperature": 30
+    }
+  ],
+  "parameters": [
+    {
+      "name": "temperature",
+      "type": "float",
+      "description": "The temperature of the entity in degrees Fahrenheit. Defaults to `0`."
+    }
+  ],
+  "properties": []
+}
