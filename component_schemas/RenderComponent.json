@@ -176,7 +176,7 @@
             {
               "name": "[componentName]",
               "type": "string",
-              "description": "A property name exposed by the component that is named by this key. The value of this property will be looked up and compared against the specified operator (all parameters below) to determine the result of this conditional. Only one component-property pair and one operator can be defined per conditional. Refer the \"Properties\" section of each component's reference page for the supported values."
+              "description": "A property name exposed by the component that is named by this key. The value of this property will be looked up and compared against the specified operator (all parameters below) to determine the result of this conditional. Only one component-property pair and one operator can be defined per conditional. All components support the `\"isAttached\"` property, which returns true if the component is currently attached to the entity. Refer to the \"Properties\" section of each component's reference page for all other supported values."
             },
             {
               "name": "is",
