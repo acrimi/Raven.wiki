@@ -48,9 +48,11 @@
   * [[EquipmentComponent]]*
   * [[FallComponent]]*
   * [[ItemContainerComponent]]*
+  * [[LavaSinkComponent]]*
   * [[LedgeHopComponent]]*
   * [[SinkComponent]]*
   * [[SwimComponent]]*
+  * [[TerrainDamageComponent]]*
   * [[TetherComponent]]*
   * [[TetherPullComponent]]*
   * [[ThermalComponent]]*
