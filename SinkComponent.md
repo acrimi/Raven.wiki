@@ -26,7 +26,8 @@ When used inside the `components` block, the initial state of the component can 
 ```json
 "SinkComponent": {
   "terrainThreshold": 0.75,
-  "damage": 3
+  "damage": 3,
+  "duration": 700
 }
 ```
 
