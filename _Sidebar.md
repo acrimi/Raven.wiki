@@ -35,7 +35,6 @@
   * [[MovementComponent]]
   * [[OpenableComponent]]
   * [[PhysicsComponent]]
-  * [[ProjectileComponent]]
   * [[PullableComponent]]
   * [[PullComponent]]
   * [[PushableComponent]]
