@@ -1,13 +1,15 @@
 {
   "name": "SpawnComponent",
-  "description": "`SpawnComponent` spawns one or more entities at a fixed interval. The spawned entity will be aligned by its bottom left corner to the spawner and inherit the spawner's orientation.",
+  "description": "`SpawnComponent` spawns one or more entities at a fixed interval. The spawned entities will inherit the spawner's orientation and can optionally be configured with a custom position offset, initial velocity, and template overrides.",
   "examples": [
     {
       "maxSimultaneousSpawnCount": 1,
       "maxTotalSpawnCount": 10,
       "spawnDelay": 500,
-      "spawnType": "minion",
-      "spawnTag": "hiveSpawn",
+      "type": "minion",
+      "tag": "hiveSpawn",
+      "child": false,
+      "alignment": "origin",
       "initializationData": {
         "components": {
           "HitBoxComponent": {
@@ -19,6 +21,28 @@
             "action": "EventAction",
             "eventName": "minionKilled"
           }
+        }
+      }
+    },
+    {
+      "maxSimultaneousSpawnCount": 1,
+      "maxTotalSpawnCount": 10,
+      "spawnDelay": 500,
+      "type": "barrier",
+      "tag": "autoShield",
+      "child": true,
+      "alignment": "edge",
+      "offset": {
+        "x": -1,
+        "y": -2,
+        "mirrored": true,
+        "up": {
+          "x": -1,
+          "y": 2
+        },
+        "right": {
+          "x": 2,
+          "y": -1
         }
       }
     }
@@ -40,19 +64,85 @@
       "description": "The delay, in milliseconds, between spawns. The delay also applies before the first entity is spawned. Defaults to `0`."
     },
     {
-      "name": "spawnType",
+      "name": "type",
       "type": "string",
-      "description": "The type of entity that will be spawned"
+      "description": "The type of entity to spawn"
     },
     {
-      "name": "spawnTag",
+      "name": "tag",
       "type": "string",
       "description": "An optional tag to add to entities that are spawned"
     },
     {
-      "name": "spawnInitializationData",
+      "name": "child",
+      "type": "boolean",
+      "description": "Whether the spawned entity should be attached as a child of the spawning entity's [[TransformComponent]] or as a standalone entity. Defaults to `false`."
+    },
+    {
+      "name": "velocity",
+      "type": "float\\|object",
+      "description": "A velocity that will be applied to the spawned entity relative to the spawning entity's orientation. A simple forward velocity can be supplied as a direct velocity, or a 2-dimensional relative velocity can be supplied as an object.",
+      "fields": [
+        {
+          "name": "lateral",
+          "type": "float",
+          "description": "The lateral velocity of the spawned entity relative to the spawning entity's orientation. Positive values move to the spawning entity's right, negative values to the left."
+        },
+        {
+          "name": "forward",
+          "type": "float",
+          "description": "The forward velocity of the spawned entity relative to the spawning entity's orientation. Positive values move towards the front of the spawning entity, negative values towards the back."
+        }
+      ]
+    },
+    {
+      "name": "alignment",
+      "type": "string",
+      "description": "The case-insensitive name of the alignment that should be used to position the spawned entity relative to the parent entity. See [EntityAlignment](todo) for all values. Defaults to `\"center\"`."
+    },
+    {
+      "name": "offset",
       "type": "object",
-      "description": "An optional configuration object that will be applied to each entity that is spawned. Supports all properties allowed in entity templates. Will be merged with any existing templates configured for the entity's type."
+      "description": "An object containing the offset that should be applied to the spawned entity relative to its initial alignment. Individual offsets can be configured for each entity orientation.",
+      "fields": [
+        {
+          "name": "x",
+          "type": "float",
+          "description": "The default x offset that will be used for any orientation that doesn't have a custom offset specified"
+        },
+        {
+          "name": "y",
+          "type": "float",
+          "description": "The default y offset that will be used for any orientation that doesn't have a custom offset specified"
+        },
+        {
+          "name": "mirrored",
+          "type": "boolean",
+          "description": "Whether or not the left/right offsets should be mirrored around the entity's horizontal axis when the opposite direction is missing. This can help avoid creating redundant configurations for each direction."
+        },
+        {
+          "name": "[orientation]",
+          "type": "object",
+          "description": "An object containing the offsets that should be applied to the spawned entity for the orientation named by this key. The key should correspond to the lowercased name of an EntityOrientation (eg `\"right\"`, `\"up\"`, etc).",
+          "fields": [
+            {
+              "name": "x",
+              "type": "float",
+              "description": "The x offset that will be applied for this orientation"
+            },
+            {
+              "name": "y",
+              "type": "float",
+              "description": "The y offset that will be applied for this orientation"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "initializationData",
+      "type": "object",
+      "description": "An optional configuration object that will be applied to the spawned entity. Supports all properties allowed in entity templates. Will be merged with any existing templates configured for the entity's type."
     }
   ],
   "properties": []

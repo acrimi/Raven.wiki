@@ -5,8 +5,8 @@
 Each key in the component's configuration corresponds to an item name, and defines what entities should be spawned for that item. Any item that does not have a configuration specified will, by default, spawn a single entity with a type equal to the item name itself.
 
 The component doesn't support custom enter/exit states or a non-default initial state. Instead, the component always has a single exit state named `"cooldown"` with a variable duration that is defined for each item. It also doesn't support a custom duration for the `"active"` state, which will always be set to infinite. Instead, the component will be automatically deactivated based on the entities that have been spawned for the currently active item. This deactivation will happen after two conditions are met:
-* All non-`attached` entities have been spawned
-* All `attached` entities have been spawned **and** subsequently destroyed
+* All non-`child` entities have been spawned
+* All `child` entities have been spawned **and** subsequently destroyed
 
 ## Configuration
 
@@ -18,7 +18,7 @@ When used inside the `components` block, the initial state of the component can 
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;cooldown | int | A delay, in milliseconds, that will be added between when all entities have been spawned/destroyed and when the component will deactivate. Defaults to `0` |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;spawn | (string\|object)[]\|string\|object | An array of configurations defining what entities will be spawned for this item. Simple entities that require no configuration can be specified as a simple string representing their type. If only one entity should be spawned, the array structure can be omitted as a shorthand. |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;type | string | The type of entity to spawn. If omitted, the type will default to the item name. |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;attached | string | Whether the spawned entity should be attached as a child of the spawning entity's [[TransformComponent]] or as a standalone entity. Defaults to `true`. |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;child | boolean | Whether the spawned entity should be attached as a child of the spawning entity's [[TransformComponent]] or as a standalone entity. Defaults to `true`. |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;delay | int | A delay, in milliseconds, to wait before spawning this entity after this item becomes active |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;velocity | float\|object | A velocity that will be applied to the spawned entity relative to the spawning entity's orientation. A simple forward velocity can be supplied as a direct velocity, or a 2-dimensional relative velocity can be supplied as an object. |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;lateral | float | The lateral velocity of the spawned entity relative to the spawning entity's orientation. Positive values move to the spawning entity's right, negative values to the left. |
@@ -41,7 +41,7 @@ When used inside the `components` block, the initial state of the component can 
   "spear": {
     "type": "basicSpear",
     "delay": 200,
-    "attached": true
+    "child": true
   }
 }
 ```
@@ -49,7 +49,7 @@ When used inside the `components` block, the initial state of the component can 
 "ItemActionComponent": {
   "dagger": {
     "type": "knife",
-    "attached": false,
+    "child": false,
     "delay": 200,
     "velocity": 400,
     "offset": {
@@ -68,7 +68,7 @@ When used inside the `components` block, the initial state of the component can 
     "initializationData": {
       "components": {
         "HitBoxComponent": {
-          "isAttached": "true"
+          "attached": "true"
         }
       },
       "events": {
@@ -84,7 +84,7 @@ When used inside the `components` block, the initial state of the component can 
 ```json
 "ItemActionComponent": {
   "knife": {
-    "attached": false,
+    "child": false,
     "cooldown": 100,
     "delay": 200,
     "velocity": 400,
@@ -102,7 +102,7 @@ When used inside the `components` block, the initial state of the component can 
     "smoke",
     {
       "type": "magicBullet",
-      "attached": false,
+      "child": false,
       "delay": 200,
       "velocity": {
         "forward": 400,
@@ -111,7 +111,7 @@ When used inside the `components` block, the initial state of the component can 
     },
     {
       "type": "magicBullet",
-      "attached": false,
+      "child": false,
       "delay": 200,
       "velocity": {
         "forward": 400,
@@ -129,12 +129,12 @@ When used inside the `components` block, the initial state of the component can 
       "smoke",
       {
         "type": "barrier",
-        "attached": true,
+        "child": true,
         "delay": 100
       },
       {
         "type": "magicBullet",
-        "attached": false,
+        "child": false,
         "delay": 200,
         "velocity": {
           "forward": 400,
@@ -143,7 +143,7 @@ When used inside the `components` block, the initial state of the component can 
       },
       {
         "type": "magicBullet",
-        "attached": false,
+        "child": false,
         "delay": 200,
         "velocity": {
           "forward": 400,
