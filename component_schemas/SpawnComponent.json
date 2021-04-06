@@ -5,7 +5,8 @@
     {
       "maxSimultaneousSpawnCount": 1,
       "maxTotalSpawnCount": 10,
-      "spawnDelay": 500,
+      "spawnInterval": 500,
+      "initialSpawnDelay": 0,
       "type": "minion",
       "tag": "hiveSpawn",
       "child": false,
@@ -27,7 +28,7 @@
     {
       "maxSimultaneousSpawnCount": 1,
       "maxTotalSpawnCount": 10,
-      "spawnDelay": 500,
+      "spawnInterval": 500,
       "type": "barrier",
       "tag": "autoShield",
       "child": true,
@@ -51,7 +52,7 @@
     {
       "name": "maxSimultaneousSpawnCount",
       "type": "int",
-      "description": "The maximum amount of entities that can be spawned at any one time, or `0` to allow infinite simultaneous entities. If the maximum is reached, no more entities will be spawned until one of the existing entities is destroyed, even if `spawnDelay` has passed. Defaults to `0`."
+      "description": "The maximum amount of entities that can be spawned at any one time, or `0` to allow infinite simultaneous entities. If the maximum is reached, no more entities will be spawned until one of the existing entities is destroyed, even if `spawnInterval` has passed. Defaults to `0`."
     },
     {
       "name": "maxTotalSpawnCount",
@@ -59,9 +60,14 @@
       "description": "The maximum amount of entities that can be spawned, or `0` to allow infinite entities. If the maximum is reached, no more entities will be spawned unless the component is manually reset. Defaults to `0`."
     },
     {
-      "name": "spawnDelay",
+      "name": "spawnInterval",
       "type": "int",
-      "description": "The delay, in milliseconds, between spawns. The delay also applies before the first entity is spawned. Defaults to `0`."
+      "description": "The delay, in milliseconds, between spawns. Defaults to `0`."
+    },
+    {
+      "name": "initialSpawnDelay",
+      "type": "int",
+      "description": "The delay, in milliseconds, before the first entity will be spawned. Defaults to the value of `spawnInterval`."
     },
     {
       "name": "type",
