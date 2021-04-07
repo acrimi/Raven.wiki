@@ -87,7 +87,6 @@
   * [[RemoveComponentAction]]
   * [[ResetComponentAction]]
   * [[SpawnAction]]
-  * [[SpawnChildAction]]
   * [[StopSoundAction]]
   * [[ToggleStateAction]]
   * [[TriggerSoundAction]]
