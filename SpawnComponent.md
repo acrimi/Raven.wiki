@@ -20,6 +20,8 @@ When used inside the `components` block, the initial state of the component can 
 | offset | object | An object containing the offset that should be applied to the spawned entity relative to its initial alignment. Individual offsets can be configured for each entity orientation. |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;x | float | The default x offset that will be used for any orientation that doesn't have a custom offset specified |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;y | float | The default y offset that will be used for any orientation that doesn't have a custom offset specified |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;lateral | float | The lateral offset of the spawned entity relative to the spawning entity's orientation. Positive values move to the spawning entity's right, negative values to the left. Ignored if either `x` or `y` are defined. |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;forward | float | The forward offset of the spawned entity relative to the spawning entity's orientation. Positive values move towards the front of the spawning entity, negative values towards the back. Ignored if either `x` or `y` are defined. |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;mirrored | boolean | Whether or not the left/right offsets should be mirrored around the entity's horizontal axis when the opposite direction is missing. This can help avoid creating redundant configurations for each direction. Defaults to `true`. |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[orientation] | object | An object containing the offsets that should be applied to the spawned entity for the orientation named by this key. The key should correspond to the lowercased name of an EntityOrientation (eg `"right"`, `"up"`, etc). |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;x | float | The x offset that will be applied for this orientation |
@@ -74,6 +76,21 @@ When used inside the `components` block, the initial state of the component can 
       "x": 2,
       "y": -1
     }
+  }
+}
+```
+```json
+"SpawnComponent": {
+  "maxSimultaneousSpawnCount": 1,
+  "maxTotalSpawnCount": 10,
+  "spawnInterval": 500,
+  "type": "barrier",
+  "tag": "autoShield",
+  "child": true,
+  "alignment": "edge",
+  "offset": {
+    "lateral": -1,
+    "forward": 2
   }
 }
 ```

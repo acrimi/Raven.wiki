@@ -9,8 +9,8 @@
       "child": true,
       "velocity": 10,
       "offset": {
-        "x": 2,
-        "y": -1
+        "lateral": 2,
+        "forward": -1
       }
     },
     {
@@ -18,8 +18,8 @@
       "type": "bomb",
       "tag": "playerDrop",
       "velocity": {
-        "x": 0,
-        "y": 10
+        "lateral": 0,
+        "forward": 10
       },
       "alignment": "origin",
       "offset": {
@@ -88,6 +88,16 @@
           "name": "y",
           "type": "float",
           "description": "The default y offset that will be used for any orientation that doesn't have a custom offset specified"
+        },
+        {
+          "name": "lateral",
+          "type": "float",
+          "description": "The lateral offset of the spawned entity relative to the spawning entity's orientation. Positive values move to the spawning entity's right, negative values to the left. Ignored if either `x` or `y` are defined."
+        },
+        {
+          "name": "forward",
+          "type": "float",
+          "description": "The forward offset of the spawned entity relative to the spawning entity's orientation. Positive values move towards the front of the spawning entity, negative values towards the back. Ignored if either `x` or `y` are defined."
         },
         {
           "name": "mirrored",
