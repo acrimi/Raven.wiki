@@ -1,4 +1,4 @@
-`SurfaceComponent` represents an entity's ability to act as a surface for other entities to be placed upon. As entities move into this entity's bounds, they will automatically be attached as children via [[TransformComponents]]. This component will then serve as the source for friction and terrain properties for those entities instead of the underlying tile map.
+`SurfaceComponent` represents an entity's ability to act as a surface for other entities to be placed upon. As entities move into this entity's bounds, they will automatically be attached as children via [[TransformComponent]]s, assuming the target already has a [[TransformComponent]] attached. If a target does not have a [[TransformComponent]], it will be ignored. The surface entity will have a [[TransformComponent]] attached automatically if necessary. This component will then serve as the source for friction and terrain properties for those entities instead of the underlying tile map.
 
 ## Configuration
 
