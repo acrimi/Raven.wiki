@@ -1,0 +1,13 @@
+{
+  "name": "AgeComponent",
+  "description": "`AgeComponent` tracks the time an entity instance has been alive. The age is tracked in terms of scene time, and so only increments when the entity is updated. This means that the age will not increase during times when the entity is outside of the current update scope.",
+  "examples": [],
+  "parameters": [],
+  "properties": [
+    {
+      "name": "age",
+      "type": "float",
+      "description": "The age, in seconds, of the entity since it was spawned"
+    }
+  ]
+}

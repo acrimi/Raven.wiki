@@ -10,6 +10,7 @@
   * [[Token Interpolation]]
 <details><summary>Component Reference</summary>
 
+  * [[AgeComponent]]
   * [[AIChargeComponent]]
   * [[AIPatrolComponent]]
   * [[CarryComponent]]
