@@ -50,6 +50,7 @@
   * [[SurfaceComponent]]
   * [[TerrainAwareComponent]]
   * [[ThrowComponent]]
+  * [[ThrustComponent]]
   * [[TransformComponent]]
   * [[TriggerComponent]]
   * [[ZComponent]]
