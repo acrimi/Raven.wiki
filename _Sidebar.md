@@ -107,4 +107,4 @@ Creating An Executable
 * [[The Distributable Task]]
 
 Releasing to Stores
-* [[itch.io]]
+* [[itch.io|Releasing to Itch.io]]
