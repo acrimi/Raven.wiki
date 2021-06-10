@@ -7,7 +7,7 @@ createExe.dependsOn ':core:jar'
 Now `createExe` can be used to build your project and include all of its dependencies, but it's a good idea to create a wrapper task to automate the entire build sequence (including custom tasks from previous steps) rather than using `createExe` directly:
 ```
 // `createExe` does not clear its target directory first, so it's a good idea 
-// no outdated files are being included in your new build
+// to make sure no outdated files are being included in your new build
 task cleanExe(type: Delete) {
     delete "${buildDir}/${launch4j.outputDir}"
 }
