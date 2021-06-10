@@ -1,4 +1,3 @@
-# The Distributable Task
 Launch4j provides a `createExe` that will build your project and produce an executable wrapper. However, the default configuration for this task doesn't ensure that module dependencies are compiled to jars first, which can lead to problems if previous build outputs are out of date or missing entirely. This can be fixed by adding a few manual dependencies for the task:
 ```
 createExe.dependsOn ':Raven-core:jar'
