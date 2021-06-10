@@ -1,5 +1,3 @@
-# Architecture Configuration
-
 It's recommended to use 32-bit builds when releasing your game. If you haven't already, update your project to use 32-bit builds:
 
 ## Engine Settings
