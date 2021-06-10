@@ -99,5 +99,12 @@
 
 ---
 ## Distribution
-[[Producing Binaries]]  
-[[itch.io]]
+Creating An Executable
+* [[Architecture Configuration]]
+* [[Setting Up Launch4j]]
+* [[Including Assets]]
+* [[Bundling the JRE]]
+* [[The Distributable Task]]
+
+Releasing to Stores
+* [[itch.io]]
