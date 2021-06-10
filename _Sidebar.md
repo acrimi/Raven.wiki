@@ -97,14 +97,13 @@
 
 </details>
 
----
 ## Distribution
-Creating An Executable
+#### Creating An Executable
 * [[Architecture Configuration]]
 * [[Setting Up Launch4j]]
 * [[Including Assets]]
 * [[Bundling the JRE (Optional)]]
 * [[The Distributable Task]]
 
-Releasing to Stores
+#### Releasing to Stores
 * [[itch.io|Releasing to Itch.io]]
