@@ -1,5 +1,3 @@
-# Setting Up Launch4j
-
 Creating executables for your game can be accomplished via the [Launch4j library](http://launch4j.sourceforge.net/) and its accompanying [gradle plugin](https://github.com/TheBoegl/gradle-launch4j).
 
 To add Launch4j to your project, first add the gradle plugin to your project level dependencies (top-level build.gradle file):
