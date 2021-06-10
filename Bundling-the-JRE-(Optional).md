@@ -1,4 +1,3 @@
-# Bundling the JRE (optional)
 If you don't want to worry about users having a separately installed JRE on their machine, you can optionally set up bundle your own with your packaged release.
 
 First, you need to tell Launch4j that it should use a bundled JRE by specifying the `bundledJrePath` property:
