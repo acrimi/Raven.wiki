@@ -103,7 +103,7 @@ Creating An Executable
 * [[Architecture Configuration]]
 * [[Setting Up Launch4j]]
 * [[Including Assets]]
-* [[Bundling the JRE]]
+* [[Bundling the JRE (Optional)]]
 * [[The Distributable Task]]
 
 Releasing to Stores
