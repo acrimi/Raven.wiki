@@ -96,3 +96,8 @@
   * [[StopMovementAction]]*
 
 </details>
+
+---
+## Distribution
+[[Producing Binaries]]  
+[[itch.io]]
