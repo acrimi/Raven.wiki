@@ -58,3 +58,5 @@ task butlerPush(type: org.mini2Dx.butler.task.PushTask) {
 }
 ```
 Then you can simply run the `butlerPush` task and a new build will be compiled and pushed to itch.io in one step!
+
+**NOTE:** The first time you run `butlerPush`, a browser window will open prompting you to authorize butler for access to your account. This should only happen once, and subsequent runs should require no user interaction. 
