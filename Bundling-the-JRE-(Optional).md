@@ -11,7 +11,7 @@ launch4j {
 Then, similar to how you included assets, you can set up a task to copy your chose JRE to Launch4j's output directory:
 ```
 task bundleJre(type: Copy) {
-    from "C:\\Path\To\My\jre"
+    from "C:\\Path\\To\\My\\jre"
     into "${buildDir}/${launch4j.outputDir}/${launch4j.bundledJrePath}"
 }
 ```
