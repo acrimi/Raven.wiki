@@ -31,7 +31,15 @@ butler {
     game = "your-itchio-game" // The last part of your project's url
 }
 ```
-The butler plugin supports a few more configuration options in this block, but `user` and `game` are the only required ones.
+The butler plugin supports a few more configuration options in this block, but `user` and `game` are the only required ones. You may also want to specify the version you defined for [[Launch4j|Setting Up Launch4j]], if applicable:
+
+```
+butler {
+    user = "your-itchio-user"
+    game = "your-itchio-game" // The last part of your project's url
+    userVersion = versionName
+}
+```
 
 ## Pushing builds
 To configure how your build is going to actually be sent to itch.io, you'll need to create a `PushTask`. This is a simple type of task provided by the butler plugin that defines where your distributable is located, and what channel you want to push to for your game. We can leverage the exposed properties of launch4j for this:
@@ -49,4 +57,4 @@ task butlerPush(type: org.mini2Dx.butler.task.PushTask) {
     channel = "windows"
 }
 ```
-Then you can simply run the `butlerPush` task alone and a new build will be compiled and pushed to itch.io
+Then you can simply run the `butlerPush` task and a new build will be compiled and pushed to itch.io in one step!
