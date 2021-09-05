@@ -27,6 +27,17 @@
               "greaterThan": 50
             }
           ]
+        },
+        {
+          "name": "customIdle",
+          "when": {
+            "type": {
+              "not": "subType"
+            },
+            "tag": {
+              "is": "specialCharacter"
+            }
+          }
         }
       ]
     },
@@ -57,6 +68,9 @@
               {
                 "PullComponent": "isInactive",
                 "isNot": true
+              },
+              {
+                "tag": "sweatyCharacter"
               }
             ]
           }
@@ -164,8 +178,59 @@
               "description": "An array of nested conditionals that will be evaluated disjunctively to determine the result of this conditional. If defined, all parameters below are ignored."
             },
             {
+              "name": "id",
+              "type": "object\\|int",
+              "description": "A metadata filter that will be evaluated against the entity's id property. For the `\"is\"` case, the id value can be supplied directly as a shorthand. If defined, all parameters below, other than `type` and `tag`, are ingored.",
+              "fields": [
+                {
+                  "name": "is",
+                  "type": "int",
+                  "description": "An id value to compare against the entity's id. If the values are the same, this condition will resolve to true."
+                },
+                {
+                  "name": "not",
+                  "type": "int",
+                  "description": "An id value to compare against the entity's id. If the values are **not** the same, this condition will resolve to true. Ignored if `is` is also defined."
+                }
+              ]
+            },
+            {
+              "name": "type",
+              "type": "object\\|string",
+              "description": "A metadata filter that will be evaluated against the entity's type property. For the `\"is\"` case, the type value can be supplied directly as a shorthand. If defined, all parameters below, other than `tag`, are ingored.",
+              "fields": [
+                {
+                  "name": "is",
+                  "type": "string",
+                  "description": "A type value to compare against the entity's type. If the values are the same, this condition will resolve to true."
+                },
+                {
+                  "name": "not",
+                  "type": "string",
+                  "description": "A type value to compare against the entity's type. If the values are **not** the same, this condition will resolve to true. Ignored if `is` is also defined."
+                }
+              ]
+            },
+            {
+              "name": "tag",
+              "type": "object\\|string",
+              "description": "A metadata filter that will be evaluated against the entity's tag property. For the `\"is\"` case, the tag value can be supplied directly as a shorthand. If defined, all other parameters below are ingored.",
+              "fields": [
+                {
+                  "name": "is",
+                  "type": "string",
+                  "description": "A tag value to compare against the entity's tag. If the values are the same, this condition will resolve to true."
+                },
+                {
+                  "name": "not",
+                  "type": "string",
+                  "description": "A tag value to compare against the entity's tag. If the values are **not** the same, this condition will resolve to true. Ignored if `is` is also defined."
+                }
+              ]
+            },
+            {
               "name": "child",
-              "type": "object|string",
+              "type": "object\\|string",
               "description": "A filter that will be evaluated against the entity's child entities to determine the result of this conditional. If any children match this configuration, this conditional is satisfied. The special value `\"any\"` can be specified to match any child. If defined, all parameters below, other than `linkedBy`, are ignored."
             },
             {

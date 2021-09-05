@@ -14,7 +14,16 @@ When used inside the `components` block, the initial state of the component can 
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;when | object\|object[] | A configuration representing the conditional logic that must be satisfied for this state to become active. Conditionals can be nested many layers deep using the `all` and `any` keys. If an array as passed, it will be treated as an `all` (conjunctive) conditional. |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;all | object[] | An array of nested conditionals that will be evaluated conjunctively to determine the result of this conditional. If defined, all parameters below are ignored. |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;any | object[] | An array of nested conditionals that will be evaluated disjunctively to determine the result of this conditional. If defined, all parameters below are ignored. |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;child | object|string | A filter that will be evaluated against the entity's child entities to determine the result of this conditional. If any children match this configuration, this conditional is satisfied. The special value `"any"` can be specified to match any child. If defined, all parameters below, other than `linkedBy`, are ignored. |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;id | object\|int | A metadata filter that will be evaluated against the entity's id property. For the `"is"` case, the id value can be supplied directly as a shorthand. If defined, all parameters below, other than `type` and `tag`, are ingored. |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;is | int | An id value to compare against the entity's id. If the values are the same, this condition will resolve to true. |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;not | int | An id value to compare against the entity's id. If the values are **not** the same, this condition will resolve to true. Ignored if `is` is also defined. |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;type | object\|string | A metadata filter that will be evaluated against the entity's type property. For the `"is"` case, the type value can be supplied directly as a shorthand. If defined, all parameters below, other than `tag`, are ingored. |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;is | string | A type value to compare against the entity's type. If the values are the same, this condition will resolve to true. |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;not | string | A type value to compare against the entity's type. If the values are **not** the same, this condition will resolve to true. Ignored if `is` is also defined. |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;tag | object\|string | A metadata filter that will be evaluated against the entity's tag property. For the `"is"` case, the tag value can be supplied directly as a shorthand. If defined, all other parameters below are ingored. |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;is | string | A tag value to compare against the entity's tag. If the values are the same, this condition will resolve to true. |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;not | string | A tag value to compare against the entity's tag. If the values are **not** the same, this condition will resolve to true. Ignored if `is` is also defined. |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;child | object\|string | A filter that will be evaluated against the entity's child entities to determine the result of this conditional. If any children match this configuration, this conditional is satisfied. The special value `"any"` can be specified to match any child. If defined, all parameters below, other than `linkedBy`, are ignored. |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;linkedBy | string | The name of a [[ChildLinkedComponent]] to query when testing the `child` filter. If specified, only the child linked by that component will be evaluated. If the component does not exist, or is not a [[ChildLinkedComponent]], the result of this conditional will be `false`. |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[componentName] | string | A property name exposed by the component that is named by this key. The value of this property will be looked up and compared against the specified operator (all parameters below) to determine the result of this conditional. Only one component-property pair and one operator can be defined per conditional. All components support the `"isAttached"` property, which returns `true` if the component is currently attached to the entity. Refer to the "Properties" section of each component's reference page for all other supported values. |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;is | string\|number\|boolean | Resolves this conditional to `true` if the component property value is equal to this value. For boolean properties, `"is": true` can be omitted as it is the default operation. |
@@ -56,6 +65,17 @@ When used inside the `components` block, the initial state of the component can 
           "greaterThan": 50
         }
       ]
+    },
+    {
+      "name": "customIdle",
+      "when": {
+        "type": {
+          "not": "subType"
+        },
+        "tag": {
+          "is": "specialCharacter"
+        }
+      }
     }
   ]
 }
@@ -88,6 +108,9 @@ When used inside the `components` block, the initial state of the component can 
           {
             "PullComponent": "isInactive",
             "isNot": true
+          },
+          {
+            "tag": "sweatyCharacter"
           }
         ]
       }
