@@ -8,6 +8,7 @@ The following parameters can be used to configure the action's behavior:
 
 | Key | Type | Description |
 |:----|:-----|:------------|
+| allowDetached | boolean | Optional flag to indicate if the component should be reset even if it is not currently attached to the entity. Defaults to `false`. |
 | components\* | string[] | Array of all components to be processed by the action. Must be the full name of the component class. |
 | component\* | string | The full name of single component class to be processed by the action. Ignored if `components` is defined. |
 
@@ -27,6 +28,7 @@ The following parameters can be used to configure the action's behavior:
 ```json
 "eventName": {
   "action": "ResetComponentAction",
-  "component": "PhysicsComponent"
+  "component": "PhysicsComponent",
+  "allowDetached": true
 }
 ```

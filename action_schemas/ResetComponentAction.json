@@ -13,8 +13,15 @@
     },
     {
       "action": "ResetComponentAction",
-      "component": "PhysicsComponent"
+      "component": "PhysicsComponent",
+      "allowDetached": true
     }
   ],
-  "parameters": []
+  "parameters": [
+    {
+      "name": "allowDetached",
+      "type": "boolean",
+      "description": "Optional flag to indicate if the component should be reset even if it is not currently attached to the entity. Defaults to `false`."
+    }
+  ]
 }
