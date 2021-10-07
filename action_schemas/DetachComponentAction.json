@@ -9,20 +9,24 @@
   "examples": [
     {
       "action": "DetachComponentAction",
+      "component": "InputComponent"
+    },
+    {
+      "action": "DetachComponentAction",
       "components": ["PhysicsComponent", "CollisionComponent"],
-      "reset": true
+      "reset": "before"
     },
     {
       "action": "DetachComponentAction",
       "component": "PhysicsComponent",
-      "reset": false
+      "reset": "after"
     }
   ],
   "parameters": [
     {
       "name": "reset",
-      "type": "boolean",
-      "description": "Optional flag to indicate if the components should be reset to their initial configuration before being detached. Defaults to `false`."
+      "type": "\"before\" \\| \"after\"",
+      "description": "Optional, case-insensitive flag to indicate if the component(s) should be reset to their initial configuration before or after being detached. If omitted, the component(s) will not be reset."
     }
   ]
 }

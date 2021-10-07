@@ -8,7 +8,7 @@ The following parameters can be used to configure the action's behavior:
 
 | Key | Type | Description |
 |:----|:-----|:------------|
-| reset | boolean | Optional flag to indicate if the components should be reset to their initial configuration after being attached. Defaults to `false`. |
+| reset | "before" \| "after" | Optional, case-insensitive flag to indicate if the component(s) should be reset to their initial configuration before or after being attached. If omitted, the component(s) will not be reset. |
 | components\* | string[] | Array of all components to be processed by the action. Must be the full name of the component class. |
 | component\* | string | The full name of single component class to be processed by the action. Ignored if `components` is defined. |
 
@@ -19,17 +19,23 @@ The following parameters can be used to configure the action's behavior:
 ```json
 "eventName": {
   "action": "AttachComponentAction",
+  "component": "InputComponent"
+}
+```
+```json
+"eventName": {
+  "action": "AttachComponentAction",
   "components": [
     "PhysicsComponent",
     "CollisionComponent"
   ],
-  "reset": true
+  "reset": "before"
 }
 ```
 ```json
 "eventName": {
   "action": "AttachComponentAction",
   "component": "PhysicsComponent",
-  "reset": false
+  "reset": "after"
 }
 ```
