@@ -61,6 +61,7 @@
   * [[ItemContainerComponent]]*
   * [[LavaSinkComponent]]*
   * [[LedgeHopComponent]]*
+  * [[RollComponent]]*
   * [[SafeRespawnComponent]]*
   * [[SinkComponent]]*
   * [[StickyHitComponent]]*

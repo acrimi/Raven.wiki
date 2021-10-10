@@ -1,0 +1,78 @@
+{
+  "name": "RollComponent",
+  "description": "`RollComponent` is an extension of [[StatefulComponent]] that represents a rolling action of an entity. While in the `\"active\"` state, a configurable jumping force will be applied for a given amount of time, followed by a period of time in which the entity is considered \"in the air\" and friction will be ignored. Invincibility frames can also be configured to for any portion of the roll's duration.",
+  "parents": [
+    {
+      "name": "StatefulComponent"
+    }
+  ],
+  "examples": [
+    {
+      "duration": 800,
+      "jumpForce": 50000,
+      "jumpTime": 0.2,
+      "airTime": 0.4
+    },
+    {
+      "duration": 800,
+      "jumpForce": 50000,
+      "jumpTime": 0.2,
+      "airTime": 0.4,
+      "invincibility": "full"
+    },
+    {
+      "duration": 800,
+      "jumpForce": 50000,
+      "jumpTime": 0.2,
+      "airTime": 0.4,
+      "invincibility": {
+        "start": 0.2
+      }
+    },
+    {
+      "duration": 800,
+      "jumpForce": 50000,
+      "jumpTime": 0.2,
+      "airTime": 0.4,
+      "invincibility": {
+        "start": 0.2,
+        "duration": 0.5
+      }
+    }
+  ],
+  "parameters": [
+    {
+      "name": "jumpForce",
+      "type": "float",
+      "description": "The force (in glUnits/s<sup>2</sup>*kg) that will be applied to the entity during the initial jumping phase of the `\"active\"` state. Defaults to `0`."
+    },
+    {
+      "name": "jumpTime",
+      "type": "float",
+      "description": "The duration (in seconds) of the initial jumping phase of the `\"active\"` state. Defaults to `0`."
+    },
+    {
+      "name": "airTime",
+      "type": "float",
+      "description": "The duration (in seconds) of the \"airborne\" phase of the `\"active\"` state. During this time, no friction will be applied to the entity's movement. Defaults to `0`."
+    },
+    {
+      "name": "invincibility",
+      "type": "object\\|string",
+      "description": "An optional object to configure the invincibility frames that coincide with the roll action. As a shorthand, the literal value \"full\" can be provided to have the entity become invincible for the whole duration of the roll.",
+      "fields": [
+        {
+          "name": "start",
+          "type": "float",
+          "description": "The starting timestamp (in seconds) relative to the beginning of the `\"active\"` state when the entity will become invincible. If omitted, or if the value is less than `0`, the entity will not experience any invincibility."
+        },
+        {
+          "name": "duration",
+          "type": "float",
+          "description": "The duration (in seconds) of the entity's invincibility. If omitted, the entity will be invincible from `\"start\"` until the end of the `\"active\"` state."
+        }
+      ]
+    }
+  ],
+  "properties": []
+}
