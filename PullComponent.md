@@ -9,11 +9,11 @@ When used inside the `components` block, the initial state of the component can 
 | Key | Type | Description |
 |:----|:-----|:------------|
 | pullSpeed | float | The constant speed, in gl units per second, that the target entity will be pulled at while active. Defaults to `0`. |
-| duration\* | int | The duration, in milliseconds, of the `"active"` state for this component. Defaults to `-1`, which is treated as infinite duration. |
+| duration\* | float | The duration, in seconds, of the `"active"` state for this component. Defaults to `-1`, which is treated as infinite duration. |
 | enterStates\* | (string\|object)[] | An array of states that will be passed through when going from the `"inactive"` state to the `"active"` state. Each state can be defined as either an object with a single key value pair corresponding the state's name and duration, or as a string representing the state name. States defined as a string will have an infinite duration. The array values can be heterogenous. |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[stateName]\* | int | The key represents the name of this state and the value is the duration, in milliseconds. For infinite duration, use a value of `-1` |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[stateName]\* | float | The key represents the name of this state and the value is the duration, in seconds. For infinite duration, use a value of `-1` |
 | exitStates\* | (string\|object)[] | An array of states that will be passed through when going from the `"active"` state to the `"inactive"` state. Each state can be defined as either an object with a single key value pair corresponding the state's name and duration, or as a string representing the state name. States defined as a string will have an infinite duration. The array values can be heterogenous. |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[stateName]\* | int | The key represents the name of this state and the value is the duration, in milliseconds. For infinite duration, use a value of `-1` |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[stateName]\* | float | The key represents the name of this state and the value is the duration, in seconds. For infinite duration, use a value of `-1` |
 | initialState\* | string | The state the component will start in. Must be one of `"inactive"`, `"active"`, or any of the custom states provided via `enterStates` or `exitStates`. By default, the component will start in the `"inactive"` state. Setting a different initial state will not cause events to fire for entering that state. |
 | isActive\* | boolean | Equivalent to passing `"active"` to `initialState`. Defaults to `false`. |
 
@@ -26,12 +26,12 @@ When used inside the `components` block, the initial state of the component can 
   "pullSpeed": 30,
   "enterStates": [
     {
-      "strain": 100
+      "strain": 0.1
     }
   ],
   "exitStates": [
     {
-      "release": 200
+      "release": 0.2
     }
   ]
 }

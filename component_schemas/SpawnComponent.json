@@ -5,7 +5,7 @@
     {
       "maxSimultaneousSpawnCount": 1,
       "maxTotalSpawnCount": 10,
-      "spawnInterval": 500,
+      "spawnInterval": 0.5,
       "initialSpawnDelay": 0,
       "type": "minion",
       "tag": "hiveSpawn",
@@ -28,7 +28,7 @@
     {
       "maxSimultaneousSpawnCount": 1,
       "maxTotalSpawnCount": 10,
-      "spawnInterval": 500,
+      "spawnInterval": 0.5,
       "type": "barrier",
       "tag": "autoShield",
       "child": true,
@@ -50,7 +50,7 @@
     {
       "maxSimultaneousSpawnCount": 1,
       "maxTotalSpawnCount": 10,
-      "spawnInterval": 500,
+      "spawnInterval": 0.5,
       "type": "barrier",
       "tag": "autoShield",
       "child": true,
@@ -74,13 +74,13 @@
     },
     {
       "name": "spawnInterval",
-      "type": "int",
-      "description": "The delay, in milliseconds, between spawns. Defaults to `0`."
+      "type": "float",
+      "description": "The delay, in seconds, between spawns. Defaults to `0`."
     },
     {
       "name": "initialSpawnDelay",
-      "type": "int",
-      "description": "The delay, in milliseconds, before the first entity will be spawned. Defaults to the value of `spawnInterval`."
+      "type": "float",
+      "description": "The delay, in seconds, before the first entity will be spawned. Defaults to the value of `spawnInterval`."
     },
     {
       "name": "type",

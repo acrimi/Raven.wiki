@@ -28,7 +28,7 @@
       "bomb": "explosive",
       "spear": {
         "type": "basicSpear",
-        "delay": 200,
+        "delay": 0.2,
         "child": true
       }
     },
@@ -36,7 +36,7 @@
       "dagger": {
         "type": "knife",
         "child": false,
-        "delay": 200,
+        "delay": 0.2,
         "velocity": 400,
         "offset": {
           "x": -1,
@@ -69,8 +69,8 @@
     {
       "knife": {
         "child": false,
-        "cooldown": 100,
-        "delay": 200,
+        "cooldown": 0.1,
+        "delay": 0.2,
         "velocity": 400,
         "alignment": "origin",
         "offset": {
@@ -85,7 +85,7 @@
         {
           "type": "magicBullet",
           "child": false,
-          "delay": 200,
+          "delay": 0.2,
           "velocity": {
             "forward": 400,
             "lateral": 50
@@ -94,7 +94,7 @@
         {
           "type": "magicBullet",
           "child": false,
-          "delay": 200,
+          "delay": 0.2,
           "velocity": {
             "forward": 400,
             "lateral": -50
@@ -104,18 +104,18 @@
     },
     {
       "bigSpell": {
-        "cooldown": 1000,
+        "cooldown": 1.1,
         "spawn": [
           "smoke",
           {
             "type": "barrier",
             "child": true,
-            "delay": 100
+            "delay": 0.1
           },
           {
             "type": "magicBullet",
             "child": false,
-            "delay": 200,
+            "delay": 0.2,
             "velocity": {
               "forward": 400,
               "lateral": 50
@@ -124,7 +124,7 @@
           {
             "type": "magicBullet",
             "child": false,
-            "delay": 200,
+            "delay": 0.2,
             "velocity": {
               "forward": 400,
               "lateral": -50
@@ -142,8 +142,8 @@
       "fields": [
         {
           "name": "cooldown",
-          "type": "int",
-          "description": "A delay, in milliseconds, that will be added between when all entities have been spawned/destroyed and when the component will deactivate. Defaults to `0`"
+          "type": "float",
+          "description": "A delay, in seconds, that will be added between when all entities have been spawned/destroyed and when the component will deactivate. Defaults to `0`"
         },
         {
           "name": "spawn",
@@ -162,8 +162,8 @@
             },
             {
               "name": "delay",
-              "type": "int",
-              "description": "A delay, in milliseconds, to wait before spawning this entity after this item becomes active"
+              "type": "float",
+              "description": "A delay, in seconds, to wait before spawning this entity after this item becomes active"
             },
             {
               "name": "velocity",

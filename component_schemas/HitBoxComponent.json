@@ -4,7 +4,7 @@
   "examples": [
     {
       "knockback": 100000,
-      "knockbackTimeFactor": 20,
+      "knockbackTimeFactor": 0.02,
       "damage": 2,
       "hitCode": 1,
       "x": 0,
@@ -14,7 +14,7 @@
     },
     {
       "knockback": 100000,
-      "knockbackTimeFactor": 20,
+      "knockbackTimeFactor": 0.02,
       "damage": 2,
       "hitCode": [1, 2],
       "sequence": [
@@ -23,14 +23,14 @@
           "y": 0,
           "width": 16,
           "height": 16,
-          "duration": 200
+          "duration": 0.2
         },
         {
           "x": -8,
           "y": -8,
           "width": 32,
           "height": 32,
-          "duration": 200
+          "duration": 0.2
         }
       ]
     },
@@ -43,14 +43,14 @@
           "y": 0,
           "width": 16,
           "height": 16,
-          "duration": 200
+          "duration": 0.2
         },
         {
           "x": -8,
           "y": -8,
           "width": 32,
           "height": 32,
-          "duration": 200
+          "duration": 0.2
         }
       ],
       "up": {
@@ -68,7 +68,7 @@
     },
     {
       "knockback": 100000,
-      "knockbackTimeFactor": 20,
+      "knockbackTimeFactor": 0.02,
       "boxes": [
         {
           "damage": 2,
@@ -107,14 +107,14 @@
               "y": 0,
               "width": 16,
               "height": 16,
-              "duration": 200
+              "duration": 0.2
             },
             {
               "x": -8,
               "y": -8,
               "width": 32,
               "height": 32,
-              "duration": 200
+              "duration": 0.2
             }
           ],
           "left": [
@@ -123,14 +123,14 @@
               "y": 0,
               "width": 16,
               "height": 16,
-              "duration": 200
+              "duration": 0.2
             },
             {
               "x": -8,
               "y": -8,
               "width": 32,
               "height": 32,
-              "duration": 200
+              "duration": 0.2
             }
           ],
           "up": {
@@ -151,8 +151,8 @@
     },
     {
       "name": "knockbackTimeFrame",
-      "type": "int",
-      "description": "The time, in milliseconds, that `knockback` will be applied to hit entities. The `knockback` force isn't applied through the PhysicsSystem, but is integrated immediately by the DamageSystem using this duration. Defaults to `17`."
+      "type": "float",
+      "description": "The time, in seconds, that `knockback` will be applied to hit entities. The `knockback` force isn't applied through the PhysicsSystem, but is integrated immediately by the DamageSystem using this duration. Defaults to 1/60th of a second."
     },
     {
       "name": "boxes",
@@ -201,8 +201,8 @@
             },
             {
               "name": "duration",
-              "type": "int",
-              "description": "The time, in milliseconds, that the hitbox will be in this position before moving to the next in the sequence."
+              "type": "float",
+              "description": "The time, in seconds, that the hitbox will be in this position before moving to the next in the sequence."
             }
           ]
         },

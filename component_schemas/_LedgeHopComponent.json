@@ -9,7 +9,7 @@
   "examples": [
     {
       "heightThreshold": 2,
-      "jumpDelay": 100,
+      "jumpDelay": 0.1,
       "verticalVelocity": 2
     }
   ],
@@ -21,8 +21,8 @@
     },
     {
       "name": "jumpDelay",
-      "type": "int",
-      "description": "The time, in milliseconds, that the entity must be moving into the jumpable ledge before the jump activates. Defaults to `0`."
+      "type": "float",
+      "description": "The time, in seconds, that the entity must be moving into the jumpable ledge before the jump activates. Defaults to `0`."
     },
     {
       "name": "verticalVelocity",

@@ -25,8 +25,8 @@
   ],
   "examples": [
     {
-      "duration": 300,
-      "followThrough": 100,
+      "duration": 0.3,
+      "followThrough": 0.1,
       "force": 13000,
       "verticalForce": 4000,
       "hitCode": 2
@@ -50,8 +50,8 @@
     },
     {
       "name": "followThrough",
-      "type": "int",
-      "description": "The duration, in milliseconds, of the the follow through exit state. Defaults to `0`."
+      "type": "float",
+      "description": "The duration, in seconds, of the the follow through exit state. Defaults to `0`."
     }
   ],
   "properties": []

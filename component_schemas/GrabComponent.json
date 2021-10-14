@@ -9,10 +9,10 @@
   "examples": [
     {
       "enterStates": [
-        { "acquire": 100 }
+        { "acquire": 0.1 }
       ],
       "exitStates": [
-        { "release": 100 }
+        { "release": 0.1 }
       ]
     }
   ],

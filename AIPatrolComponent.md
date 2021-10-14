@@ -6,9 +6,9 @@ When used inside the `components` block, the initial state of the component can 
 
 | Key | Type | Description |
 |:----|:-----|:------------|
-| minIdleTime | int | The minimum amount of time, in milliseconds, that the entity needs to be idle before an attempt to move can be made. Defaults to 1000ms. |
-| minDirectionTime | int | The minimum amount of time, in milliseconds, that the entity needs to be moving in a given direction before an attempt to either change directions or stop moving can be made. Defaults to 1000ms. |
-| maxBlockedTime | int | The maximum amount of time, in milliseconds, that the entity's path of movement can be blocked, before forcing an attempt to change direction or stop moving. Overrides `minDirectionTime`. Defaults to 1000ms. |
+| minIdleTime | float | The minimum amount of time, in seconds, that the entity needs to be idle before an attempt to move can be made. Defaults to 1s. |
+| minDirectionTime | float | The minimum amount of time, in seconds, that the entity needs to be moving in a given direction before an attempt to either change directions or stop moving can be made. Defaults to 1s. |
+| maxBlockedTime | float | The maximum amount of time, in seconds, that the entity's path of movement can be blocked, before forcing an attempt to change direction or stop moving. Overrides `minDirectionTime`. Defaults to 1s. |
 | currentDirectionLookahead | float | Forward distance to check for obstacles while moving. If a collision object or terrain is detected, or if the current movement would lead out of the patrol perimeter, an attempt to change direction or stop will be forced. Defaults to 1/2 the entity's size along the axis of movement. |
 | changeDirectionLookahead | float | Distance to check for obstacles when attempting to change movement direction. If a direction would lead to a collision or terrain, or if it would lead out of the patrol perimeter, that direction be prevented from being chosen. Defaults to the entity's size along the axis of the direction being tested. |
 | avoidTerrains | string[] | Optional list of terrain types that should be avoided during patrol |
@@ -23,9 +23,9 @@ When used inside the `components` block, the initial state of the component can 
 
 ```json
 "AIPatrolComponent": {
-  "minIdleTime": 1000,
-  "minDirectionTime": 500,
-  "maxBlockedTime": 500,
+  "minIdleTime": 1,
+  "minDirectionTime": 0.5,
+  "maxBlockedTime": 0.5,
   "currentDirectionLookahead": 16,
   "changeDirectionLookahead": 32,
   "avoidTerrains": [

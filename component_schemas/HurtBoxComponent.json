@@ -25,14 +25,14 @@
           "y": 0,
           "width": 16,
           "height": 16,
-          "duration": 200
+          "duration": 0.2
         },
         {
           "x": -8,
           "y": -8,
           "width": 32,
           "height": 32,
-          "duration": 200
+          "duration": 0.2
         }
       ]
     },
@@ -44,14 +44,14 @@
           "y": 0,
           "width": 16,
           "height": 16,
-          "duration": 200
+          "duration": 0.2
         },
         {
           "x": -8,
           "y": -8,
           "width": 32,
           "height": 32,
-          "duration": 200
+          "duration": 0.2
         }
       ],
       "up": {
@@ -107,14 +107,14 @@
               "y": 0,
               "width": 16,
               "height": 16,
-              "duration": 200
+              "duration": 0.2
             },
             {
               "x": -8,
               "y": -8,
               "width": 32,
               "height": 32,
-              "duration": 200
+              "duration": 0.2
             }
           ],
           "left": [
@@ -123,14 +123,14 @@
               "y": 0,
               "width": 16,
               "height": 16,
-              "duration": 200
+              "duration": 0.2
             },
             {
               "x": -8,
               "y": -8,
               "width": 32,
               "height": 32,
-              "duration": 200
+              "duration": 0.2
             }
           ],
           "up": {
@@ -206,8 +206,8 @@
             },
             {
               "name": "duration",
-              "type": "int",
-              "description": "The time, in milliseconds, that the hurtbox will be in this position before moving to the next in the sequence."
+              "type": "float",
+              "description": "The time, in seconds, that the hurtbox will be in this position before moving to the next in the sequence."
             }
           ]
         },

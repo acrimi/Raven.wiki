@@ -10,10 +10,10 @@
     {
       "pullSpeed": 30,
       "enterStates": [
-        { "strain": 100 }
+        { "strain": 0.1 }
       ],
       "exitStates": [
-        { "release": 200 }
+        { "release": 0.2 }
       ]
     }
   ],

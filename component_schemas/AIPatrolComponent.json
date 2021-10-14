@@ -3,9 +3,9 @@
   "description": "Holds the state for simple patrol behavior where the entity will move, stop, and change direction at random, bounded intervals. The patrol route can be optionally bounded to a specific perimeter so that the entity will not leave the area, and will continuously move toward it if they somehow end up outside of bounds. The movement logic will do its best to avoid collision objects if the entity has collision enabled via its [[CollisionComponent]], and can be optionally expanded to avoid certain terrain types as well.",
   "examples": [
     {
-      "minIdleTime": 1000,
-      "minDirectionTime": 500,
-      "maxBlockedTime": 500,
+      "minIdleTime": 1,
+      "minDirectionTime": 0.5,
+      "maxBlockedTime": 0.5,
       "currentDirectionLookahead": 16,
       "changeDirectionLookahead": 32,
       "avoidTerrains": ["water", "lava"],
@@ -28,18 +28,18 @@
   "parameters": [
     {
       "name": "minIdleTime",
-      "type": "int",
-      "description": "The minimum amount of time, in milliseconds, that the entity needs to be idle before an attempt to move can be made. Defaults to 1000ms."
+      "type": "float",
+      "description": "The minimum amount of time, in seconds, that the entity needs to be idle before an attempt to move can be made. Defaults to 1s."
     },
     {
       "name": "minDirectionTime",
-      "type": "int",
-      "description": "The minimum amount of time, in milliseconds, that the entity needs to be moving in a given direction before an attempt to either change directions or stop moving can be made. Defaults to 1000ms."
+      "type": "float",
+      "description": "The minimum amount of time, in seconds, that the entity needs to be moving in a given direction before an attempt to either change directions or stop moving can be made. Defaults to 1s."
     },
     {
       "name": "maxBlockedTime",
-      "type": "int",
-      "description": "The maximum amount of time, in milliseconds, that the entity's path of movement can be blocked, before forcing an attempt to change direction or stop moving. Overrides `minDirectionTime`. Defaults to 1000ms."
+      "type": "float",
+      "description": "The maximum amount of time, in seconds, that the entity's path of movement can be blocked, before forcing an attempt to change direction or stop moving. Overrides `minDirectionTime`. Defaults to 1s."
     },
     {
       "name": "currentDirectionLookahead",

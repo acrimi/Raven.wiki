@@ -10,11 +10,15 @@
     {
       "pushSpeed": 30,
       "enterStates": [
-        { "strain": 100 }
+        { "strain": 0.1 }
       ],
       "exitStates": [
-        { "release": 200 }
+        { "release": 0.2 }
       ]
+    },
+    {
+      "pushSpeed": 30,
+      "pushDelay": 0.05
     }
   ],
   "parameters": [
@@ -26,7 +30,7 @@
     {
       "name": "pushDelay",
       "type": "float",
-      "description": "An optional delay, in milliseconds, before activating the component after moving into an object. Defaults to `0`."
+      "description": "An optional delay, in seconds, before activating the component after moving into an object. Defaults to `0`."
     }
   ],
   "properties": []

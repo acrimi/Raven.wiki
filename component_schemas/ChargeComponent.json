@@ -8,7 +8,7 @@
   ],
   "examples": [
     {
-      "duration": 1200,
+      "duration": 1.2,
       "chargeForce": 9000,
       "chargeSpeed": 100,
       "tractionCoefficient": 1

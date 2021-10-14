@@ -8,20 +8,20 @@
   ],
   "examples": [
     {
-      "duration": 800,
+      "duration": 0.8,
       "jumpForce": 50000,
       "jumpTime": 0.2,
       "airTime": 0.4
     },
     {
-      "duration": 800,
+      "duration": 0.8,
       "jumpForce": 50000,
       "jumpTime": 0.2,
       "airTime": 0.4,
       "invincibility": "full"
     },
     {
-      "duration": 800,
+      "duration": 0.8,
       "jumpForce": 50000,
       "jumpTime": 0.2,
       "airTime": 0.4,
@@ -30,7 +30,7 @@
       }
     },
     {
-      "duration": 800,
+      "duration": 0.8,
       "jumpForce": 50000,
       "jumpTime": 0.2,
       "airTime": 0.4,

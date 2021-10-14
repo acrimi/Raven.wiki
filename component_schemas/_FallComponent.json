@@ -14,7 +14,7 @@
     {
       "terrainThreshold": 0.75,
       "damage": 3,
-      "duration": 700
+      "duration": 0.7
     }
   ],
   "parameters": [],

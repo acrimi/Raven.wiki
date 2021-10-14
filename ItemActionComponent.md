@@ -15,11 +15,11 @@ When used inside the `components` block, the initial state of the component can 
 | Key | Type | Description |
 |:----|:-----|:------------|
 | [itemName] | object\|object[]\|string | The configuration that will be used to spawn entities for the item named by this key. If the value of `spawn` is an object, it can be passed directly, including the `cooldown` parameter, as a shorthand. |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;cooldown | int | A delay, in milliseconds, that will be added between when all entities have been spawned/destroyed and when the component will deactivate. Defaults to `0` |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;cooldown | float | A delay, in seconds, that will be added between when all entities have been spawned/destroyed and when the component will deactivate. Defaults to `0` |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;spawn | (string\|object)[]\|string\|object | An array of configurations defining what entities will be spawned for this item. Simple entities that require no configuration can be specified as a simple string representing their type. If only one entity should be spawned, the array structure can be omitted as a shorthand. |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;type | string | The type of entity to spawn. If omitted, the type will default to the item name. |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;child | boolean | Whether the spawned entity should be attached as a child of the spawning entity's [[TransformComponent]] or as a standalone entity. Defaults to `true`. |
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;delay | int | A delay, in milliseconds, to wait before spawning this entity after this item becomes active |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;delay | float | A delay, in seconds, to wait before spawning this entity after this item becomes active |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;velocity | float\|object | A velocity that will be applied to the spawned entity relative to the spawning entity's orientation. A simple forward velocity can be supplied as a direct velocity, or a 2-dimensional relative velocity can be supplied as an object. |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;lateral | float | The lateral velocity of the spawned entity relative to the spawning entity's orientation. Positive values move to the spawning entity's right, negative values to the left. |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;forward | float | The forward velocity of the spawned entity relative to the spawning entity's orientation. Positive values move towards the front of the spawning entity, negative values towards the back. |
@@ -42,7 +42,7 @@ When used inside the `components` block, the initial state of the component can 
   "bomb": "explosive",
   "spear": {
     "type": "basicSpear",
-    "delay": 200,
+    "delay": 0.2,
     "child": true
   }
 }
@@ -52,7 +52,7 @@ When used inside the `components` block, the initial state of the component can 
   "dagger": {
     "type": "knife",
     "child": false,
-    "delay": 200,
+    "delay": 0.2,
     "velocity": 400,
     "offset": {
       "x": -1,
@@ -87,8 +87,8 @@ When used inside the `components` block, the initial state of the component can 
 "ItemActionComponent": {
   "knife": {
     "child": false,
-    "cooldown": 100,
-    "delay": 200,
+    "cooldown": 0.1,
+    "delay": 0.2,
     "velocity": 400,
     "alignment": "origin",
     "offset": {
@@ -105,7 +105,7 @@ When used inside the `components` block, the initial state of the component can 
     {
       "type": "magicBullet",
       "child": false,
-      "delay": 200,
+      "delay": 0.2,
       "velocity": {
         "forward": 400,
         "lateral": 50
@@ -114,7 +114,7 @@ When used inside the `components` block, the initial state of the component can 
     {
       "type": "magicBullet",
       "child": false,
-      "delay": 200,
+      "delay": 0.2,
       "velocity": {
         "forward": 400,
         "lateral": -50
@@ -126,18 +126,18 @@ When used inside the `components` block, the initial state of the component can 
 ```json
 "ItemActionComponent": {
   "bigSpell": {
-    "cooldown": 1000,
+    "cooldown": 1.1,
     "spawn": [
       "smoke",
       {
         "type": "barrier",
         "child": true,
-        "delay": 100
+        "delay": 0.1
       },
       {
         "type": "magicBullet",
         "child": false,
-        "delay": 200,
+        "delay": 0.2,
         "velocity": {
           "forward": 400,
           "lateral": 50
@@ -146,7 +146,7 @@ When used inside the `components` block, the initial state of the component can 
       {
         "type": "magicBullet",
         "child": false,
-        "delay": 200,
+        "delay": 0.2,
         "velocity": {
           "forward": 400,
           "lateral": -50

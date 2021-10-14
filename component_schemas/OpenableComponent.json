@@ -11,15 +11,15 @@
       "opened": true,
       "oneWay": false,
       "enterStates": [
-        { "opening": 200 }
+        { "opening": 0.2 }
       ],
       "exitStates": [
-        { "closing": 200 }
+        { "closing": 0.2 }
       ]
     },
     {
       "isActive": true,
-      "duration": 2000
+      "duration": 1.8
     },
     {
       "exitStates": ["jammed"],
