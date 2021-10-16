@@ -8,8 +8,11 @@ When used inside the `components` block, the initial state of the component can 
 |:----|:-----|:------------|
 | type | string | An optional attribute to limit invisibility to certain cases. If defined, the entity will still be visible to entities whose [[SightComponent]]s contain the same type in their `perception` attribute, but remain invisible to all others. If omitted, the entity will always be invisible to all other entities. |
 
-**Example:**
+**Examples:**
 
+```json
+"InvisibilityComponent": {}
+```
 ```json
 "InvisibilityComponent": {
   "type": "ghost"
