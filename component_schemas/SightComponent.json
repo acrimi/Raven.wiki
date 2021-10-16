@@ -4,6 +4,10 @@
   "examples": [
     {
       "range": 160
+    },
+    {
+      "range": 160,
+      "perception": ["ghost", "camouflage"]
     }
   ],
   "parameters": [
@@ -11,9 +15,12 @@
       "name": "range",
       "type": "float",
       "description": "The distance, in gl units, the entity can see in front of itself. Defaults to `0`."
+    },
+    {
+      "name": "perception",
+      "type": "string[]",
+      "description": "An array of special invisibility types that the entity can see. If another entity has an [[InvisibilityComponent]] with a defined type, and that type is listed in the `perception` array, that entity will still be considered visible to this entity."
     }
   ],
-  "properties": [
-    
-  ]
+  "properties": []
 }

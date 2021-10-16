@@ -7,12 +7,22 @@ When used inside the `components` block, the initial state of the component can 
 | Key | Type | Description |
 |:----|:-----|:------------|
 | range | float | The distance, in gl units, the entity can see in front of itself. Defaults to `0`. |
+| perception | string[] | An array of special invisibility types that the entity can see. If another entity has an [[InvisibilityComponent]] with a defined type, and that type is listed in the `perception` array, that entity will still be considered visible to this entity. |
 
-**Example:**
+**Examples:**
 
 ```json
 "SightComponent": {
   "range": 160
+}
+```
+```json
+"SightComponent": {
+  "range": 160,
+  "perception": [
+    "ghost",
+    "camouflage"
+  ]
 }
 ```
 
