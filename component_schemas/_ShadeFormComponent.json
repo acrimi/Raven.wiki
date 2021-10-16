@@ -1,0 +1,14 @@
+{
+  "name": "ShadeFormComponent",
+  "description": "`ShadeFormComponent` is an extension of [[StatefulComponent]] that defines an entity's ability to activate a special \"shade\" form.",
+  "parents": [
+    {
+      "name": "StatefulComponent"
+    }
+  ],
+  "examples": [],
+  "parameters": [],
+  "properties": [
+    
+  ]
+}
