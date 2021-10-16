@@ -27,6 +27,7 @@
   * [[HitBoxComponent]]
   * [[HurtBoxComponent]]
   * [[InputComponent]]
+  * [[InvisibilityComponent]]
   * [[InteractableComponent]]
   * [[InteractionComponent]]
   * [[InvulnerabilityComponent]]
