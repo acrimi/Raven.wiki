@@ -64,6 +64,7 @@
   * [[RollComponent]]*
   * [[SafeRespawnComponent]]*
   * [[SinkComponent]]*
+  * [[ShadeFormComponent]]*
   * [[StickyHitComponent]]*
   * [[SwimComponent]]*
   * [[TerrainDamageComponent]]*
