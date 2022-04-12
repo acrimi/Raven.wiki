@@ -1,4 +1,4 @@
-`RenderComponent` is what controls an entity's ability to be rendered on screen. For simple entities, it can function as a simple marker component, but it can also be configured with a RenderStateResolver, which will be used to dynamically determine which sprite/animation should be rendered based on the entity's state.
+`RenderComponent` is what controls an entity's ability to be rendered on screen. For simple entities, it can function as a simple marker component, but it can also be configured with a RenderStateResolver, which will be used to dynamically determine which sprite/animation should be rendered based on the entity's state. An array of RenderBehavior names can also be supplied to specify advanced rendering logic.
 
 ## Configuration
 
@@ -7,6 +7,7 @@ When used inside the `components` block, the initial state of the component can 
 | Key | Type | Description |
 |:----|:-----|:------------|
 | zIndex | int | Determines the rendering order of entities within a single layer. Higher values will render on top of lower values. Takes priority over y position sorting, if used. Defaults to `0`. |
+| behaviors | string[] | One or more names of RenderBehaviors that should be applied to this entity. The pre-processing logic of these behaviors will be applied before global RenderBehaviors, and the post-processing logic will be applied after global RenderBehaviors. |
 | states | object[] | An array of state configurations that will be used to determine how the entity is rendered. If none of the states are satisfied, the entity will be rendered using its default render state, if defined. |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;name | string | The name of the render state to display if the conditional in `when` is met |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;priority | float | Value to override the default priority of this state. If multiple states can be satisfied at once, by default they are prioritized by the order in which they are defined. Giving a positive or negative number for priority can override that ordering. Defaults to `0`. |
@@ -44,7 +45,18 @@ When used inside the `components` block, the initial state of the component can 
 ```
 ```json
 "RenderComponent": {
+  "behaviors": [
+    "ShadowBehavior",
+    "OutlineBehavior"
+  ]
+}
+```
+```json
+"RenderComponent": {
   "zIndex": -1,
+  "behaviors": [
+    "ShadowBehavior"
+  ],
   "states": [
     {
       "name": "dying",

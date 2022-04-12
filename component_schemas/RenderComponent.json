@@ -1,12 +1,16 @@
 {
   "name": "RenderComponent",
-  "description": "`RenderComponent` is what controls an entity's ability to be rendered on screen. For simple entities, it can function as a simple marker component, but it can also be configured with a RenderStateResolver, which will be used to dynamically determine which sprite/animation should be rendered based on the entity's state.",
+  "description": "`RenderComponent` is what controls an entity's ability to be rendered on screen. For simple entities, it can function as a simple marker component, but it can also be configured with a RenderStateResolver, which will be used to dynamically determine which sprite/animation should be rendered based on the entity's state. An array of RenderBehavior names can also be supplied to specify advanced rendering logic.",
   "examples": [
     {
       "zIndex": 1
     },
     {
+      "behaviors": ["ShadowBehavior", "OutlineBehavior"]
+    },
+    {
       "zIndex": -1,
+      "behaviors": ["ShadowBehavior"],
       "states": [
         {
           "name": "dying",
@@ -141,6 +145,11 @@
       "name": "zIndex",
       "type": "int",
       "description": "Determines the rendering order of entities within a single layer. Higher values will render on top of lower values. Takes priority over y position sorting, if used. Defaults to `0`."
+    },
+    {
+      "name": "behaviors",
+      "type": "string[]",
+      "description": "One or more names of RenderBehaviors that should be applied to this entity. The pre-processing logic of these behaviors will be applied before global RenderBehaviors, and the post-processing logic will be applied after global RenderBehaviors."
     },
     {
       "name": "states",
