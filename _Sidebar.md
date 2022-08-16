@@ -50,6 +50,7 @@
   * [[StunComponent]]
   * [[SurfaceComponent]]
   * [[TerrainAwareComponent]]
+  * [[TerrainComponent]]
   * [[ThrowComponent]]
   * [[ThrustComponent]]
   * [[TransformComponent]]

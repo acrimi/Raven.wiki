@@ -1,0 +1,23 @@
+{
+  "name": "TerrainComponent",
+  "description": "`TerrainComponent` allows an entity to present a specified terrain to other entities similar to a tile. Any terrain specified will be honored by TerrainSystem and AIPatrolSystem, and should be honored by any additional terrain-aware systems for consistency. It is generally assumed the entity will function as a ground level entity, i.e. it will have no z position or a z position of 0.",
+  "examples": [
+    {
+      "terrain": "ice"
+    }
+  ],
+  "parameters": [
+    {
+      "name": "terrain",
+      "type": "string",
+      "description": "The name of the terrain that this entity should present to systems"
+    }
+  ],
+  "properties": [
+    {
+      "name": "terrain",
+      "type": "string",
+      "description": "The name of the terrain for this entity"
+    }
+  ]
+}
