@@ -42,6 +42,7 @@
   * [[PushableComponent]]
   * [[PushComponent]]
   * [[RenderComponent]]
+  * [[SafeRespawnComponent]]
   * [[SelfDestructComponent]]
   * [[SightComponent]]
   * [[SpatialComponent]]
@@ -64,7 +65,6 @@
   * [[LavaSinkComponent]]*
   * [[LedgeHopComponent]]*
   * [[RollComponent]]*
-  * [[SafeRespawnComponent]]*
   * [[SinkComponent]]*
   * [[ShadeFormComponent]]*
   * [[StickyHitComponent]]*
@@ -91,12 +91,12 @@
   * [[DetachComponentAction]]
   * [[EventAction]]
   * [[RemoveComponentAction]]
+  * [[RequestRespawnAction]]
   * [[ResetComponentAction]]
   * [[SpawnAction]]
   * [[StopSoundAction]]
   * [[ToggleStateAction]]
   * [[TriggerSoundAction]]
-  * [[RequestRespawnAction]]*
   * [[StopMovementAction]]*
 
 </details>
