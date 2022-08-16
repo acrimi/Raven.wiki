@@ -56,6 +56,7 @@
   * [[ThrustComponent]]
   * [[TransformComponent]]
   * [[TriggerComponent]]
+  * [[WeightTriggerComponent]]
   * [[ZComponent]]
   * [[AutoTetherComponent]]*
   * [[DialogComponent]]*
@@ -74,7 +75,6 @@
   * [[TetherComponent]]*
   * [[TetherPullComponent]]*
   * [[ThermalComponent]]*
-  * [[WeightTriggerComponent]]*
 
 </details>
 <details><summary>Action Reference</summary>
