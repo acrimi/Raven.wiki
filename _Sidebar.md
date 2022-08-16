@@ -48,6 +48,7 @@
   * [[SpatialComponent]]
   * [[SpawnComponent]]
   * [[StatefulComponent]]
+  * [[StickyHitComponent]]
   * [[StunComponent]]
   * [[SurfaceComponent]]
   * [[TerrainAwareComponent]]
@@ -68,7 +69,6 @@
   * [[RollComponent]]*
   * [[SinkComponent]]*
   * [[ShadeFormComponent]]*
-  * [[StickyHitComponent]]*
   * [[SwimComponent]]*
   * [[TerrainDamageComponent]]*
   * [[TetherableComponent]]*
