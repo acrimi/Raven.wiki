@@ -15,6 +15,10 @@
       "exitStates": [
         { "release": 0.2 }
       ]
+    },
+    {
+      "pullSpeed": 30,
+      "strength": 30
     }
   ],
   "parameters": [
@@ -22,6 +26,11 @@
       "name": "pullSpeed",
       "type": "float",
       "description": "The constant speed, in gl units per second, that the target entity will be pulled at while active. Defaults to `0`."
+    },
+    {
+      "name": "strength",
+      "type": "float",
+      "description": "The maximum mass that the entity is capable of pulling, or `-1` if the entity should have unlimited strength. Defaults to `-1`."
     }
   ],
   "properties": []

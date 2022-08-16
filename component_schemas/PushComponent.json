@@ -19,6 +19,10 @@
     {
       "pushSpeed": 30,
       "pushDelay": 0.05
+    },
+    {
+      "pushSpeed": 30,
+      "strength": 30
     }
   ],
   "parameters": [
@@ -31,6 +35,11 @@
       "name": "pushDelay",
       "type": "float",
       "description": "An optional delay, in seconds, before activating the component after moving into an object. Defaults to `0`."
+    },
+    {
+      "name": "strength",
+      "type": "float",
+      "description": "The maximum mass that the entity is capable of pushing, or `-1` if the entity should have unlimited strength. Defaults to `-1`."
     }
   ],
   "properties": []
