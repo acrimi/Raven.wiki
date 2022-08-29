@@ -17,6 +17,7 @@
     },
     {
       "minIdleTime": 0,
+      "terrainWhitelist": ["ground"],
       "perimeter": {
         "width": 160,
         "height": 160,
@@ -55,6 +56,11 @@
       "name": "terrainBlacklist",
       "type": "string[]",
       "description": "Optional list of terrain types that should be avoided during patrol"
+    },
+    {
+      "name": "terrainWhitelist",
+      "type": "string[]",
+      "description": "Optional list of terrain types that the entity will be restricted to during patrol. If empty, all terrain types will be considered to be allowed."
     },
     {
       "name": "perimeter",
