@@ -8,7 +8,7 @@
       "maxBlockedTime": 0.5,
       "currentDirectionLookahead": 16,
       "changeDirectionLookahead": 32,
-      "avoidTerrains": ["water", "lava"],
+      "terrainBlacklist": ["water", "lava"],
       "perimeter": {
         "width": 160,
         "height": 160,
@@ -52,7 +52,7 @@
       "description": "Distance to check for obstacles when attempting to change movement direction. If a direction would lead to a collision or terrain, or if it would lead out of the patrol perimeter, that direction be prevented from being chosen. Defaults to the entity's size along the axis of the direction being tested."
     },
     {
-      "name": "avoidTerrains",
+      "name": "terrainBlacklist",
       "type": "string[]",
       "description": "Optional list of terrain types that should be avoided during patrol"
     },
